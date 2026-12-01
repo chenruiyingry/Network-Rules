@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/392a6fcbabfda5d4d4e3948e723aa29f312ba926/geo/geosite/github.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/013293aee016d9d2e9d4999cffbae91445dd38f3/geo/geosite/github.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, github-api.arkoselabs.com, GitHub
 host, github-cloud.s3.amazonaws.com, GitHub

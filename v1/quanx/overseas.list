@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/392a6fcbabfda5d4d4e3948e723aa29f312ba926/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/013293aee016d9d2e9d4999cffbae91445dd38f3/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, 1password.drift.click, 自动选择
 host, 3dns-1.adobe.com, 自动选择
@@ -850,7 +850,7 @@ host-suffix, apple, 自动选择
 host-suffix, android, 自动选择
 host-suffix, amazon, 自动选择
 host-suffix, jetbrains.ru, 自动选择
-host-suffix, synaptic.net, 自动选择
+host-suffix, tibetsupportgroup.org, 自动选择
 host-suffix, 12joursdecadeauxdeitunes.com, 自动选择
 host-suffix, 12vpn.com, 自动选择
 host-suffix, 12vpn.net, 自动选择
@@ -9866,7 +9866,7 @@ host-suffix, forza.net, 自动选择
 host-suffix, forzamotorsport.net, 自动选择
 host-suffix, forzaracingchampionship.com, 自动选择
 host-suffix, forzarc.com, 自动选择
-host-suffix, jitouch.com, 自动选择
+host-suffix, fosebook.com, 自动选择
 host-suffix, fotiolia.com, 自动选择
 host-suffix, fotoiia.com, 自动选择
 host-suffix, fotolia-noticias.com, 自动选择
@@ -13120,7 +13120,7 @@ host-suffix, infinitetoons.com, 自动选择
 host-suffix, infinitetube.com, 自动选择
 host-suffix, infinityward.com, 自动选择
 host-suffix, influencersgonewild.com, 自动选择
-host-suffix, info-graf.fr, 自动选择
+host-suffix, jitouch.com, 自动选择
 host-suffix, infocert.digital, 自动选择
 host-suffix, infocert.it, 自动选择
 host-suffix, xiaomiflash.com, 自动选择
@@ -14047,11 +14047,11 @@ host-suffix, jingpin.org, 自动选择
 host-suffix, jinrizhiyi.news, 自动选择
 host-suffix, jintian.net, 自动选择
 host-suffix, jinx.com, 自动选择
-host-suffix, newchen.com, 自动选择
+host-suffix, jira-tcsbank.ru, 自动选择
+host-suffix, jira.com, 自动选择
+host-suffix, info-graf.fr, 自动选择
 host-suffix, 12diasderegalosdeitunes.pe, 自动选择
-host-suffix, fosebook.com, 自动选择
-host-suffix, jitsi.org, 自动选择
-host-suffix, jiuse.ai, 自动选择
+host-suffix, visaeverywhereshop.com, 自动选择
 host-suffix, xbox360.eu, 自动选择
 host-suffix, jiuse.icu, 自动选择
 host-suffix, jiuse.io, 自动选择
@@ -17251,7 +17251,7 @@ host-suffix, newbienudes.com, 自动选择
 host-suffix, newbrazz.com, 自动选择
 host-suffix, willberiess.ru, 自动选择
 host-suffix, newcenturymc.com, 自动选择
-host-suffix, jira-tcsbank.ru, 自动选择
+host-suffix, newchen.com, 自动选择
 host-suffix, newdrediscount.com, 自动选择
 host-suffix, neweconomyforum.com, 自动选择
 host-suffix, newenergyfinance.com, 自动选择
@@ -21717,6 +21717,7 @@ host-suffix, sngb.ru, 自动选择
 host-suffix, snjulebu.com, 自动选择
 host-suffix, watch-my-gf.com, 自动选择
 host-suffix, snk-corp.info, 自动选择
+host-suffix, snkesports.com, 自动选择
 host-suffix, snkplaymore.info, 自动选择
 host-suffix, snmc.io, 自动选择
 host-suffix, snow.me, 自动选择
@@ -22563,7 +22564,7 @@ host-suffix, symauth.com, 自动选择
 host-suffix, symcb.com, 自动选择
 host-suffix, symcd.com, 自动选择
 host-suffix, synapse.org, 自动选择
-host-suffix, jira.com, 自动选择
+host-suffix, synaptic.net, 自动选择
 host-suffix, syncback.com, 自动选择
 host-suffix, synergyse.com, 自动选择
 host-suffix, synology.com, 自动选择
@@ -23170,7 +23171,7 @@ host-suffix, tibetpolicy.eu, 自动选择
 host-suffix, vpnhub.com, 自动选择
 host-suffix, tibetsociety.com, 自动选择
 host-suffix, tibetsun.com, 自动选择
-host-suffix, tibetsupportgroup.org, 自动选择
+host-suffix, jitsi.org, 自动选择
 host-suffix, tibetswiss.ch, 自动选择
 host-suffix, tibettelegraph.com, 自动选择
 host-suffix, tibettimes.net, 自动选择
@@ -24624,7 +24625,7 @@ host-suffix, visaeurope.at, 自动选择
 host-suffix, visaeurope.ch, 自动选择
 host-suffix, visaeurope.lu, 自动选择
 host-suffix, visaeurope.si, 自动选择
-host-suffix, visaeverywhereshop.com, 自动选择
+host-suffix, jiuse.ai, 自动选择
 host-suffix, visafintechfasttrack.com, 自动选择
 host-suffix, visafulfillment.com, 自动选择
 host-suffix, visagiftcard.us, 自动选择

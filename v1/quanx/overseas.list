@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/013293aee016d9d2e9d4999cffbae91445dd38f3/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d937cf3145c4e086d941df59fe718ae4b583e2a8/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, 1password.drift.click, 自动选择
 host, 3dns-1.adobe.com, 自动选择
@@ -849,8 +849,8 @@ host-suffix, aws, 自动选择
 host-suffix, apple, 自动选择
 host-suffix, android, 自动选择
 host-suffix, amazon, 自动选择
-host-suffix, jetbrains.ru, 自动选择
-host-suffix, tibetsupportgroup.org, 自动选择
+host-suffix, jetbrains.org, 自动选择
+host-suffix, okx.cab, 自动选择
 host-suffix, 12joursdecadeauxdeitunes.com, 自动选择
 host-suffix, 12vpn.com, 自动选择
 host-suffix, 12vpn.net, 自动选择
@@ -2120,6 +2120,7 @@ host-suffix, ziggo.nl, 自动选择
 host-suffix, zibacity.com, 自动选择
 host-suffix, zi.media, 自动选择
 host-suffix, zhuzhushipin-app.com, 自动选择
+host-suffix, alibabacloudsso.com, 自动选择
 host-suffix, alicloud.com, 自动选择
 host-suffix, alienware.ae, 自动选择
 host-suffix, alienware.at, 自动选择
@@ -4864,7 +4865,7 @@ host-suffix, bmw-motorrad.rs, 自动选择
 host-suffix, bmw-motorrad.ru, 自动选择
 host-suffix, bmw-motorrad.sa, 自动选择
 host-suffix, bmw-motorrad.se, 自动选择
-host-suffix, bmw-motorrad.si, 自动选择
+host-suffix, jira.com, 自动选择
 host-suffix, bmw-motorrad.sk, 自动选择
 host-suffix, bmw-motorrad.sv, 自动选择
 host-suffix, bmw-motorrad.tw, 自动选择
@@ -5926,7 +5927,7 @@ host-suffix, cdn77.org, 自动选择
 host-suffix, cdnblackmyth.club, 自动选择
 host-suffix, cdninstagram.com, 自动选择
 host-suffix, cdnjs.com, 自动选择
-host-suffix, cdnlab.live, 自动选择
+host-suffix, jitsi.org, 自动选择
 host-suffix, cdnmail.ru, 自动选择
 host-suffix, cdnmhws.cc, 自动选择
 host-suffix, cdnmhwscc.vip, 自动选择
@@ -13120,7 +13121,7 @@ host-suffix, infinitetoons.com, 自动选择
 host-suffix, infinitetube.com, 自动选择
 host-suffix, infinityward.com, 自动选择
 host-suffix, influencersgonewild.com, 自动选择
-host-suffix, jitouch.com, 自动选择
+host-suffix, info-graf.fr, 自动选择
 host-suffix, infocert.digital, 自动选择
 host-suffix, infocert.it, 自动选择
 host-suffix, xiaomiflash.com, 自动选择
@@ -14011,8 +14012,8 @@ host-suffix, jetbrains.cloud, 自动选择
 host-suffix, jetbrains.com, 自动选择
 host-suffix, jetbrains.dev, 自动选择
 host-suffix, jetbrains.net, 自动选择
-host-suffix, jetbrains.org, 自动选择
 host-suffix, 000webhost.com, 自动选择
+host-suffix, jetbrains.ru, 自动选择
 host-suffix, jetbrains.space, 自动选择
 host-suffix, jetbrains.team, 自动选择
 host-suffix, jetfuelapp.com, 自动选择
@@ -14048,10 +14049,10 @@ host-suffix, jinrizhiyi.news, 自动选择
 host-suffix, jintian.net, 自动选择
 host-suffix, jinx.com, 自动选择
 host-suffix, jira-tcsbank.ru, 自动选择
-host-suffix, jira.com, 自动选择
-host-suffix, info-graf.fr, 自动选择
+host-suffix, bmw-motorrad.si, 自动选择
 host-suffix, 12diasderegalosdeitunes.pe, 自动选择
-host-suffix, visaeverywhereshop.com, 自动选择
+host-suffix, cdnlab.live, 自动选择
+host-suffix, jiuse.ai, 自动选择
 host-suffix, xbox360.eu, 自动选择
 host-suffix, jiuse.icu, 自动选择
 host-suffix, jiuse.io, 自动选择
@@ -18113,7 +18114,7 @@ host-suffix, okx-dns.com, 自动选择
 host-suffix, okx-dns1.com, 自动选择
 host-suffix, okx-dns2.com, 自动选择
 host-suffix, okx.ac, 自动选择
-host-suffix, okx.cab, 自动选择
+host-suffix, jitouch.com, 自动选择
 host-suffix, okx.com, 自动选择
 host-suffix, whitesaas.com, 自动选择
 host-suffix, older-women-movies.com, 自动选择
@@ -23171,7 +23172,7 @@ host-suffix, tibetpolicy.eu, 自动选择
 host-suffix, vpnhub.com, 自动选择
 host-suffix, tibetsociety.com, 自动选择
 host-suffix, tibetsun.com, 自动选择
-host-suffix, jitsi.org, 自动选择
+host-suffix, tibetsupportgroup.org, 自动选择
 host-suffix, tibetswiss.ch, 自动选择
 host-suffix, tibettelegraph.com, 自动选择
 host-suffix, tibettimes.net, 自动选择
@@ -24625,7 +24626,7 @@ host-suffix, visaeurope.at, 自动选择
 host-suffix, visaeurope.ch, 自动选择
 host-suffix, visaeurope.lu, 自动选择
 host-suffix, visaeurope.si, 自动选择
-host-suffix, jiuse.ai, 自动选择
+host-suffix, visaeverywhereshop.com, 自动选择
 host-suffix, visafintechfasttrack.com, 自动选择
 host-suffix, visafulfillment.com, 自动选择
 host-suffix, visagiftcard.us, 自动选择

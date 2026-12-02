@@ -523,6 +523,7 @@ rules:
 - DOMAIN-SUFFIX,apple-store.net,Apple
 - DOMAIN-SUFFIX,apple-store.wang,Apple
 - DOMAIN-SUFFIX,apple-studies.com,Apple
+- DOMAIN-SUFFIX,apple-support.akadns.net,Apple
 - DOMAIN-SUFFIX,apple-usa.net,Apple
 - DOMAIN-SUFFIX,apple-watch.com.ru,Apple
 - DOMAIN-SUFFIX,apple.ae,Apple
@@ -546,6 +547,7 @@ rules:
 - DOMAIN-SUFFIX,apple.co.uk,Apple
 - DOMAIN-SUFFIX,apple.com,Apple
 - DOMAIN-SUFFIX,apple.com.af,Apple
+- DOMAIN-SUFFIX,apple.com.akadns.net,Apple
 - DOMAIN-SUFFIX,apple.com.au,Apple
 - DOMAIN-SUFFIX,apple.com.bo,Apple
 - DOMAIN-SUFFIX,apple.com.br,Apple
@@ -553,6 +555,7 @@ rules:
 - DOMAIN-SUFFIX,apple.com.co,Apple
 - DOMAIN-SUFFIX,apple.com.de,Apple
 - DOMAIN-SUFFIX,apple.com.do,Apple
+- DOMAIN-SUFFIX,apple.com.edgekey.net,Apple
 - DOMAIN-SUFFIX,apple.com.gr,Apple
 - DOMAIN-SUFFIX,apple.com.gy,Apple
 - DOMAIN-SUFFIX,apple.com.jm,Apple
@@ -1154,6 +1157,7 @@ rules:
 - DOMAIN-SUFFIX,casquesbeatsaudio.com,Apple
 - DOMAIN-SUFFIX,catalina.hk,Apple
 - DOMAIN-SUFFIX,cdn-apple.com,Apple
+- DOMAIN-SUFFIX,cdn-apple.com.akadns.net,Apple
 - DOMAIN-SUFFIX,cheap-beats-by-dre.net,Apple
 - DOMAIN-SUFFIX,cheap-beatsbydre.com,Apple
 - DOMAIN-SUFFIX,cheapbagshoes.com,Apple
@@ -1369,7 +1373,9 @@ rules:
 - DOMAIN-SUFFIX,icloud-sandbox.com,Apple
 - DOMAIN-SUFFIX,icloud.ch,Apple
 - DOMAIN-SUFFIX,icloud.com,Apple
+- DOMAIN-SUFFIX,icloud.com.akadns.net,Apple
 - DOMAIN-SUFFIX,icloud.com.cn,Apple
+- DOMAIN-SUFFIX,icloud.com.edgekey.net,Apple
 - DOMAIN-SUFFIX,icloud.de,Apple
 - DOMAIN-SUFFIX,icloud.ee,Apple
 - DOMAIN-SUFFIX,icloud.fi,Apple
@@ -1596,6 +1602,7 @@ rules:
 - DOMAIN-SUFFIX,lojaiphone.com.br,Apple
 - DOMAIN-SUFFIX,lovebeatsdr.com,Apple
 - DOMAIN-SUFFIX,lovemarca.com,Apple
+- DOMAIN-SUFFIX,ls-apple.com.akadns.net,Apple
 - DOMAIN-SUFFIX,mac-mini.com,Apple
 - DOMAIN-SUFFIX,mac.com,Apple
 - DOMAIN-SUFFIX,mac.com.au,Apple
@@ -1742,6 +1749,7 @@ rules:
 - DOMAIN-SUFFIX,onlinemonsterbeatsonsale.com,Apple
 - DOMAIN-SUFFIX,onlyiphone5case.com,Apple
 - DOMAIN-SUFFIX,onsalekey.com,Apple
+- DOMAIN-SUFFIX,origin-apple.com.akadns.net,Apple
 - DOMAIN-SUFFIX,outletbeatsshop.com,Apple
 - DOMAIN-SUFFIX,overapple.com,Apple
 - DOMAIN-SUFFIX,pascherbeatsmonster.com,Apple
@@ -1753,6 +1761,7 @@ rules:
 - DOMAIN-SUFFIX,promonsterbeatsbydre.com,Apple
 - DOMAIN-SUFFIX,prostudiobeatscybersale.com,Apple
 - DOMAIN-SUFFIX,pullstring.net,Apple
+- DOMAIN-SUFFIX,push-apple.com.akadns.net,Apple
 - DOMAIN-SUFFIX,quatrowireless.com,Apple
 - DOMAIN-SUFFIX,quicktime.cc,Apple
 - DOMAIN-SUFFIX,quicktime.com,Apple
@@ -1865,7 +1874,6 @@ rules:
 - DOMAIN,appldnld.apple.com,Apple
 - DOMAIN,appldnld.g.aaplimg.com,Apple
 - DOMAIN,apple-tv-plus-press.apple.com,Apple
-- DOMAIN,apple.com.akadns.net,Apple
 - DOMAIN,appleid.cdn-apple.com,Apple
 - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net,Apple
 - DOMAIN,appleworldwidedeveloper.sc.omtrdc.net,Apple
@@ -1910,7 +1918,6 @@ rules:
 - DOMAIN,cma.itunes.apple.com,Apple
 - DOMAIN,cn-smp-paymentservices.apple.com,Apple
 - DOMAIN,communities.apple.com,Apple
-- DOMAIN,configuration-lb.ls-apple.com.akadns.net,Apple
 - DOMAIN,configuration.apple.com,Apple
 - DOMAIN,configuration.apple.com.akadns.net,Apple
 - DOMAIN,configuration.ls.apple.com,Apple
@@ -2025,7 +2032,6 @@ rules:
 - DOMAIN,probe.siri.apple.com,Apple
 - DOMAIN,prod-support.apple-support.akadns.net,Apple
 - DOMAIN,publicassets.cdn-apple.com,Apple
-- DOMAIN,push-apple.com.akadns.net,Apple
 - DOMAIN,radio.itunes.apple.com,Apple
 - DOMAIN,s.mzstatic.com,Apple
 - DOMAIN,s1.mzstatic.com,Apple
@@ -2090,7 +2096,6 @@ rules:
 - DOMAIN,weather-map.apple.com,Apple
 - DOMAIN,weather-map2.apple.com,Apple
 - DOMAIN,weatherkit.apple.com,Apple
-- DOMAIN,www-cdn.icloud.com.akadns.net,Apple
 - DOMAIN,www.apple.com,Apple
 - DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net,Apple
 - DOMAIN,www.support.apple.com,Apple

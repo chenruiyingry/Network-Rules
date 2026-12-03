@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d937cf3145c4e086d941df59fe718ae4b583e2a8/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5cd0bff8713cd111d97cda586078da09d150924f/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, 1password.drift.click, 自动选择
 host, 3dns-1.adobe.com, 自动选择
@@ -49,7 +49,6 @@ host, api.viu.now.com, 自动选择
 host, apkmirror.disqus.com, 自动选择
 host, apl-hamivideo.cdn.hinet.net, 自动选择
 host, apple-tv-plus-press.apple.com, 自动选择
-host, apple.com.akadns.net, 自动选择
 host, appleworldwidedeveloper.hb-api.omtrdc.net, 自动选择
 host, appleworldwidedeveloper.sc.omtrdc.net, 自动选择
 host, appsgenaiserver-pa.clients.google.com, 自动选择
@@ -101,7 +100,6 @@ host, clients1.google.com, 自动选择
 host, cloudaicompanion.googleapis.com, 自动选择
 host, cloudcode-pa.googleapis.com, 自动选择
 host, cloudsync-prod.s3.amazonaws.com, 自动选择
-host, configuration-lb.ls-apple.com.akadns.net, 自动选择
 host, copilot-proxy.githubusercontent.com, 自动选择
 host, copilot-telemetry-service.githubusercontent.com, 自动选择
 host, copilot-telemetry.githubusercontent.com, 自动选择
@@ -414,7 +412,6 @@ host, psg-int-eastus.cloudapp.net, 自动选择
 host, pubg1.battleye.com, 自动选择
 host, public-us-pingsx.api.clonoth.com, 自动选择
 host, publicca.googleapis.com, 自动选择
-host, push-apple.com.akadns.net, 自动选择
 host, pvr-hamivideo.cdn.hinet.net, 自动选择
 host, q676790b.pmhcjk.com, 自动选择
 host, qualcomm.sc.omtrdc.net, 自动选择
@@ -767,7 +764,6 @@ host, wwis-dubc1-vip96.adobe.com, 自动选择
 host, wwis-dubc1-vip97.adobe.com, 自动选择
 host, wwis-dubc1-vip98.adobe.com, 自动选择
 host, wwis-dubc1-vip99.adobe.com, 自动选择
-host, www-cdn.icloud.com.akadns.net, 自动选择
 host, www.microsoft.com, 自动选择
 host, www.quora.com.cdn.cloudflare.net, 自动选择
 host, xtls.github.io, 自动选择

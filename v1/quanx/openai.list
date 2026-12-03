@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d937cf3145c4e086d941df59fe718ae4b583e2a8/geo/geosite/openai.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5cd0bff8713cd111d97cda586078da09d150924f/geo/geosite/openai.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, openaiapi-site.azureedge.net, OpenAI
 host, openaiassets.blob.core.windows.net, OpenAI

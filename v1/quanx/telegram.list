@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5cd0bff8713cd111d97cda586078da09d150924f/geo/geosite/telegram.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/54d457cd387fbc64e10b66266406389a669c8156/geo/geosite/telegram.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, cdn-telegram.org, Telegram
 host-suffix, comments.app, Telegram

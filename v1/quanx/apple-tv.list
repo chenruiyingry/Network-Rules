@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5cd0bff8713cd111d97cda586078da09d150924f/geo/geosite/apple-tvplus.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/54d457cd387fbc64e10b66266406389a669c8156/geo/geosite/apple-tvplus.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, apple-tv-plus-press.apple.com, AppleTV
 host, hls-amt.itunes.apple.com, AppleTV

@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8461da715c5570fd691cd5467cc3b19718ff2cae/geo/geosite/youtube.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/3acd6e891eec507cd083bcc0753b16fb78f130c7/geo/geosite/youtube.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, yt3.googleusercontent.com, Youtube
 host-suffix, youtube, Youtube

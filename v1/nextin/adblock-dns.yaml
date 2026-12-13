@@ -236,6 +236,7 @@ payload:
 - +.a.armystar.com
 - +.a.baidinet.com
 - +.a.baidu.com
+- +.a.baomihua.com
 - +.a.bfking.cn
 - +.a.dangdang.com
 - +.a.dyjqd.com
@@ -441,6 +442,7 @@ payload:
 - +.ad.shobo.cn
 - +.ad.shunchangzhixing.com
 - +.ad.sina.com.cn
+- +.ad.snappea.com
 - +.ad.southcn.com
 - +.ad.tencentmusic.com
 - +.ad.thinkmedia.cn
@@ -1291,7 +1293,6 @@ payload:
 - +.axbdlox.cn
 - +.axvrtzk.top
 - +.ay.eastmoney.com
-- +.ayayzx.cn
 - +.az.appstore.vivo.com.cn
 - +.azdxypf.cn
 - +.azu0jytzgm.com
@@ -1414,6 +1415,7 @@ payload:
 - +.biqubao.com
 - +.bisimai.com
 - +.bitbrowse.oss-cn-hongkong.aliyuncs.com
+- +.biti-codes.io
 - +.biz.gexing.com
 - +.biz5.sandai.net
 - +.bj.ad.track.66mobi.com
@@ -1663,6 +1665,7 @@ payload:
 - +.cn-hangzhou.dualstack.log.usd.alibabadns.com
 - +.cn-qingdao.dualstack.log.usd.alibabadns.com
 - +.cn-zhangjiakou.dualstack.log.usd.alibabadns.com
+- +.cn4-rum-openway.guance.com
 - +.cnaa123.com
 - +.cname-asia-comonrt-stsdk.vivoglobal.com
 - +.cname-asia-st-exappupgrade.vivoglobal.com
@@ -1700,6 +1703,7 @@ payload:
 - +.collect-sg.moomoobull.com.eo.dnse2.com
 - +.collect.alipay.com
 - +.collect.babybus.com
+- +.collect.camera360.com
 - +.collect.hupu.com
 - +.collect.iteam-dress.com
 - +.collect.kugou.com
@@ -1743,7 +1747,6 @@ payload:
 - +.coral-task.uc.cn
 - +.coreldrawchina.com
 - +.corp.meitu.com
-- +.correoas.bond
 - +.coumie.top
 - +.count.7m.com.cn
 - +.count.candou.com
@@ -1759,6 +1762,7 @@ payload:
 - +.countly-rel-usa.haimacloud.com
 - +.countly.dev.chnapss.com
 - +.countly.growatt.com
+- +.countly.haimawan.com
 - +.countly.mail.163.com
 - +.countpvn.light.fang.com
 - +.countubn.light.soufun.com
@@ -1770,7 +1774,6 @@ payload:
 - +.cpanclean.cn
 - +.cpc.cc
 - +.cpmoz.com
-- +.cpmq.cn
 - +.cpoml.iask.sina.com.cn
 - +.cpro.baidu.com
 - +.cpro.bdrmb.cn
@@ -1923,6 +1926,7 @@ payload:
 - +.dcc-awareness-cn.heytapmobi.com
 - +.dcintl.push.heytapmobi.com
 - +.dd.browser.360.cn
+- +.ddapp.cn
 - +.ddr.b580ace0535.com
 - +.de-gdpr-err-up.vivoglobal.com
 - +.de.as.pptv.com
@@ -1965,12 +1969,19 @@ payload:
 - +.dhlecers.cc
 - +.dhlepicers.cc
 - +.dhlepscers.cc
+- +.dhliecers.cc
+- +.dhlirstoaw.cc
+- +.dhllrstoaw.cc
+- +.dhlrrstoaw.cc
+- +.dhlrsstoaw.cc
+- +.dhlrsttoaw.cc
 - +.dialogue32.com
 - +.diannaodian.com
 - +.dianru.com
 - +.dianying-1304791696.cos.ap-shanghai.myqcloud.com
 - +.dig.lianjia.com
 - +.dig.zjurl.cn
+- +.digibizhub.com
 - +.digital-control.com.cn
 - +.dingbu.bj.bcebos.com
 - +.dipan.com
@@ -1980,6 +1991,7 @@ payload:
 - +.display.360totalsecurity.com
 - +.display.itmemo.cn
 - +.djfsml.com
+- +.djs.baomihua.com
 - +.dl-vip.bav.baidu.com
 - +.dl.37wan.cn
 - +.dl.ops.baidu.com
@@ -2511,8 +2523,6 @@ payload:
 - +.global-report.ml.youngjoygame.com
 - +.global-staticplat.cdn.bcebos.com
 - +.globalvideo.cdn.pandora.intl.xiaomi.com
-- +.gls-gromup.click
-- +.gls-gronup.click
 - +.glwxw.net
 - +.gma.alicdn.com
 - +.gndrzx.cn
@@ -2684,10 +2694,6 @@ payload:
 - +.hijack.baidu.com
 - +.hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
 - +.hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
-- +.hisearch-dra.dt.dbankcloud.com
-- +.hisearch-drcn.dt.dbankcloud.com
-- +.hisearch-dre.dt.dbankcloud.com
-- +.hisearch-drru.dt.dbankcloud.com
 - +.histar.com
 - +.hivecn.cn
 - +.hj217.com
@@ -2718,7 +2724,6 @@ payload:
 - +.honorsearch-dra.hiboard.hihonorcloud.com
 - +.honorsearch-drcn.hiboard.hihonorcloud.com
 - +.honorsearch-dre.hiboard.hihonorcloud.com
-- +.hopemobi.net
 - +.hot.m.shouji.360tpcdn.com
 - +.hotchat-im.iqiyi.com
 - +.houyi.kkmh.com
@@ -2731,7 +2736,6 @@ payload:
 - +.hq-tracking.qq.com
 - +.hqcqz2.cn
 - +.hr.tv.global.mi.com
-- +.hreport.meituan.com
 - +.hsehk.cn
 - +.hsrgnac.cn
 - +.hsych.com
@@ -2848,7 +2852,6 @@ payload:
 - +.ibwm5lynb6.com
 - +.ic.ksosoft.com
 - +.ic.snssdk.com
-- +.ic.wps.cn
 - +.ichc1.xinglinpukang.com
 - +.icons.mydrivers.com
 - +.iconworkshop.cn
@@ -2870,7 +2873,6 @@ payload:
 - +.idubwz.cn
 - +.idx.m.hub.sandai.net
 - +.iemiq.com
-- +.ietheivaicai.com
 - +.ifacelog.iqiyi.com
 - +.ifawj9hvvl.com
 - +.iflyad.bj.openstorage.cn
@@ -3020,6 +3022,7 @@ payload:
 - +.ip.tianqiapi.com
 - +.ip.xindong.com
 - +.ipad.pc899.cn
+- +.ipengtai.huanqiu.com
 - +.ipinyou.com
 - +.ipinyou.com.cn
 - +.iplogger.cn
@@ -3058,6 +3061,7 @@ payload:
 - +.ja1.gamersky.com
 - +.ja2.gamersky.com
 - +.jab88.com
+- +.jaccsz.com
 - +.janapi.jd.com
 - +.japps.cn
 - +.jb.ecar168.cn
@@ -3169,6 +3173,7 @@ payload:
 - +.kefuzixun.cn
 - +.kefuzixun.net
 - +.kepler.jd.com
+- +.keydot.net
 - +.kf.qingwk.com
 - +.kf4kwomxhl.com
 - +.kga9szxosa.appspot.com
@@ -3325,7 +3330,6 @@ payload:
 - +.livewebbs2pcdn.msstatic.com
 - +.liyelaowu.cn
 - +.ljsyxx.cn
-- +.lkme.cc
 - +.lls11100ko.com
 - +.lm.ijq.tv
 - +.lm.tv.sohu.com
@@ -3378,7 +3382,6 @@ payload:
 - +.log-upload-os.mihoyo.com
 - +.log-upload-v6.mihoyo.com
 - +.log-upload.mihoyo.com
-- +.log-vip-ssl.xunlei.com
 - +.log-yex.youdao.com
 - +.log.51changdu.com
 - +.log.9wuli.com
@@ -3392,12 +3395,10 @@ payload:
 - +.log.avlyun.com
 - +.log.banjixiaoguanjia.com
 - +.log.bitauto.com
-- +.log.cece.com
 - +.log.china.cn
 - +.log.cmbchina.com
 - +.log.cs.pp.cn
 - +.log.dc.cn.happyelements.com
-- +.log.doubao.com
 - +.log.eu.xiaoyi.com
 - +.log.flight.qunar.com
 - +.log.game.qcplay.com
@@ -3416,16 +3417,13 @@ payload:
 - +.log.mileinfo.cc
 - +.log.mix.sina.com.cn
 - +.log.music.baidu.com
-- +.log.news.baidu.com
 - +.log.ntyy888.com
 - +.log.nuomi.com
 - +.log.qiniuapi.com
 - +.log.qookkagames.com
 - +.log.quwentxw.com
 - +.log.qvb.qcloud.com
-- +.log.s.sm.cn
 - +.log.sina.cn
-- +.log.skyroam.com.cn
 - +.log.snssdk.com
 - +.log.tbs.qq.com
 - +.log.tec73.com
@@ -3444,7 +3442,6 @@ payload:
 - +.log.wechatpay.cn
 - +.log.weixin.qq.com
 - +.log.wifi.com
-- +.log.wiodo.tech
 - +.log.wqxsw.com
 - +.log.wtlogin.qq.com
 - +.log.xiaoyi.com
@@ -3471,7 +3468,6 @@ payload:
 - +.log2.sina.cn
 - +.log2.wanmei.com
 - +.log2.zuimeitianqi.com
-- +.log3-applog-hl.fqnovel.com
 - +.log3-applog-lf.fqnovel.com
 - +.log3-applog.fqnovel.com
 - +.log3-misc-lf.amemv.com
@@ -3481,10 +3477,8 @@ payload:
 - +.log3-normal-lq.toutiaoapi.com
 - +.log3.qishui.com
 - +.log31-normal-no1a.tiktokv.eu
-- +.log5-applog-hl.fqnovel.com
 - +.log5-applog-hl.zijieapi.com
 - +.log5-applog-lf.zijieapi.com
-- +.log5-applog.fqnovel.com
 - +.log5-misc-hl.amemv.com
 - +.log5-misc-lf.amemv.com
 - +.log5-misc-lq.amemv.com
@@ -3522,12 +3516,9 @@ payload:
 - +.logs-bigdata.yeehaw.com.cn
 - +.logs.51cto.com
 - +.logs.amap.com
-- +.logs.av380.net
 - +.logs.chelaile.net.cn
 - +.logs.game.qq.com
 - +.logs.gshopper.com
-- +.logs.luojilab.com
-- +.logs.yiworld.com
 - +.logsdk.klingai.com
 - +.logsdk.qq.com
 - +.logserversavedata-de.oss-eu-central-1.aliyuncs.com
@@ -3549,7 +3540,6 @@ payload:
 - +.logtake.weidian.com
 - +.logtj.kugou.com
 - +.logupdate.avlyun.sec.miui.com
-- +.logv2.ireader.com
 - +.logwebs.kugou.com
 - +.lomark.cn
 - +.lookup.api.bsb.baidu.com
@@ -3670,7 +3660,6 @@ payload:
 - +.memelq.acs.org
 - +.mepodownload.mediatek.com
 - +.mercury-sdk.snssdk.com
-- +.mercury.jd.com
 - +.message.meitu.com
 - +.meta.video.qiyi.com
 - +.metaversemolecule.com
@@ -3679,7 +3668,6 @@ payload:
 - +.metric-sz.ccd.cmbchina.com
 - +.metric.huya.com
 - +.metric.nuonuo.com
-- +.metrics-cloud-gaming.crtrcloud.com
 - +.metrics-dra.dt.dbankcloud.cn
 - +.metrics-dra.dt.dbankcloud.com
 - +.metrics-drcn.dt.dbankcloud.cn
@@ -3961,6 +3949,7 @@ payload:
 - +.news.reedexpo.com.cn
 - +.newspush.sinajs.cn
 - +.nex.163.com
+- +.nfa.jd.com
 - +.ng2y405w3y.com
 - +.nh3q4ucdlb.com
 - +.nhcdn.cn
@@ -3998,7 +3987,6 @@ payload:
 - +.nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
 - +.ntfsformac.cc
 - +.ntfsformac.cn
-- +.nuffnang.com.cn
 - +.o.027eat.com
 - +.o.lenovo.com
 - +.o.rosettastone.cn
@@ -4292,8 +4280,6 @@ payload:
 - +.posthog.levacp.com
 - +.pp-cdnfile1pcdn.msstatic.com
 - +.pp2.pptv.com
-- +.pplaxs.bond
-- +.pplaxv.click
 - +.pqjprom.cn
 - +.pr.nss.netease.com
 - +.prd-collect-llm.xverse.cn
@@ -4623,6 +4609,7 @@ payload:
 - +.s.bdstatic.com
 - +.s.btime.com
 - +.s.c-ctrip.com
+- +.s.doyo.cn
 - +.s.f.360.cn
 - +.s.faloo.com
 - +.s.img.mix.sina.com.cn
@@ -5439,11 +5426,14 @@ payload:
 - +.truly0-nisi31.cfd
 - +.truly1-aut11.cfd
 - +.truly1-sit6.cfd
+- +.truly2-est68.cfd
 - +.truly3-dolores2.cfd
 - +.truly3-tempore86.cfd
 - +.truly4-perferendis49.cfd
 - +.truly4-sit45.cfd
 - +.truly4-totam99.cfd
+- +.truly5-nulla49.cfd
+- +.truly5-voluptates46.cfd
 - +.truly6-sed84.cfd
 - +.truly7-rerum96.cfd
 - +.truly8-alias34.cfd
@@ -5843,7 +5833,6 @@ payload:
 - +.wmmax.com
 - +.wndj.net
 - +.wnp.com
-- +.wnsmusic.qq.com
 - +.wol-user-analytics.infoplaza.workers.dev
 - +.woniu.com
 - +.woocall.sina.com.cn
@@ -5868,7 +5857,16 @@ payload:
 - +.wslog-global-dual.coolhcloud.com
 - +.wslog-global-dual.coolzcloud.com
 - +.wtisvzk.cc
+- +.wtsvzk.click
+- +.wtsvzn.click
+- +.wtsvzq.click
+- +.wtsvzt.click
+- +.wtsvzv.click
+- +.wtsvzw.click
 - +.wtsvzx.click
+- +.wtsvzy.click
+- +.wtsvzzk.cc
+- +.wttsvzk.cc
 - +.wukongtongji.com
 - +.wuliao.jingyanben.com
 - +.wuliao.juqingba.cn
@@ -5891,7 +5889,6 @@ payload:
 - +.www.spojrzenia.com
 - +.www.ttyyuuoo.com
 - +.www.v61.com
-- +.www.wowjs.1www.cn
 - +.www.wowostar.cn
 - +.www.xpdyqax.cn
 - +.www.yuyue008.cn
@@ -5905,7 +5902,6 @@ payload:
 - +.wxa.wxs.qq.com
 - +.wxaintpcos.wxqcloud.qq.com.cn
 - +.wxhawk.aoscdn.com
-- +.wxmini-log.hortorgames.com
 - +.wxsmw.wxs.qq.com
 - +.wxsnsad.tc.qq.com
 - +.wxsnsdy.tc.qq.com
@@ -6023,6 +6019,7 @@ payload:
 - +.yhdm.hl.cn
 - +.yhz18.com
 - +.yicha.cn
+- +.yidu.cc
 - +.yifayiapp.oss-cn-hongkong.aliyuncs.com
 - +.yihubaiying.com
 - +.yijfdsu.cn

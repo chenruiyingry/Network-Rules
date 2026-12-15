@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/113ba83fab9e7ac20a4ea7608764270ec7baa662/geo/geosite/cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/7f884e9a477d37cc3b913c72d71ad0e29da674d7/geo/geosite/cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, alibaba, DIRECT
 host-suffix, yun, DIRECT

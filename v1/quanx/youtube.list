@@ -1,12 +1,13 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/7f884e9a477d37cc3b913c72d71ad0e29da674d7/geo/geosite/youtube.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/fa9e75a7bee7fd9785e72cb6ecae4066373c3240/geo/geosite/youtube.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, yt3.googleusercontent.com, Youtube
 host-suffix, youtube, Youtube
-host-suffix, youtube.ru, Youtube
-host-suffix, youtube.iq, Youtube
+host-suffix, youtube.sa, Youtube
+host-suffix, youtube.by, Youtube
 host-suffix, ytimg.com, Youtube
 host-suffix, withyoutube.com, Youtube
 host-suffix, youtu.be, Youtube
+host-suffix, youtube-3rd-party.com, Youtube
 host-suffix, youtube-nocookie.com, Youtube
 host-suffix, yt.be, Youtube
 host-suffix, youtube.ae, Youtube
@@ -19,7 +20,7 @@ host-suffix, youtube.be, Youtube
 host-suffix, youtube.bg, Youtube
 host-suffix, youtube.bh, Youtube
 host-suffix, youtube.bo, Youtube
-host-suffix, youtube.by, Youtube
+host-suffix, youtube.rs, Youtube
 host-suffix, youtube.ca, Youtube
 host-suffix, youtube.cat, Youtube
 host-suffix, youtube.ch, Youtube
@@ -35,7 +36,7 @@ host-suffix, youtubefanfest.com, Youtube
 host-suffix, youtubeeducation.com, Youtube
 host-suffix, youtube.vn, Youtube
 host-suffix, youtube.uy, Youtube
-host-suffix, youtube.ug, Youtube
+host-suffix, youtube.ru, Youtube
 host-suffix, youtube.ua, Youtube
 host-suffix, youtube.tv, Youtube
 host-suffix, youtube.tn, Youtube
@@ -48,11 +49,11 @@ host-suffix, youtube.com, Youtube
 host-suffix, youtube.si, Youtube
 host-suffix, youtube.sg, Youtube
 host-suffix, youtube.se, Youtube
-host-suffix, youtube.sa, Youtube
 host-suffix, youtube.ee, Youtube
+host-suffix, youtube.ug, Youtube
 host-suffix, googlevideo.com, Youtube
+host-suffix, youtube.lk, Youtube
 host-suffix, youtube.qa, Youtube
-host-suffix, youtube.rs, Youtube
 host-suffix, youtube.pt, Youtube
 host-suffix, youtube.pr, Youtube
 host-suffix, youtube.pl, Youtube
@@ -75,7 +76,7 @@ host-suffix, youtube.ly, Youtube
 host-suffix, youtube.lv, Youtube
 host-suffix, youtube.lu, Youtube
 host-suffix, youtube.lt, Youtube
-host-suffix, youtube.lk, Youtube
+host-suffix, youtube.ro, Youtube
 host-suffix, youtube.la, Youtube
 host-suffix, youtube.kz, Youtube
 host-suffix, youtube.kr, Youtube
@@ -83,7 +84,7 @@ host-suffix, youtube.jp, Youtube
 host-suffix, youtube.jo, Youtube
 host-suffix, youtube.it, Youtube
 host-suffix, youtube.is, Youtube
-host-suffix, youtube.ro, Youtube
+host-suffix, youtube.iq, Youtube
 host-suffix, youtube.in, Youtube
 host-suffix, youtube.ie, Youtube
 host-suffix, youtube.hu, Youtube

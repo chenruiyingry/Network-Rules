@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/7f884e9a477d37cc3b913c72d71ad0e29da674d7/geo/geosite/gfw.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/fa9e75a7bee7fd9785e72cb6ecae4066373c3240/geo/geosite/gfw.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, kik.com, GFW
 host-suffix, shenzhoufilm.com, GFW

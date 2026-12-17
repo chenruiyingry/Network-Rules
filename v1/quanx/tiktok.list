@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/ab6b1e7b298350bc45f9cbcb318b98ea392749fe/geo/geosite/tiktok.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08/geo/geosite/tiktok.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, bytedapm.com, TikTok
 host-suffix, muscdn.com, TikTok

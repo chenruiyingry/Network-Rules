@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/ab6b1e7b298350bc45f9cbcb318b98ea392749fe/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, 1password.drift.click, 自动选择
 host, 3dns-1.adobe.com, 自动选择
@@ -851,7 +851,7 @@ host-suffix, apple, 自动选择
 host-suffix, android, 自动选择
 host-suffix, amazon, 自动选择
 host-suffix, jfengtime.com, 自动选择
-host-suffix, binancezh.kim, 自动选择
+host-suffix, besterpornos.com, 自动选择
 host-suffix, 12joursdecadeauxdeitunes.com, 自动选择
 host-suffix, 12vpn.com, 自动选择
 host-suffix, 12vpn.net, 自动选择
@@ -3078,7 +3078,7 @@ host-suffix, artnudegalleries.com, 自动选择
 host-suffix, artoferotica.info, 自动选择
 host-suffix, artstation.com, 自动选择
 host-suffix, artstationmedia.com, 自动选择
-host-suffix, artstor.org, 自动选择
+host-suffix, jiuse6666.com, 自动选择
 host-suffix, artstorm.com, 自动选择
 host-suffix, arvanstorage.ir, 自动选择
 host-suffix, arweave.org, 自动选择
@@ -3668,7 +3668,7 @@ host-suffix, bad.news, 自动选择
 host-suffix, badaas.com, 自动选择
 host-suffix, badasianpussy.com, 自动选择
 host-suffix, badgen.net, 自动选择
-host-suffix, jiuse6666.com, 自动选择
+host-suffix, badiucao.com, 自动选择
 host-suffix, badjojo.com, 自动选择
 host-suffix, badoinkvr.com, 自动选择
 host-suffix, badsexygirl.com, 自动选择
@@ -4216,7 +4216,7 @@ host-suffix, bestchange.net, 自动选择
 host-suffix, bestchange.ru, 自动选择
 host-suffix, bestclouddrive.com, 自动选择
 host-suffix, bestdori.com, 自动选择
-host-suffix, besterpornos.com, 自动选择
+host-suffix, jiuse821.com, 自动选择
 host-suffix, bestescortgirls.nl, 自动选择
 host-suffix, bestfreecams.club, 自动选择
 host-suffix, bestfreesexgames.com, 自动选择
@@ -4410,7 +4410,7 @@ host-suffix, binancezh.co, 自动选择
 host-suffix, binancezh.com, 自动选择
 host-suffix, binancezh.info, 自动选择
 host-suffix, binancezh.ink, 自动选择
-host-suffix, jiuse.io, 自动选择
+host-suffix, binancezh.kim, 自动选择
 host-suffix, binancezh.link, 自动选择
 host-suffix, binancezh.live, 自动选择
 host-suffix, binancezh.mobi, 自动选择
@@ -14062,11 +14062,11 @@ host-suffix, jitouch.com, 自动选择
 host-suffix, jitsi.org, 自动选择
 host-suffix, jiuse.ai, 自动选择
 host-suffix, xboxlive.com, 自动选择
-host-suffix, postimages.org, 自动选择
+host-suffix, jiuse.icu, 自动选择
+host-suffix, jiuse.io, 自动选择
+host-suffix, artstor.org, 自动选择
 host-suffix, 12diasderegalosdeitunes.pe, 自动选择
-host-suffix, badiucao.com, 自动选择
-host-suffix, jiuse821.com, 自动选择
-host-suffix, jiuse822.com, 自动选择
+host-suffix, pshvpn.com, 自动选择
 host-suffix, jiuse823.com, 自动选择
 host-suffix, jivara.global, 自动选择
 host-suffix, jiyou520.com, 自动选择
@@ -18267,6 +18267,7 @@ host-suffix, opac-project.eu, 自动选择
 host-suffix, whitexxxtube.com, 自动选择
 host-suffix, openai.com, 自动选择
 host-suffix, openai.org, 自动选择
+host-suffix, openaifoundation.org, 自动选择
 host-suffix, openaimerge.com, 自动选择
 host-suffix, openamt.com, 自动选择
 host-suffix, openapiplatform.com, 自动选择
@@ -19592,7 +19593,7 @@ host-suffix, post852.com, 自动选择
 host-suffix, postbank.ir, 自动选择
 host-suffix, postegro.it, 自动选择
 host-suffix, postgresql.org, 自动选择
-host-suffix, jiuse.icu, 自动选择
+host-suffix, postimages.org, 自动选择
 host-suffix, postimg.cc, 自动选择
 host-suffix, postini.com, 自动选择
 host-suffix, postman.com, 自动选择
@@ -19804,7 +19805,7 @@ host-suffix, psbank.ru, 自动选择
 host-suffix, pscdn.co, 自动选择
 host-suffix, pscp.tv, 自动选择
 host-suffix, pse.is, 自动选择
-host-suffix, pshvpn.com, 自动选择
+host-suffix, jiuse822.com, 自动选择
 host-suffix, psiphon.ca, 自动选择
 host-suffix, psiphon3.com, 自动选择
 host-suffix, pskb.com, 自动选择
@@ -22628,6 +22629,7 @@ host-suffix, t2.ru, 自动选择
 host-suffix, t66y.com, 自动选择
 host-suffix, taa-usa.org, 自动选择
 host-suffix, taaze.tw, 自动选择
+host-suffix, tabbit.ai, 自动选择
 host-suffix, taboola.com, 自动选择
 host-suffix, tabooporn.tv, 自动选择
 host-suffix, tabooporns.com, 自动选择

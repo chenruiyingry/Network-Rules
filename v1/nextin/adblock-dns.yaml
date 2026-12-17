@@ -341,7 +341,6 @@ payload:
 - +.ad-host-backup-america.oss-us-west-1.aliyuncs.com
 - +.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 - +.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
-- +.ad-incentive.ximalaya.com
 - +.ad-log-upload-os.hoyoverse.com
 - +.ad-log-upload.mihoyo.com
 - +.ad-log.didiglobal.com
@@ -408,7 +407,6 @@ payload:
 - +.ad.itrwzs.cn
 - +.ad.iwhop.cn
 - +.ad.jia.360.cn
-- +.ad.jschina.com.cn
 - +.ad.ldplayer.net
 - +.ad.lelongpp.com
 - +.ad.lhyghh.cn
@@ -422,8 +420,6 @@ payload:
 - +.ad.missionhillschina.com
 - +.ad.mobile.youku.com
 - +.ad.moonton.cn
-- +.ad.new.oe.hmgreat.com
-- +.ad.nmjsjs.com
 - +.ad.nvdvr.cn
 - +.ad.ofweek.com
 - +.ad.open.api.jihuoniao.com
@@ -442,17 +438,14 @@ payload:
 - +.ad.shunchangzhixing.com
 - +.ad.sina.com.cn
 - +.ad.snappea.com
-- +.ad.southcn.com
 - +.ad.tencentmusic.com
 - +.ad.thinkmedia.cn
 - +.ad.thsi.cn
 - +.ad.toutiao.com
 - +.ad.us.sinaimg.cn
 - +.ad.v3mh.com
-- +.ad.v6.kuaishou.com
 - +.ad.weibo.com
 - +.ad.winrar.com.cn
-- +.ad.xhey.top
 - +.ad.ximalaya.com
 - +.ad.xlgogo.com
 - +.ad.xmydch.cn
@@ -462,7 +455,6 @@ payload:
 - +.ad.yicai.com
 - +.ad.youku.com
 - +.ad.zamae.cn
-- +.ad.zhuanzhuan.com
 - +.ad.zijieapi.com
 - +.ad.zui.com
 - +.ad.zuimeitianqi.com
@@ -485,7 +477,6 @@ payload:
 - +.adashx.m.taobao.com
 - +.adashx.ut.alibaba.com
 - +.adashx.ut.amap.com
-- +.adashx.ut.ele.me
 - +.adashx.ut.hzshudian.com
 - +.adashx.ut.lazada.com
 - +.adashx.ut.taobao.com
@@ -498,7 +489,6 @@ payload:
 - +.adashxgc.ut.taobao.com
 - +.adbd.liuxue86.com
 - +.adbehavior.wsa.ximalaya.com
-- +.adbehavior.ximalaya.com
 - +.adblock.sina.cn
 - +.adbox.sina.com.cn
 - +.adbxb.com
@@ -519,7 +509,6 @@ payload:
 - +.adgeo.163.com
 - +.adhdsb.cn
 - +.adim.pinduoduo.com
-- +.adimage.bwton.com
 - +.adimg.163.com
 - +.adimg.gslb.sinaedge.com
 - +.adimg.liba.com
@@ -545,7 +534,6 @@ payload:
 - +.adm.funshion.com
 - +.adm.xmfish.com
 - +.adm.zookingsoft.com
-- +.adm2.autoimg.cn
 - +.adm3.autoimg.cn
 - +.admaster.com.cn
 - +.admate.cn
@@ -571,7 +559,6 @@ payload:
 - +.ads-adnet-drcn.cloud.honor.com
 - +.ads-api-o.api.leiniao.com
 - +.ads-api.vivo.com
-- +.ads-dra.platform.hihonorcloud.com
 - +.ads-drcn.platform.hihonorcloud.com
 - +.ads-dre.platform.hihonorcloud.com
 - +.ads-drru.platform.hihonorcloud.com
@@ -630,7 +617,6 @@ payload:
 - +.ads.icloseli.cn
 - +.ads.inteyun.cn
 - +.ads.ishansong.com
-- +.ads.linkedin.cn
 - +.ads.manguoguo.com
 - +.ads.morefreegame.com
 - +.ads.music.126.net
@@ -845,7 +831,6 @@ payload:
 - +.ai.m.taobao.com
 - +.ai.taobao.com
 - +.aicleaner.shouji.360.cn
-- +.aihaoduo.cn
 - +.ailvgo.com
 - +.aiseet.aa.atianqi.com
 - +.aisnj.cn
@@ -963,7 +948,6 @@ payload:
 - +.analytics.umetrip.com.c.vedcdnlb.com
 - +.analytics.wangzhanmao.com
 - +.analytics.wanmei.com
-- +.analytics.webproxy.idc.chinamobile.com
 - +.analytics.weilanx.com
 - +.analytics.wondershare.cc
 - +.analytics.woozooo.com
@@ -1765,6 +1749,7 @@ payload:
 - +.countly.growatt.com
 - +.countly.haimawan.com
 - +.countly.mail.163.com
+- +.countly.ulanzistudio.com
 - +.countpvn.light.fang.com
 - +.countubn.light.soufun.com
 - +.cp.7y7.com
@@ -2200,7 +2185,6 @@ payload:
 - +.ent1.12584.cn
 - +.entree.igetget.com
 - +.entry.baidu.com
-- +.eo.dongdm.cn
 - +.eoyqzzk.cn
 - +.epaes.com.cn
 - +.epoch-id.cdo.heytapmobi.com
@@ -2297,6 +2281,7 @@ payload:
 - +.exrwl.com
 - +.ext.baidu.com
 - +.extlog.snssdk.com
+- +.eyiyoxz.xyz
 - +.eyp7uowejx.com
 - +.ez33.org.cn
 - +.ez4q2.cn
@@ -2418,6 +2403,7 @@ payload:
 - +.fucnm.com
 - +.fugetech.com
 - +.fumiad.dxys.pro
+- +.fun88.com
 - +.fusion.qq.com
 - +.fw.qq.com
 - +.fx455rrt4b.com
@@ -2719,7 +2705,6 @@ payload:
 - +.hly.com
 - +.hm.baidu.com
 - +.hm.e.shifen.com
-- +.hmdev.obs.cn-east-2.myhuaweicloud.com
 - +.hmjs.cnmo-img.com.cn
 - +.hmma.baidu.com
 - +.hnjgdl.geps.glodon.com
@@ -2803,7 +2788,6 @@ payload:
 - +.hub5u.sandai.net
 - +.hubble.netease.com
 - +.hubcloud.com.cn
-- +.hubiazhi.com
 - +.hubstat.sandai.net
 - +.hugelog.fcbox.com
 - +.hui.sohu.com
@@ -2812,7 +2796,6 @@ payload:
 - +.huishenghuiying.com.cn
 - +.huoche.com.cn
 - +.huodong.ios.shouji.360.cn
-- +.huodong.m.taobao.com
 - +.huodong.weibo.cn
 - +.huohuo.huamuwo.com
 - +.huoying666.com
@@ -2838,7 +2821,6 @@ payload:
 - +.hytzp.cn
 - +.hzsrfv.bond
 - +.i-fk.cn
-- +.i-insurance.finzfin.com
 - +.i-sg01a.ocloud.heytapmobi.com
 - +.i.go.sohu.com
 - +.i.pokerbros.net
@@ -2949,7 +2931,6 @@ payload:
 - +.imgstat.baidu.com
 - +.imindmap.cc
 - +.imlb2c.com
-- +.imop.com
 - +.imp-cmp.hismarttv.com
 - +.imp.ad.xelements.cn
 - +.imp.go.sohu.com
@@ -2993,7 +2974,6 @@ payload:
 - +.in-vpushonrt-stsdk.vivoglobal.com
 - +.in-vpushort-stsdk.vivoglobal.com
 - +.in.tv.global.mi.com
-- +.in.vipliangmei.com
 - +.in1.feed.uu.cc
 - +.inad.com
 - +.indoeasia.edm.globalsources.com
@@ -3023,6 +3003,7 @@ payload:
 - +.integrityoutpost.shop
 - +.intely.cn
 - +.inter.youdao.com
+- +.interactive.huanqiu.com
 - +.interface.bilibili.com
 - +.interiaplzerostore.edgeone.dev
 - +.intl-sdklog.whyrtc.com
@@ -3179,7 +3160,6 @@ payload:
 - +.kaikai168.cn
 - +.kaimaohong20.cn
 - +.kajicam.com
-- +.kandel.cn
 - +.kanuomei.com
 - +.kb894lngt.com
 - +.kbae.qiqqh.cn
@@ -3346,7 +3326,6 @@ payload:
 - +.liyelaowu.cn
 - +.ljsyxx.cn
 - +.lkme.cc
-- +.lls11100ko.com
 - +.lm.ijq.tv
 - +.lm.tv.sohu.com
 - +.lm1.tuliu.com
@@ -3973,6 +3952,7 @@ payload:
 - +.net.daraz.lk
 - +.net.daraz.pk
 - +.netapm.music.163.com
+- +.netflixapp.com.cn
 - +.netstat.yunnan.cn
 - +.networkbench.com
 - +.new.915yzt.cn
@@ -4335,6 +4315,7 @@ payload:
 - +.promotion.xmeye.net
 - +.promotionad.nvcam.net
 - +.protostats.bigo.sg
+- +.proventalvorai.com
 - +.prt-stsdk.vivo.com.cn
 - +.prw.lenovomm.com
 - +.ps2.gamedl.qq.com
@@ -4430,6 +4411,7 @@ payload:
 - +.qishui.bj.cn
 - +.qixiwangluo.com
 - +.qiyou.com
+- +.qkixeld.xyz
 - +.qmas.xueqiu.com
 - +.qmlog.baertt.com
 - +.qn-cdnfile1pcdn.msstatic.com
@@ -5036,6 +5018,7 @@ payload:
 - +.stat.it168.com
 - +.stat.iteye.com
 - +.stat.jc001.cn
+- +.stat.joinf.com
 - +.stat.le.com
 - +.stat.m.360.cn
 - +.stat.m.jd.com
@@ -5110,6 +5093,7 @@ payload:
 - +.stats.us-light-edge.com
 - +.stats.v.duowan.com
 - +.stats.wappkit.com
+- +.stats.wiirhan.top
 - +.stats.zynreel.com
 - +.statscollector-1-asia.agora.io
 - +.statscollector-1-europe.agora.io
@@ -5224,6 +5208,7 @@ payload:
 - +.target.pwccn.com
 - +.tbm.snssdk.com
 - +.tbsone.imtt.qq.com
+- +.tc-conieer.com
 - +.tc.qzwxrtyk.com
 - +.tc.vbnmhjlp.com
 - +.tc.zxcvbnml.com
@@ -5649,6 +5634,7 @@ payload:
 - +.us-datareceiver.aki-game.net
 - +.us-dw-collect.ksord.com
 - +.us.api.micloud.xiaomi.net
+- +.us.log.xcthings.com
 - +.us.tv.global.mi.com
 - +.us1-rum-openway.guance.com
 - +.usa01-client-report.honkaiimpact3.com
@@ -5820,7 +5806,6 @@ payload:
 - +.web-sentry.kurogame.net
 - +.web-trace.ksapisrv.com
 - +.web.17173.com
-- +.web.900.la
 - +.web.m182.vhostgo.com
 - +.web.novogene.com
 - +.web.vip.miui.com
@@ -5846,6 +5831,7 @@ payload:
 - +.wenku-cms.bj.bcebos.com
 - +.wenxue.youzhicn.com
 - +.wetelemetry.weixin.qq.com
+- +.wftihvn.xyz
 - +.whfpbc.99.com.cn
 - +.widget.weibo.com
 - +.wifi33.com
@@ -6038,7 +6024,6 @@ payload:
 - +.xunyyymdfv.oss-cn-hongkong.aliyuncs.com
 - +.xvhttu3c9.com
 - +.xww.bucea.edu.cn
-- +.xxguan.cn
 - +.xy-ad.cname.xyniubi.com
 - +.xy.com
 - +.xycdn.com
@@ -6064,7 +6049,6 @@ payload:
 - +.ydmob.com
 - +.ydpushserver.youdao.com
 - +.ye.dun.163yun.com
-- +.yemnn.cn
 - +.yeql3hzbd.com
 - +.yfghrey-1433552157.cos.ap-hongkong.myqcloud.com
 - +.ygwdai.cn
@@ -6084,7 +6068,6 @@ payload:
 - +.yinghuadongman.hl.cn
 - +.yingkebao.top
 - +.yingxiao.baidu.com
-- +.yinyuehu.cn
 - +.yiqifa.com
 - +.yitongwl.cn
 - +.yiwk.com
@@ -6153,7 +6136,6 @@ payload:
 - +.z9sab7vr0b.com
 - +.za-p.vivoglobal.com
 - +.za.tv.global.mi.com
-- +.zaixianvip.cn
 - +.zamplus.com
 - +.zanox.com.cn
 - +.zantainet.com
@@ -6188,7 +6170,6 @@ payload:
 - +.zhihu-web-analytics.zhihu.com.eo.dnse0.com
 - +.zhihu.xmcimg.com
 - +.zhiziyun.com
-- +.zhlzdhr.cn
 - +.zhongguociwang.com
 - +.zhongkaowu.com
 - +.zhugeapi.com
@@ -6197,7 +6178,6 @@ payload:
 - +.zhwnlapi.etouch.cn
 - +.ziio.oss-ap-southeast-1.aliyuncs.com
 - +.zio.xcar.com.cn
-- +.zixunkefu.net
 - +.zmdesf.cn
 - +.zmg15qfvi.com
 - +.zmhqhuq.cn
@@ -6220,7 +6200,6 @@ payload:
 - +.zyxyfy.com
 - +.zz.bdstatic.com
 - +.zzisnvb.cn
-- +.zzrcz.com
 - +.zztxr.cn
 - +.zzz-log-upload-os.hoyoverse.com
 - +.zzz-log-upload.mihoyo.com

@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/fa9e75a7bee7fd9785e72cb6ecae4066373c3240/geo/geosite/openai.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/ab6b1e7b298350bc45f9cbcb318b98ea392749fe/geo/geosite/openai.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, openaiapi-site.azureedge.net, OpenAI
 host, openaiassets.blob.core.windows.net, OpenAI
@@ -7,15 +7,16 @@ host, openaicom.imgix.net, OpenAI
 host, openaicomproductionae4b.blob.core.windows.net, OpenAI
 host, production-openaicom-storage.azureedge.net, OpenAI
 host-suffix, openai.org, OpenAI
-host-suffix, openaimerge.com, OpenAI
+host-suffix, openaifoundation.org, OpenAI
 host-suffix, chatgpt.site, OpenAI
 host-suffix, crixet.com, OpenAI
 host-suffix, oaistatic.com, OpenAI
 host-suffix, oaistatsig.com, OpenAI
-host-suffix, chatgpt.com, OpenAI
 host-suffix, oaiusercontent.com, OpenAI
-host-suffix, chat.com, OpenAI
 host-suffix, openai.com, OpenAI
+host-suffix, chatgpt.com, OpenAI
+host-suffix, openaimerge.com, OpenAI
+host-suffix, chat.com, OpenAI
 host-suffix, searchgpt.com, OpenAI
 host-suffix, sora.com, OpenAI
 host-suffix, chatgpt.livekit.cloud, OpenAI

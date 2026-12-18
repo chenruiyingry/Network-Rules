@@ -114,7 +114,6 @@ payload:
 - +.37rk0rihje.com
 - +.37wan.com
 - +.3975.com
-- +.39jz.com
 - +.3byy0j.oss-cn-beijing.aliyuncs.com
 - +.3gimg.qq.com
 - +.3hg6yh6h0.com
@@ -265,7 +264,6 @@ payload:
 - +.a1.itc.cn
 - +.a1.lshou.com
 - +.a1.tbuz.com.cn
-- +.a1l.vercel.app
 - +.a2.xinhuanet.com
 - +.a2pfs5k90i.com
 - +.a2put.chinaz.com
@@ -580,7 +578,6 @@ payload:
 - +.ads-i10.xhscdn.com
 - +.ads-i2.xhscdn.com
 - +.ads-i2.xhscdn.com.w.cdngslb.com
-- +.ads-i3.xhscdn.com
 - +.ads-i4.xhscdn.com
 - +.ads-i8.xhscdn.com
 - +.ads-img-al.xhscdn.com
@@ -605,7 +602,6 @@ payload:
 - +.ads-video-qc.xhscdn.com
 - +.ads-vp5-xhscdn.tliveapp.com
 - +.ads-vp5.xhscdn.com
-- +.ads.17track.net
 - +.ads.95516.com
 - +.ads.adagent.chacha.com
 - +.ads.adyoung.cn
@@ -1387,7 +1383,6 @@ payload:
 - +.beizi.biz
 - +.benyuanbaina.com
 - +.bes-mtj.baidu.com
-- +.bespoke-analytics.razerapi.com
 - +.best.obs.cn-sz1.ctyun.cn
 - +.bestnameshop.cn
 - +.betterzipcn.com
@@ -1512,6 +1507,7 @@ payload:
 - +.ca.yangshengtv.com
 - +.caclick.baidu.com
 - +.cactus.jd.com
+- +.cactus.joybuy.com
 - +.cad.youku.com
 - +.cal.meizu.com
 - +.cane.intel.cn
@@ -1637,6 +1633,7 @@ payload:
 - +.clientlog3.music.163.com
 - +.clientlogdep.music.163.com
 - +.clientlogsf.music.163.com
+- +.clk-m.joybuy.com
 - +.clkads.com
 - +.clkservice.youdao.com
 - +.clog.miguvideo.com
@@ -2297,7 +2294,6 @@ payload:
 - +.exrwl.com
 - +.ext.baidu.com
 - +.extlog.snssdk.com
-- +.eyiyoxz.xyz
 - +.eyp7uowejx.com
 - +.ez33.org.cn
 - +.ez4q2.cn
@@ -2357,11 +2353,9 @@ payload:
 - +.findapi.micloud.xiaomi.net
 - +.fingerprint-upload.hellobike.com
 - +.first-hufu.oss-cn-shanghai.aliyuncs.com
-- +.firstverificattionsettingsi-dpxrca6view0.edgeone.dev
 - +.fiwyjar.cn
 - +.fjsytjs.cn
 - +.fjtroip.cn
-- +.fkpbtjiq.shop
 - +.flash.cn
 - +.flash.sec.intl.miui.com
 - +.flash.sec.miui.com
@@ -2459,7 +2453,6 @@ payload:
 - +.gaode-jmacs.m.taobao.com
 - +.gaode11223.oss-ap-southeast-7.aliyuncs.com
 - +.gaoshouyou.com
-- +.garage-intense-polar.edgeone.dev
 - +.gate.datacaciques.com
 - +.gatecollect.kugou.com
 - +.gateway-bugly.ke.com
@@ -2529,6 +2522,8 @@ payload:
 - +.global-report.ml.youngjoygame.com
 - +.global-staticplat.cdn.bcebos.com
 - +.globalvideo.cdn.pandora.intl.xiaomi.com
+- +.gls-garoup.click
+- +.gls-gminds.click
 - +.gls-groupc.click
 - +.glwxw.net
 - +.gma.alicdn.com
@@ -2548,15 +2543,12 @@ payload:
 - +.gongxifc.com
 - +.gongyichuangyi.net
 - +.google-analytics-cn.com
-- +.google-analytics.com
 - +.googleadapis.l.google.com
 - +.googleadservices-cn.com
-- +.googleanalytics.com
 - +.googleflights-cn.net
 - +.googleoptimize-cn.com
 - +.googleoptimize.com
 - +.googlesyndication-cn.com
-- +.googlesyndication.com
 - +.googletagmanager-cn.com
 - +.googletagmanager.com
 - +.googletagservices-cn.com
@@ -2659,6 +2651,7 @@ payload:
 - +.h57vpulpu.com
 - +.h5collector.mihoyo.com
 - +.h5log-api-dualstack.mihoyo.com
+- +.h5log.joybuy.com
 - +.h7ima6w5k.com
 - +.hacker.com.cn
 - +.hades.qyer.com
@@ -2985,6 +2978,7 @@ payload:
 - +.in-err-upload.vivoglobal.com
 - +.in-errup.vivoglobal.com
 - +.in-ex-adlog.vivoglobal.com
+- +.in-ilockcardf.realme.com
 - +.in-miuilog.sms.intl.xiaomi.com
 - +.in-monitor-stsdk.vivoglobal.com
 - +.in-news-abroad-backstage-interface.vivoglobal.com
@@ -3044,6 +3038,9 @@ payload:
 - +.ios-pclog.i4.cn
 - +.ios.bugly.tencent.com
 - +.iot-cn-logser.realme.com
+- +.iot-eu-logser.realme.com
+- +.iot-in-logser.realme.com
+- +.iot-logser.realme.com
 - +.ip.tianqiapi.com
 - +.ip.xindong.com
 - +.ipad.pc899.cn
@@ -3070,6 +3067,7 @@ payload:
 - +.is16yobjh7.com
 - +.iscrv.com
 - +.it.tv.global.mi.com
+- +.itpest.cn
 - +.itsdata.map.baidu.com
 - +.itv.hexun.com
 - +.ityangstudy.cn
@@ -3100,6 +3098,7 @@ payload:
 - +.jebe.renren.com
 - +.jesgoo.com
 - +.jf2v.mnpool.cn
+- +.jge342-dp9vrjz24m7e.edgeone.dev
 - +.jhzfwl.cn
 - +.jiankongbao.com
 - +.jiaoben.ganji.cn
@@ -3635,7 +3634,6 @@ payload:
 - +.mail.siom.ac.cn
 - +.mail.zp100.com
 - +.mail1.371.net
-- +.mailsemailveirifucationofrsettings-dpgk7yxwdg6m.edgeone.dev
 - +.makeding.com
 - +.mam.netease.com
 - +.manage.wdfans.cn
@@ -3687,7 +3685,6 @@ payload:
 - +.mdp-usertrace-cn.heytapmobi.com
 - +.media.cheshi-img.com
 - +.media.cheshi.com
-- +.media.globalsign.com
 - +.mediation.goog
 - +.mediav.com
 - +.medproad.com
@@ -3994,6 +3991,7 @@ payload:
 - +.newspush.sinajs.cn
 - +.nex.163.com
 - +.nfa.jd.com
+- +.ng-vn-notice.gameitop.com
 - +.ng2y405w3y.com
 - +.nh3q4ucdlb.com
 - +.nhcdn.cn
@@ -4110,6 +4108,7 @@ payload:
 - +.open-uc.cn
 - +.open.kuaishouzt.com
 - +.open.kwaizt.com
+- +.open.oneplus.net
 - +.open.play.cn
 - +.open.snssdk.com
 - +.open.xueqiu.com
@@ -4276,6 +4275,7 @@ payload:
 - +.pl.tv.global.mi.com
 - +.pl53l7tyw.com
 - +.placidocn.com
+- +.plas.us.com
 - +.platform.wondershare.com
 - +.plausible.lobehub-inc.cn
 - +.play-analytics.com
@@ -4318,7 +4318,6 @@ payload:
 - +.portalportalportalportalportal.edgeone.dev
 - +.pos.baidu.com
 - +.poster.weather.com.cn
-- +.posthog.casinoplus.top
 - +.posthog.casinoplus.top.eo.dnse3.com
 - +.posthog.ikuai8.com
 - +.posthog.levacp.com
@@ -4441,7 +4440,6 @@ payload:
 - +.qishui.bj.cn
 - +.qixiwangluo.com
 - +.qiyou.com
-- +.qkixeld.xyz
 - +.qmas.xueqiu.com
 - +.qmlog.baertt.com
 - +.qn-cdnfile1pcdn.msstatic.com
@@ -4912,9 +4910,7 @@ payload:
 - +.smartcard.apps.coloros.com
 - +.smetrics.abercrombie.cn
 - +.smetrics.airasia.com
-- +.smetrics.akamai.com
 - +.smetrics.alfalaval.cn
-- +.smetrics.beatsbydre.com
 - +.smetrics.beatsbydre.com.cn
 - +.smetrics.benefitcosmetics.com.cn
 - +.smetrics.boehringer-ingelheim.cn
@@ -5225,7 +5221,6 @@ payload:
 - +.talk99.cn
 - +.talkingdata.com
 - +.tame-yellow-8ck2chxh.edgeone.dev
-- +.tangchaohes.cn
 - +.tanv.com
 - +.taojike.com.cn
 - +.taou.cn
@@ -5234,7 +5229,6 @@ payload:
 - +.tapjoy.cn
 - +.taqwahajjumrah.com
 - +.target.ads.jihuoniao.com
-- +.target.akamai.com
 - +.target.element14.cn
 - +.target.nxp.com.cn
 - +.target.pwccn.com
@@ -5488,12 +5482,11 @@ payload:
 - +.truly3-dolores2.cfd
 - +.truly3-tempore86.cfd
 - +.truly4-enim72.cfd
-- +.truly4-perferendis49.cfd
 - +.truly4-sit45.cfd
 - +.truly4-totam99.cfd
 - +.truly5-nulla49.cfd
 - +.truly5-voluptates46.cfd
-- +.truly6-sed84.cfd
+- +.truly6-sequi12.cfd
 - +.truly7-rerum96.cfd
 - +.truly8-alias34.cfd
 - +.truly8-et66.cfd
@@ -5546,6 +5539,7 @@ payload:
 - +.uapi.ads.heytapmobi.com
 - +.uba.huaweicloud.com
 - +.ubacollect-drcn.cloud.dbankcloud.cn
+- +.ubt-sin.tripcdn.com
 - +.ubxqerc.cn
 - +.uc-ap.yodo1api.com
 - +.uc.ucweb.com
@@ -5865,7 +5859,6 @@ payload:
 - +.wenku-cms.bj.bcebos.com
 - +.wenxue.youzhicn.com
 - +.wetelemetry.weixin.qq.com
-- +.wftihvn.xyz
 - +.whfpbc.99.com.cn
 - +.widget.weibo.com
 - +.wifi33.com
@@ -5873,7 +5866,6 @@ payload:
 - +.winads.cn
 - +.winbaicai.com
 - +.windo.oss-cn-hongkong.aliyuncs.com
-- +.windowsdfendeemailvautoinfordata-dp2giq731oep.edgeone.dev
 - +.windriversfiles.imeitools.com
 - +.wiyun.com
 - +.wj.jiancai365.cn
@@ -5964,7 +5956,6 @@ payload:
 - +.www.wowjs.1www.cn
 - +.www.wowostar.cn
 - +.www.xpdyqax.cn
-- +.www.yuyue008.cn
 - +.www.zhaohainan.cn
 - +.www2.info.renesas.cn
 - +.www5.oss-cn-hangzhou.aliyuncs.com

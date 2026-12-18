@@ -1860,6 +1860,7 @@ rules:
 - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,Apple
 - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net,Apple
 - DOMAIN,amp-api-edge.apps.apple.com,Apple
+- DOMAIN,amp-api-edge.media.apple.com,Apple
 - DOMAIN,amp-api-edge.music.apple.com,Apple
 - DOMAIN,amp-api-search-edge.apps.apple.com,Apple
 - DOMAIN,amp-api-updates.apps.apple.com,Apple
@@ -2039,6 +2040,7 @@ rules:
 - DOMAIN,s3.mzstatic.com,Apple
 - DOMAIN,s4.mzstatic.com,Apple
 - DOMAIN,s5.mzstatic.com,Apple
+- DOMAIN,sandbox.itunes.apple.com,Apple
 - DOMAIN,se-edge.itunes.apple.com,Apple
 - DOMAIN,se2.itunes.apple.com,Apple
 - DOMAIN,search.itunes.apple.com,Apple

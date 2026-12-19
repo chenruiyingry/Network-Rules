@@ -1,7 +1,7 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1774f54180c7c9a84f8002a3de1fafa7c120b2c6/geo/geosite/gfw.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/gfw.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, kik.com, GFW
-host-suffix, poskotanews.com, GFW
+host-suffix, slacker.com, GFW
 host-suffix, zzcloud.me, GFW
 host-suffix, 1000giri.net, GFW
 host-suffix, 10beasts.net, GFW
@@ -292,7 +292,7 @@ host-suffix, askstudent.com, GFW
 host-suffix, askynz.net, GFW
 host-suffix, zhangzhehan.net, GFW
 host-suffix, zhangtianliang.com, GFW
-host-suffix, assembla.com, GFW
+host-suffix, kichiku-doujinko.com, GFW
 host-suffix, zeronet.io, GFW
 host-suffix, zerohedge.com, GFW
 host-suffix, assimp.org, GFW
@@ -610,7 +610,7 @@ host-suffix, business.page, GFW
 host-suffix, businessinsider.com, GFW
 host-suffix, yobit.net, GFW
 host-suffix, busu.org, GFW
-host-suffix, kichiku-doujinko.com, GFW
+host-suffix, buygpt.pro, GFW
 host-suffix, buzzorange.com, GFW
 host-suffix, buzzsprout.com, GFW
 host-suffix, bvpn.com, GFW
@@ -1136,6 +1136,7 @@ host-suffix, eesti.ee, GFW
 host-suffix, eevpn.com, GFW
 host-suffix, efksoft.com, GFW
 host-suffix, efukt.com, GFW
+host-suffix, ehgt.org, GFW
 host-suffix, eic-av.com, GFW
 host-suffix, eireinikotaerukai.com, GFW
 host-suffix, eksisozluk.com, GFW
@@ -2148,6 +2149,7 @@ host-suffix, itch.io, GFW
 host-suffix, itemfix.com, GFW
 host-suffix, itiger.com, GFW
 host-suffix, itigerup.com, GFW
+host-suffix, itsacg.com, GFW
 host-suffix, itshidden.com, GFW
 host-suffix, itweet.net, GFW
 host-suffix, iuhrdf.org, GFW
@@ -2244,9 +2246,9 @@ host-suffix, keycdn.com, GFW
 host-suffix, kfor.com, GFW
 host-suffix, khatrimaza.org, GFW
 host-suffix, vpnsecure.me, GFW
-host-suffix, buygpt.pro, GFW
-host-suffix, 0rz.tw, GFW
-host-suffix, nytcn.me, GFW
+host-suffix, assembla.com, GFW
+host-suffix, tigerbbs.com, GFW
+host-suffix, pandora.com, GFW
 host-suffix, kimootoko.net, GFW
 host-suffix, kindle4rss.com, GFW
 host-suffix, kindleren.com, GFW
@@ -2716,6 +2718,7 @@ host-suffix, nfsc.press, GFW
 host-suffix, nfscofficial.com, GFW
 host-suffix, nftstorage.link, GFW
 host-suffix, nga.mil, GFW
+host-suffix, nhentai.com, GFW
 host-suffix, nhentai.net, GFW
 host-suffix, vid.me, GFW
 host-suffix, nic.gov, GFW
@@ -2779,7 +2782,7 @@ host-suffix, nyaa.si, GFW
 host-suffix, nybooks.com, GFW
 host-suffix, nypost.com, GFW
 host-suffix, nyt.com, GFW
-host-suffix, killwall.com, GFW
+host-suffix, nytcn.me, GFW
 host-suffix, nytco.com, GFW
 host-suffix, nyti.ms, GFW
 host-suffix, nytimes.com, GFW
@@ -2889,7 +2892,7 @@ host-suffix, pandafan.pub, GFW
 host-suffix, pandapow.co, GFW
 host-suffix, pandavpn-jp.com, GFW
 host-suffix, pandavpnpro.com, GFW
-host-suffix, pandora.com, GFW
+host-suffix, killwall.com, GFW
 host-suffix, panoramio.com, GFW
 host-suffix, pao-pao.net, GFW
 host-suffix, parkansky.com, GFW
@@ -3022,7 +3025,7 @@ host-suffix, pornsharing.com, GFW
 host-suffix, pornstarbyface.com, GFW
 host-suffix, pornstarclub.com, GFW
 host-suffix, porntvblog.com, GFW
-host-suffix, 000webhost.com, GFW
+host-suffix, poskotanews.com, GFW
 host-suffix, post76.com, GFW
 host-suffix, post852.com, GFW
 host-suffix, uyghurpen.org, GFW
@@ -3367,7 +3370,7 @@ host-suffix, skimtube.com, GFW
 host-suffix, skybet.com, GFW
 host-suffix, skyvegas.com, GFW
 host-suffix, skyxvpn.com, GFW
-host-suffix, slacker.com, GFW
+host-suffix, 0rz.tw, GFW
 host-suffix, slashine.onl, GFW
 host-suffix, sleazyfork.org, GFW
 host-suffix, slheng.com, GFW
@@ -3720,7 +3723,7 @@ host-suffix, tibettimes.net, GFW
 host-suffix, tibettruth.com, GFW
 host-suffix, tibetwrites.org, GFW
 host-suffix, tigerbbs.cn, GFW
-host-suffix, tigerbbs.com, GFW
+host-suffix, 000webhost.com, GFW
 host-suffix, tigerbrokers.com, GFW
 host-suffix, tigerbrokers.net, GFW
 host-suffix, tigerbrokers.nz, GFW

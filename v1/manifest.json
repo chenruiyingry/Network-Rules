@@ -1,8 +1,8 @@
 {
-  "release": "20261219053929",
-  "source_sha256": "72dd58b2afba785a3279ed39f92aed942f265d5eb2beb287fc5ee9ec0be68e81",
+  "release": "20261220104844",
+  "source_sha256": "9b6a51890b638b3e37d9f288178358f8610428e467f247becf631388726571bd",
   "nextin_inline_geoip_sources": {
-    "CN": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geoip/cn.yaml"
+    "CN": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geoip/cn.yaml"
   },
   "categories": {
     "application-cleanup": {
@@ -87,11 +87,11 @@
       }
     },
     "adblock-dns": {
-      "source": "https://raw.githubusercontent.com/217heidai/adblockfilters/069bb192fd21d720f6c4cd7759eac496d4e6d189/adblockmihomo.mrs",
-      "selected": 6235,
+      "source": "https://raw.githubusercontent.com/217heidai/adblockfilters/c40570a30e581fafaa93ec3c48951bff6959ef98/adblockmihomo.mrs",
+      "selected": 6247,
       "targets": {
         "nextin": {
-          "count": 6235,
+          "count": 6247,
           "omitted": [
             "ad.ourgame.com",
             "googleadservices.com",
@@ -103,9 +103,9 @@
           "mrs": {
             "filename": "adblock-dns.mrs",
             "format": "mrs",
-            "count": 281802,
-            "source": "https://raw.githubusercontent.com/217heidai/adblockfilters/069bb192fd21d720f6c4cd7759eac496d4e6d189/adblockmihomo.mrs",
-            "allow_source": "https://raw.githubusercontent.com/217heidai/adblockfilters/069bb192fd21d720f6c4cd7759eac496d4e6d189/adblockdns.txt",
+            "count": 282905,
+            "source": "https://raw.githubusercontent.com/217heidai/adblockfilters/c40570a30e581fafaa93ec3c48951bff6959ef98/adblockmihomo.mrs",
+            "allow_source": "https://raw.githubusercontent.com/217heidai/adblockfilters/c40570a30e581fafaa93ec3c48951bff6959ef98/adblockdns.txt",
             "exceptions": "adblock-dns-exceptions.mrs",
             "exception_count": 200
           }
@@ -113,7 +113,7 @@
       }
     },
     "tiktok": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/tiktok.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/tiktok.yaml",
       "selected": 40,
       "targets": {
         "openclash": {
@@ -144,7 +144,7 @@
       }
     },
     "binance": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/binance.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/binance.yaml",
       "selected": 45,
       "targets": {
         "openclash": {
@@ -175,7 +175,7 @@
       }
     },
     "openai": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/openai.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/openai.yaml",
       "selected": 29,
       "targets": {
         "openclash": {
@@ -206,7 +206,7 @@
       }
     },
     "github": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/github.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/github.yaml",
       "selected": 66,
       "targets": {
         "openclash": {
@@ -237,7 +237,7 @@
       }
     },
     "youtube": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/youtube.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/youtube.yaml",
       "selected": 179,
       "targets": {
         "openclash": {
@@ -268,7 +268,7 @@
       }
     },
     "disney-plus": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/disney.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/disney.yaml",
       "selected": 224,
       "targets": {
         "openclash": {
@@ -299,7 +299,7 @@
       }
     },
     "telegram": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/telegram.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/telegram.yaml",
       "selected": 35,
       "targets": {
         "openclash": {
@@ -338,7 +338,7 @@
       "cidr_count": 14
     },
     "foreign-media": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/category-media.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/category-media.yaml",
       "selected": 1598,
       "targets": {
         "openclash": {
@@ -369,7 +369,7 @@
       }
     },
     "google": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/google.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/google.yaml",
       "selected": 1088,
       "targets": {
         "openclash": {
@@ -400,7 +400,7 @@
       }
     },
     "apple": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/apple.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/apple.yaml",
       "selected": 1673,
       "targets": {
         "openclash": {
@@ -431,7 +431,7 @@
       }
     },
     "gfw": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/gfw.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/gfw.yaml",
       "selected": 4474,
       "targets": {
         "quanx": {
@@ -454,7 +454,7 @@
       }
     },
     "apple-tv": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/apple-tvplus.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/apple-tvplus.yaml",
       "selected": 8,
       "targets": {
         "quanx": {
@@ -477,7 +477,7 @@
       }
     },
     "china-sites": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/cn.yaml",
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/cn.yaml",
       "selected": 110177,
       "targets": {
         "quanx": {
@@ -500,30 +500,30 @@
       }
     },
     "overseas": {
-      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/65cb85b26572d5d803a17fb86fae9a17c3fa2c92/geo/geosite/geolocation-!cn.yaml",
-      "selected": 26811,
+      "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/geolocation-!cn.yaml",
+      "selected": 26824,
       "targets": {
         "openclash": {
-          "count": 26811,
+          "count": 26824,
           "omitted": []
         },
         "quanx": {
-          "count": 26811,
+          "count": 26824,
           "omitted": []
         },
         "homeproxy": {
-          "count": 26811,
+          "count": 26824,
           "omitted": []
         },
         "nextin": {
-          "count": 26811,
+          "count": 26824,
           "omitted": [],
           "provider_files": [
             {
               "filename": "overseas.mrs",
               "behavior": "domain",
               "format": "mrs",
-              "count": 26811,
+              "count": 26824,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs"
             }
           ]
@@ -537,14 +537,14 @@
     "v1/LICENSE-MetaCubeX.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "v1/LICENSE-QuanX-blackmatrix.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "v1/README.md": "188502f472c0d59abc1c6325988056bf77a6d5a1f2fd804c80b68789ee4623e1",
-    "v1/homeproxy/apple.json": "595bef2f9ab5e45c05ebb0ba8a7dcf36c8893f9c1e2e5bb8cca3c81c6301d148",
+    "v1/homeproxy/apple.json": "9f1c54e9d232668acc0c8c82a79b5934e7db75d2f5304a82d6355a0fa7866c2c",
     "v1/homeproxy/binance.json": "da9f57522b384392c0b074b227c39bd289751f584f80363c265c210efafdd7f9",
-    "v1/homeproxy/disney-plus.json": "8cbf47e93411f9b39c37d2163a880f1adddb732400f7f48e125be363184c0612",
-    "v1/homeproxy/foreign-media.json": "296094449178838d34c617adb37b7a5a4089bbcf2ff18d22c022b4a2cada4a73",
+    "v1/homeproxy/disney-plus.json": "5a128c920e8cd792fa179b820a1496698de52a5902684642edc7c408a8c4655b",
+    "v1/homeproxy/foreign-media.json": "8e04f58e69be97449cf4eee20a1eece1dfda8f551f147187bb0e0bd1a97163a2",
     "v1/homeproxy/github.json": "0a1d45169bcb853140e70d0141861446af1b8c904b27e5d41f07c4e43c1ee548",
-    "v1/homeproxy/google.json": "21ba30f3924db55238831e466de010bc5d5d090cd92882b231acad5f1616603d",
+    "v1/homeproxy/google.json": "379bd3369032c7a625a6423b4d072988e79ce16a32807514c23343015da411bb",
     "v1/homeproxy/openai.json": "7e1545d3952e6e7a766da6b7d6ea0734aec355eb15eca6659d250b4fb8c95e88",
-    "v1/homeproxy/overseas.json": "41d27ab019627f3be6c6b0b18689486c8c98aeb5c669581c82a4c59388987b10",
+    "v1/homeproxy/overseas.json": "e8cc7cb7f064d608e66074228a1dbbe6a21ef2eabc93869811f155acd5140318",
     "v1/homeproxy/pt.json": "3edd197f71741f943dd64714097853a3c35a6312241b8af32619a4b05ecf6e83",
     "v1/homeproxy/setup.json": "e353fd047abf9152debe83996d93f4dec2a238c7623909a452a1b822bfe6d672",
     "v1/homeproxy/telegram.json": "f49718fc73c9b1b6627418870d9567eac88afd752d3a6f1c589a69295b3d22f9",
@@ -552,30 +552,30 @@
     "v1/homeproxy/youtube.json": "bd00eadf863b8213f8b97d0e1df343f1cb7f244f0e4f8e71cd260827c18f0090",
     "v1/nextin/adblock-dns-exceptions.mrs": "fe0dfff0c4a56c81b9c3dd54f24ef1ceb6df42a77c7cb6e155af7c3359a1bb7f",
     "v1/nextin/adblock-dns-exceptions.yaml": "010f361a0f4caa6bfe9e74d42312b0f110ac1dfb4859d5f13ccfbdce25694add",
-    "v1/nextin/adblock-dns.mrs": "4fc6d57202bbc396978e485bc6e5a79395af575d7c6612549e329cbc0e4df1d7",
-    "v1/nextin/adblock-dns.yaml": "0bba70fbfdb762a4bbe261eb33f208c2eb3fedabfb93a2b1eca17167fefa7f76",
+    "v1/nextin/adblock-dns.mrs": "3d7d69aa9fb463eb671657951f4b6b9c752f6ae38015f4c9e0abbe9ad8fb921a",
+    "v1/nextin/adblock-dns.yaml": "73bc3b1e6f6833fabd53ec58746bc6e20ef60cdfc941db6692520327a42895fd",
     "v1/nextin/apple-tv.mrs": "8cc9cead8cdbc4eeaa37bdbdd64ae8b61a84e4025bd3c7213bae054574217e49",
     "v1/nextin/apple-tv.yaml": "f8f959107dd05515fcaf59b4036991be8cfdd0c36d932fca37bacf85469fbcb4",
     "v1/nextin/apple.mrs": "10bda6205fb14ee11341ecd8dd0b4fc51f4b3b347b4296da3c9c5f1cafc431ef",
-    "v1/nextin/apple.yaml": "b98ca671d7bd6df55f19711ce9973fd61d89e018232be9339b7d02a80cd8e412",
+    "v1/nextin/apple.yaml": "1bc816ca3359559eaab913965a864b04caf3a26235364c676ef6551aaf67e61f",
     "v1/nextin/binance.mrs": "920afb436c16184faf3ef90b5a02a36bd67178d1a77a855013e36ebbe30dcd26",
     "v1/nextin/binance.yaml": "b9450c16723cb38994abd8c6b018c6728d508814bbc6e6244e4152fdd2e4fe25",
     "v1/nextin/china-sites.mrs": "0b8c7c4d9773471991dd65737fdb16f3bf1baf2512c8b764d4c235318f01b7c6",
     "v1/nextin/china-sites.yaml": "8efbe0ca4d78062b492943086da68c2bce0b804070e9f29a7ff2a724f833bc50",
     "v1/nextin/disney-plus.mrs": "6c6da49c66ab6f8d0c84a969828315199e258cf5316b91aeb8c6bd9259898577",
-    "v1/nextin/disney-plus.yaml": "9097a5c3f6c55fa362d7175ede075fe935cea6311a118d142e737bf90088577a",
+    "v1/nextin/disney-plus.yaml": "1b19b5a85a73b57eebbeacc8589d41f4acb4ec71002aa3f2e3bf24000f164f96",
     "v1/nextin/foreign-media.mrs": "94e1f1d9b4560985273d71254c1deb615f423012e096219c22c6864645353ad6",
-    "v1/nextin/foreign-media.yaml": "d563b91c5ef3cb68d7e512054e674005a424ad342e27853b387d60c767eb20c2",
+    "v1/nextin/foreign-media.yaml": "cd9a80c5d672e67dae52e97d804608d3d91e4ebbafb91b00c55cef60994b4179",
     "v1/nextin/gfw.mrs": "67681102bc1d58a702289eea4ca7e5ca1e1b5b82d6a7098d3f292cd32bb26cea",
     "v1/nextin/gfw.yaml": "e7c73ba56d33d4acdcee4c7b8b175a0499adc7f90b81412d19504f1b112d5677",
     "v1/nextin/github.mrs": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac",
     "v1/nextin/github.yaml": "fc8a1e8f4e5ba7a2756636c8cd79227af309aca1b2f732a16bf85361be8c9803",
     "v1/nextin/google.mrs": "9ce4574d0e1077a565feef3c3f33de5ab50ac686c62738b039f5849c8db8a3e3",
-    "v1/nextin/google.yaml": "49d9306e32fce39386405d44ee0ed7cf39c39368bceffd18076d9ff52c15d1e7",
+    "v1/nextin/google.yaml": "ed492c929cae668fa1097fd4010db49b5953e7b12d1812d1c0237fa945c6a3e4",
     "v1/nextin/openai.mrs": "a37e5622d1d596981aadb799b2b20e9eccce02779b7fadb23f6a3574c58be7aa",
     "v1/nextin/openai.yaml": "77fa104ba1235d06242f3ec87b05fc6b5cb0509028b2c97609cb9f8088a5cc16",
-    "v1/nextin/overseas.mrs": "6d65fcbc897fbc120243da6833dbbfc4a191016de5b524c11c841cedfb76d33f",
-    "v1/nextin/overseas.yaml": "f4f97d8b7f8d424e0d8cf105ff5f95a3dc1927229763698dd5b2dc8b7c71da2e",
+    "v1/nextin/overseas.mrs": "58f98525bea5e8eec6efcada11ce12dfa2cf4d7a7918233b912dc6a6668a651f",
+    "v1/nextin/overseas.yaml": "1a89a5d548958eb952dacf337d4217d89c88ec79f982053c7782c44062ec8442",
     "v1/nextin/personal-sites.mrs": "5936a3478feeb2591b187d11e8649615f410e61b3d12edaa46bd77eff37ade96",
     "v1/nextin/personal-sites.yaml": "e52a65999fe81a9aef0e6c07bdd605693b317aa3d7afeaf38d6a7a4a8774867f",
     "v1/nextin/pt-classical.yaml": "5a21cd680e36e7308f27c8b538c901888a12d36e676d3a2979c6684e78201477",
@@ -590,44 +590,44 @@
     "v1/nextin/telegram.mrs": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7",
     "v1/nextin/telegram.yaml": "ce14ecf3886866b87b4fcdad602dd5b4c82eea6e49b83b6cc448731ac6eb9e38",
     "v1/nextin/template-remote.yaml": "e1c5179f960bf97ee3c08c536d09d0dca03541a3dda850b9bd2b21ba23a50f36",
-    "v1/nextin/template.yaml": "025b2d1ef4f9f468728a1aa73cfe42479160fd10dbf43cc582d1e0a429df4705",
+    "v1/nextin/template.yaml": "910c53ecb8af89fe9fbc61c7d5557259da60fd7b12721477ef0d36ed15ef04c2",
     "v1/nextin/tiktok.mrs": "00db2983b3cb4365e56ae8bcdc7f6085caa12d9c4358dbcbb0c75f00ecf4f7bd",
     "v1/nextin/tiktok.yaml": "5aacd21b8fdae69e9ad557afc57050a9c73a307d258780487c9c1bc08ac910b9",
     "v1/nextin/youtube.mrs": "f26438652435269e553a000aea4470288f75b2364169d652c4cdaa8019c436d6",
     "v1/nextin/youtube.yaml": "becd3d8937dc5552142a5b326c013bd7ca29c4111e64e905833a41010d199d4e",
-    "v1/openclash/apple.yaml": "b98ca671d7bd6df55f19711ce9973fd61d89e018232be9339b7d02a80cd8e412",
+    "v1/openclash/apple.yaml": "1bc816ca3359559eaab913965a864b04caf3a26235364c676ef6551aaf67e61f",
     "v1/openclash/binance.yaml": "b9450c16723cb38994abd8c6b018c6728d508814bbc6e6244e4152fdd2e4fe25",
-    "v1/openclash/disney-plus.yaml": "9097a5c3f6c55fa362d7175ede075fe935cea6311a118d142e737bf90088577a",
-    "v1/openclash/foreign-media.yaml": "d563b91c5ef3cb68d7e512054e674005a424ad342e27853b387d60c767eb20c2",
+    "v1/openclash/disney-plus.yaml": "1b19b5a85a73b57eebbeacc8589d41f4acb4ec71002aa3f2e3bf24000f164f96",
+    "v1/openclash/foreign-media.yaml": "cd9a80c5d672e67dae52e97d804608d3d91e4ebbafb91b00c55cef60994b4179",
     "v1/openclash/github.yaml": "fc8a1e8f4e5ba7a2756636c8cd79227af309aca1b2f732a16bf85361be8c9803",
-    "v1/openclash/google.yaml": "49d9306e32fce39386405d44ee0ed7cf39c39368bceffd18076d9ff52c15d1e7",
+    "v1/openclash/google.yaml": "ed492c929cae668fa1097fd4010db49b5953e7b12d1812d1c0237fa945c6a3e4",
     "v1/openclash/openai.yaml": "77fa104ba1235d06242f3ec87b05fc6b5cb0509028b2c97609cb9f8088a5cc16",
-    "v1/openclash/overseas.yaml": "f4f97d8b7f8d424e0d8cf105ff5f95a3dc1927229763698dd5b2dc8b7c71da2e",
+    "v1/openclash/overseas.yaml": "1a89a5d548958eb952dacf337d4217d89c88ec79f982053c7782c44062ec8442",
     "v1/openclash/overwrite.conf": "afe95faaa1c575554d7a1cd2d644574784e52a4acb2999a1c4e011276106b744",
     "v1/openclash/pt.yaml": "cb8556e273666aafc96b7ffd41e5127e14dbc1ca805821c69add504a2f2d5a95",
     "v1/openclash/telegram.yaml": "ce14ecf3886866b87b4fcdad602dd5b4c82eea6e49b83b6cc448731ac6eb9e38",
     "v1/openclash/tiktok.yaml": "5aacd21b8fdae69e9ad557afc57050a9c73a307d258780487c9c1bc08ac910b9",
     "v1/openclash/youtube.yaml": "becd3d8937dc5552142a5b326c013bd7ca29c4111e64e905833a41010d199d4e",
-    "v1/quanx/apple-tv.list": "39dce7a3bb046739428d38a600c1ca72218fe9115e4471ac9c7c06259cc5aec0",
-    "v1/quanx/apple.list": "db042c00dcc21608a4a81b5c640bface1b0a78bd1150fcdb80aab12bcc47ccc6",
+    "v1/quanx/apple-tv.list": "5e8f4fb3392823026a4d96dc71180b50d3264d236c397b10b5b0fdea93eadb87",
+    "v1/quanx/apple.list": "a036721dbcde3099d8c72f8a7c89f1b19de7a6d1b6d9c81b6bffcc60ffc2ea72",
     "v1/quanx/application-cleanup.list": "3c0943ef48b0d1d9facf2199029de00fe277368423d990391cf3fd990afe41d5",
-    "v1/quanx/binance.list": "3942a2105212128c0cc8fdfccabe43766c226c64bed64202fc5c65c4047a2528",
-    "v1/quanx/china-sites.list": "dfff9ff516d5d6882172962979f4f5b53255741ddc2541329968b079a24751d9",
-    "v1/quanx/disney-plus.list": "304a9184162327214a4cdd42c84b481eb65ebfeb6ab1f944d85c14ccd811d18a",
+    "v1/quanx/binance.list": "06b601904b573a34a5c79ca3b2f75132a314a60580f8fa920184c399dd9c6ae9",
+    "v1/quanx/china-sites.list": "b7a9af8a4cdd4edc033e719a08ecff858937aaca8a50207d1d6bc94473f8ad45",
+    "v1/quanx/disney-plus.list": "9dd24091a9496ffadd2921f86fad13d7d285c7b2c7cffa84e3e714471e732d74",
     "v1/quanx/filter-remote.conf": "6a80ddbc54509eb2fa35a85b854d9c50c5cf28617596b9518bd7953a90a5b968",
-    "v1/quanx/foreign-media.list": "1623bc209cdd64bb5cb8a32515f1968f2de3532609529cdb75c4c121d4e18f0d",
-    "v1/quanx/gfw.list": "835cf8503c32106c1b91a9acd0e222b207e21ba1bfcd662c9c2f37065414846d",
-    "v1/quanx/github.list": "79d0dc5e7e5c34c1d02f17d9e4f5aff4d5ba8fb8bc085ee496d117f704476111",
-    "v1/quanx/google.list": "e60c62f45b72ec677fdaf8808accf07356009a85ecc3d2bab6c9781bd036a332",
+    "v1/quanx/foreign-media.list": "8bda266b4edde4ef98af71c8ef5368f2b7f3794da4baf313d4d1d0888ad43f49",
+    "v1/quanx/gfw.list": "627d361d0b4a90643032d9395eee16097eeff8a97d1e99974e8aebc5e89f16bf",
+    "v1/quanx/github.list": "a4095494e9dd0049ed676327eff3aeda8ad8a87d6ceb9dc9a050fd827cfa3d37",
+    "v1/quanx/google.list": "8944474951cc1879d420146134ac4e2ba038691859df35f2f1775f159ca0c0a9",
     "v1/quanx/icons.json": "2aaa2e76fd1a823125a1e5b89dee49d11f763ceb90b480e142c9e28dcd89ae97",
-    "v1/quanx/openai.list": "abd107c8de08a3af824b47196f37587d283109e3ce015f6727705dff40108e9b",
-    "v1/quanx/overseas.list": "48d0313900039373153cdfa1717ff966708e0a3265aad1aad926a8f0a1d8fa4f",
+    "v1/quanx/openai.list": "cfe159128fb936a2b1724905e542bfe4939a06bde6b6bfb047e89357f9c8e974",
+    "v1/quanx/overseas.list": "1788229c724b11dd6bcd1a939b3f7fed7f2b28f8336b309cb10ac9e7d4343b6f",
     "v1/quanx/personal-sites.list": "f27f9b8caf2a5585f3b1318694aeb9c1dd515934b345a1f204f220db96e996f6",
     "v1/quanx/pt-compat.list": "431d1c2c061cd5110f6b335bc8bdfef8bf97188a5b2d9a721484b6d4fd1d72ad",
     "v1/quanx/pt.list": "b9187071b7af92a71a02baafd2b5ee8e71e64c0f7e7555ac391277d4f132d4e3",
-    "v1/quanx/telegram.list": "99591ddcd245e6ada71de537ccc425297be05699dc2f28c7db9ff0669c61eb45",
-    "v1/quanx/tiktok-compat.list": "25d9a95f447ab34b83157d25b4293a785992843294cebeb443613ac37646698d",
-    "v1/quanx/tiktok.list": "25d9a95f447ab34b83157d25b4293a785992843294cebeb443613ac37646698d",
-    "v1/quanx/youtube.list": "902ff1c6a1246f4ca32c6718913ea6a2938d809cde2dacf8133a3aebcce996ff"
+    "v1/quanx/telegram.list": "de1479ee01b51302235906be80fadc365b3ff2900203673e42c1ed728a3417cc",
+    "v1/quanx/tiktok-compat.list": "7e776257c3d015a990957e0a8d3810cf814ac57c2b960072f32d941648503fdd",
+    "v1/quanx/tiktok.list": "7e776257c3d015a990957e0a8d3810cf814ac57c2b960072f32d941648503fdd",
+    "v1/quanx/youtube.list": "3f3d3a810cfe63d7477ea964af0fa3e6c53f1559b7aae87123b18cb24bd8f7d2"
   }
 }

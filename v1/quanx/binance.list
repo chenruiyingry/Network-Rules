@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/13d3b149e3000c7cc9c63101414ffaf77469b8f9/geo/geosite/binance.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/35c897fd08a7e79cdc5b75a8a7a8057baa52284f/geo/geosite/binance.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host, zftksc.cdn-settings.appsflyersdk.com, 自动选择
 host, zftksc.launches.appsflyersdk.com, 自动选择

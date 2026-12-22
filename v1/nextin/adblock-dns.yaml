@@ -255,7 +255,6 @@ payload:
 - +.a.qunzou.com
 - +.a.rohde-schwarz.com.cn
 - +.a.tiyuxiu.com
-- +.a.wifi33.com
 - +.a.xywy.com
 - +.a.yellowurl.cn
 - +.a.youdao.com
@@ -1163,6 +1162,7 @@ payload:
 - +.app-log.dewu.com
 - +.app-measurement.com
 - +.app-monitor.ele.me
+- +.app.3987.com
 - +.app.aflink.com
 - +.app.aplus.pptv.com
 - +.app.log.nf.migu.cn
@@ -1453,7 +1453,6 @@ payload:
 - +.bowo666.com
 - +.box.pandora.xiaomi.com
 - +.br-p.vivoglobal.com
-- +.br.tv.global.mi.com
 - +.brandadsstatic.vivo.com.cn
 - +.brandshow.58.com
 - +.brc.aigrammar.net
@@ -1639,7 +1638,6 @@ payload:
 - +.client-api.ele.me
 - +.client-monitor.tantanapp.com
 - +.clientlog.music.163.com
-- +.clientlog.wanmei.com
 - +.clientlog3.music.163.com
 - +.clientlogdep.music.163.com
 - +.clientlogsf.music.163.com
@@ -1791,7 +1789,6 @@ payload:
 - +.cpu.baidu.com
 - +.cpucdn.baidu.com
 - +.cpux.gmud.top
-- +.cr.tv.global.mi.com
 - +.crab.baidu.com
 - +.crash.163.com
 - +.crash.rednote.life
@@ -1939,7 +1936,6 @@ payload:
 - +.de-gdpr-err-up.vivoglobal.com
 - +.de.as.pptv.com
 - +.de.pandora.xiaomi.com
-- +.de.tv.global.mi.com
 - +.dealmart-eu.shop
 - +.deeplink.locokids.cn
 - +.deliver.kuwo.cn
@@ -2223,7 +2219,6 @@ payload:
 - +.error.taobao.com.danuoyi.tbcache.com
 - +.errortracking.snapp.site
 - +.ers.baidu.com
-- +.es.tv.global.mi.com
 - +.esa-reg-eup.myoppo.com
 - +.et.tanx.com
 - +.ethan.wang
@@ -2544,7 +2539,6 @@ payload:
 - +.go.hangzhou.com.cn
 - +.go.tuev.cn
 - +.goblin.hupu.com
-- +.gocye.com
 - +.godloveme.cn
 - +.goe.edm.globalsources.com
 - +.goforandroid.com
@@ -2593,9 +2587,7 @@ payload:
 - +.grs-iot.platform.dbankcloud.cn
 - +.grs-iot.platform.dbankcloud.com
 - +.grs-iot.platform.dbankcloud.ru
-- +.grs-pub.platform.dbankcloud.cn
 - +.grs-pub.platform.dbankcloud.com
-- +.grs-pub.platform.dbankcloud.ru
 - +.grs.dbankcloud.asia
 - +.grs.dbankcloud.cn
 - +.grs.dbankcloud.com
@@ -2819,6 +2811,7 @@ payload:
 - +.hub5u.sandai.net
 - +.hubble.netease.com
 - +.hubcloud.com.cn
+- +.hubstat.sandai.net
 - +.hugelog.fcbox.com
 - +.hui.sohu.com
 - +.huichuan-mc.sm.cn
@@ -3112,6 +3105,7 @@ payload:
 - +.jge342-dp9vrjz24m7e.edgeone.dev
 - +.jhzfwl.cn
 - +.jiankongbao.com
+- +.jianyihang.com
 - +.jiaoben.ganji.cn
 - +.jiaopei.com
 - +.jieanguoji.com
@@ -3959,7 +3953,6 @@ payload:
 - +.mxana.tacool.com
 - +.my-hr.cn
 - +.my-material.zone1.meitudata.com
-- +.my.tv.global.mi.com
 - +.mya2pg8cdg.com
 - +.mycleanmymac.com
 - +.mydisplay.ctfile.com
@@ -4114,6 +4107,7 @@ payload:
 - +.onezapp.com
 - +.online.hnoexpo.com
 - +.online.sh.cn
+- +.onlinedown.net
 - +.onrt-stsdk.vivo.com.cn
 - +.onrt-stsdk.vivoglobal.com
 - +.onzj79fce.com
@@ -4308,6 +4302,7 @@ payload:
 - +.pmvlwjy.cn
 - +.pnrt-stsdk.vivo.com.cn
 - +.po.funshion.com
+- +.po1c0tw4b2.com
 - +.polaris.zijieapi.com
 - +.polaris3-normal-gl2.zijieapi.com
 - +.polaris3-normal-hl.zijieapi.com
@@ -4466,7 +4461,6 @@ payload:
 - +.qpb0.sohu.com
 - +.qpb1.sohu.com
 - +.qpb1.sohu.com.cname209.yjs-cdn.com
-- +.qq2tdd0xx.com
 - +.qqdata.ab.qq.com
 - +.qqlogo.qq.com
 - +.qqqwww2222222.tos-cn-shanghai.volces.com
@@ -4615,6 +4609,7 @@ payload:
 - +.rtlog3-applog-lq.amemv.com
 - +.rtlog3-applog-lq.fqnovel.com
 - +.rtlog3-applog-lq.toutiaoapi.com
+- +.rtlog3-applog.fqnovel.com
 - +.rtlog5-applog-hl.fqnovel.com
 - +.rtlog5-applog-lf.fqnovel.com
 - +.rtlog5-applog-lq.fqnovel.com
@@ -4759,7 +4754,6 @@ payload:
 - +.sdksp.video.qq.com
 - +.sdn.kugou.com
 - +.sdzhongke.cn
-- +.se.tv.global.mi.com
 - +.sea-log-rcv.vansound.com
 - +.sea.napi.ucweb.com
 - +.sea.net.edu.cn
@@ -5504,6 +5498,7 @@ payload:
 - +.truly5-nulla49.cfd
 - +.truly5-voluptates46.cfd
 - +.truly6-sequi12.cfd
+- +.truly7-perferendis75.cfd
 - +.truly7-rerum96.cfd
 - +.truly8-alias34.cfd
 - +.truly8-aut75.cfd
@@ -5545,6 +5540,7 @@ payload:
 - +.tyh.taobao.com
 - +.tz.sec.xiaomi.com
 - +.tzcfyre.cn
+- +.u.360.cn
 - +.u.api.look.360.cn
 - +.u.dxsvr.com
 - +.u.uc123.com
@@ -5839,6 +5835,7 @@ payload:
 - +.wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
 - +.wanproxy.127.net
 - +.warezkeeper.com
+- +.watchmovies.just4umedia.com
 - +.wbapp.mobile.sina.cn
 - +.wbclick.mobile.sina.cn
 - +.wbesryx.cn
@@ -6164,7 +6161,6 @@ payload:
 - +.yunxish.com
 - +.yvdb.cn
 - +.ywkkmze.cn
-- +.yxwg21lyyn.com
 - +.yyapp-mlog.bigda.com
 - +.yylady.cn
 - +.yystzl.cn

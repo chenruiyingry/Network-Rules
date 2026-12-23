@@ -5,6 +5,7 @@ payload:
 - +.027dir.com
 - +.036e.cn
 - +.0471fcw.com
+- +.0538ly.cn
 - +.0575bbs.com
 - +.0597kk.com
 - +.063501.com
@@ -37,8 +38,8 @@ payload:
 - +.1.yxzw.com.cn
 - +.1.zuowenjun.com
 - +.10000xing.cn
+- +.1000uc.com
 - +.11.96131.com.cn
-- +.1133.cc
 - +.114la.com
 - +.12.cookcai.com
 - +.123.sogou.com
@@ -88,7 +89,6 @@ payload:
 - +.258zw.com
 - +.25t9uxgnx.com
 - +.2607.cn
-- +.26usdm.oss-cn-beijing.aliyuncs.com
 - +.26zsd.cn
 - +.2g312kn32qfy-1323053341.cos.ap-bangkok.myqcloud.com
 - +.2mdn-cn.net
@@ -348,7 +348,6 @@ payload:
 - +.ad-ops.cdn.bcebos.com
 - +.ad-plus.cn
 - +.ad-pool.shiyuegame.com
-- +.ad-r.soulapp.cn
 - +.ad-scope.com.cn
 - +.ad-sdk-config.youdao.com
 - +.ad-sdk.altamob.xiaoying.co
@@ -370,6 +369,7 @@ payload:
 - +.ad.a.yximgs.com
 - +.ad.admin.ourgame.com.wscdns.com
 - +.ad.ah.jrgphq.cn
+- +.ad.api.3g.tudou.com
 - +.ad.api.3g.youku.com
 - +.ad.api.moji.com
 - +.ad.baihemob.com
@@ -1162,7 +1162,6 @@ payload:
 - +.app-log.dewu.com
 - +.app-measurement.com
 - +.app-monitor.ele.me
-- +.app.3987.com
 - +.app.aflink.com
 - +.app.aplus.pptv.com
 - +.app.log.nf.migu.cn
@@ -1453,6 +1452,7 @@ payload:
 - +.bowo666.com
 - +.box.pandora.xiaomi.com
 - +.br-p.vivoglobal.com
+- +.br.tv.global.mi.com
 - +.brandadsstatic.vivo.com.cn
 - +.brandshow.58.com
 - +.brc.aigrammar.net
@@ -1601,7 +1601,6 @@ payload:
 - +.china-sxw.net
 - +.chinaciaf.org
 - +.chiq-cloud.com
-- +.chixiatech.com
 - +.cholor201015.cn
 - +.chshcms.net
 - +.cig.com.cn
@@ -1686,7 +1685,6 @@ payload:
 - +.cnuspider.yuanshen.com
 - +.cnzz.cn
 - +.cnzz.com
-- +.co-album-api.vivoglobal.com
 - +.co-cota.vivoglobal.com
 - +.co-domaincfg.vivoglobal.com
 - +.co-onrt-stsdk.vivoglobal.com
@@ -1703,9 +1701,6 @@ payload:
 - +.code.geonamebase.com
 - +.code.wenbanzhu.com
 - +.coletelor-fancorier.my
-- +.collect-ca.moomoobull.com.eo.dnse2.com
-- +.collect-my.moomoobull.com.eo.dnse2.com
-- +.collect-sg.moomoobull.com.eo.dnse2.com
 - +.collect.alipay.com
 - +.collect.babybus.com
 - +.collect.camera360.com
@@ -1738,7 +1733,6 @@ payload:
 - +.connect-drcn.dbankcloud.cn
 - +.connect-dre.dbankcloud.cn
 - +.connect-dre.hispace.hicloud.com
-- +.connect-dre.map.dbankcloud.com
 - +.connect-drru.dbankcloud.cn
 - +.connect-drru.hispace.dbankcloud.cn
 - +.connect-drru.hispace.dbankcloud.ru
@@ -1899,7 +1893,6 @@ payload:
 - +.data.bilibili.com
 - +.data.chsmarttv.com
 - +.data.dev-notifications.future.smart.com
-- +.data.game.xiaomi.com
 - +.data.hicloud.com
 - +.data.info.smart.com
 - +.data.marketing.smart.com
@@ -1936,6 +1929,7 @@ payload:
 - +.de-gdpr-err-up.vivoglobal.com
 - +.de.as.pptv.com
 - +.de.pandora.xiaomi.com
+- +.de.tv.global.mi.com
 - +.dealmart-eu.shop
 - +.deeplink.locokids.cn
 - +.deliver.kuwo.cn
@@ -2160,6 +2154,7 @@ payload:
 - +.ebp.renren.com
 - +.echarts.cn
 - +.eclick.baidu.com
+- +.eclicktech.com.cn
 - +.ecma.bdimg.com
 - +.ecmb.bdimg.com
 - +.ecmc.bdimg.com
@@ -2411,6 +2406,7 @@ payload:
 - +.frp8r3le9c.com
 - +.fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com
 - +.fs.uc.nearme.com.cn
+- +.fsjjrbz.cn
 - +.fsr.lenovomm.com
 - +.fsslg.com
 - +.ftwo-feedback.autohome.com.cn
@@ -2587,7 +2583,9 @@ payload:
 - +.grs-iot.platform.dbankcloud.cn
 - +.grs-iot.platform.dbankcloud.com
 - +.grs-iot.platform.dbankcloud.ru
+- +.grs-pub.platform.dbankcloud.cn
 - +.grs-pub.platform.dbankcloud.com
+- +.grs-pub.platform.dbankcloud.ru
 - +.grs.dbankcloud.asia
 - +.grs.dbankcloud.cn
 - +.grs.dbankcloud.com
@@ -2603,6 +2601,7 @@ payload:
 - +.gtags.net
 - +.gtglobal.intl.miui.com
 - +.gtl-asia.com
+- +.gtm-server.combicomimpex-market.workers.dev
 - +.gtm.oasisfeng.com
 - +.gtreus.aliexpress.com
 - +.guangzhuiyuan.com
@@ -3098,16 +3097,15 @@ payload:
 - +.jcmonitor.xcar.com.cn
 - +.jddaw.com
 - +.jdlog.uu.cc
-- +.jdnlynb.cn
 - +.jebe.renren.com
 - +.jesgoo.com
 - +.jf2v.mnpool.cn
 - +.jge342-dp9vrjz24m7e.edgeone.dev
 - +.jhzfwl.cn
 - +.jiankongbao.com
-- +.jianyihang.com
 - +.jiaoben.ganji.cn
 - +.jiaopei.com
+- +.jiayuwl.com
 - +.jieanguoji.com
 - +.jiedaibao.com
 - +.jiezoiq.cn
@@ -3329,13 +3327,13 @@ payload:
 - +.libjs.inquirerjs.com
 - +.libs.baidu.com
 - +.lichaoliang.com
+- +.lichunxiao.cn
 - +.liebaovip.com
 - +.lifestyle.edm.globalsources.com
 - +.lifestyle.tradeshow.globalsources.com
 - +.limitlessdubai-dp8oxsl60kva.edgeone.dev
 - +.line1-log.biligame.net
 - +.line3-adscore-api.biligame.net
-- +.lingd.cn
 - +.lingjunedu.com
 - +.link.guoqi365.com
 - +.link.infineon.cn
@@ -3610,6 +3608,7 @@ payload:
 - +.lxcdn.dl.files.xiaomi.net
 - +.lycjsix.cn
 - +.lydownload.net
+- +.lymxj.com
 - +.lyszsz.cn
 - +.m-adash.m.taobao.com
 - +.m.38xs.com
@@ -3807,7 +3806,6 @@ payload:
 - +.mlog.wangsu.com.wswebcdn.com
 - +.mm.maxthon.cn
 - +.mm.paizi.net
-- +.mm.tv.global.mi.com
 - +.mm2027.oss-cn-hangzhou.aliyuncs.com
 - +.mmftdt.com
 - +.mmgame.qpic.cn
@@ -4716,7 +4714,6 @@ payload:
 - +.sdac.lenovomm.com
 - +.sdata.chatglm.cn
 - +.sdd.hi1718.com
-- +.sdfp.snssdk.com
 - +.sdk-ab-config.qquanquan.com
 - +.sdk-cache.video.ptqy.gitv.tv
 - +.sdk-config.tanx.com
@@ -4754,6 +4751,7 @@ payload:
 - +.sdksp.video.qq.com
 - +.sdn.kugou.com
 - +.sdzhongke.cn
+- +.se.tv.global.mi.com
 - +.sea-log-rcv.vansound.com
 - +.sea.napi.ucweb.com
 - +.sea.net.edu.cn
@@ -4818,7 +4816,6 @@ payload:
 - +.sentry.gryphline.com
 - +.sentry.heytea-co.com.e.aliyunwaf5.com
 - +.sentry.ituchong.com
-- +.sentry.joybest.com.cn
 - +.sentry.jtexpress.com.cn
 - +.sentry.kuaishou.com
 - +.sentry.meitu-int.com
@@ -5015,7 +5012,6 @@ payload:
 - +.ssp.kdnet.net
 - +.ssp.qq.com
 - +.sssvd.china.com
-- +.sssxwsry.com
 - +.sstats.thermofisher.com.cn
 - +.sstats.thermoscientific.cn
 - +.ssur.cc
@@ -5511,7 +5507,6 @@ payload:
 - +.ts166.net
 - +.tsearch.snssdk.com
 - +.ttdbh.com
-- +.tudou.com
 - +.tuhzjrr.cn
 - +.tui.weibo.com
 - +.tuia.cn
@@ -5527,7 +5522,6 @@ payload:
 - +.tvdpebx.cn
 - +.tvepg.pandora.xiaomi.com
 - +.tvuser-ch.cedock.com
-- +.twlcyc.cn
 - +.twzui6.com
 - +.tx-ad.a.yximgs.com
 - +.tx-kmpaudio.pull.yximgs.com
@@ -5540,7 +5534,6 @@ payload:
 - +.tyh.taobao.com
 - +.tz.sec.xiaomi.com
 - +.tzcfyre.cn
-- +.u.360.cn
 - +.u.api.look.360.cn
 - +.u.dxsvr.com
 - +.u.uc123.com
@@ -5551,7 +5544,6 @@ payload:
 - +.u88.cn
 - +.ua.tv.global.mi.com
 - +.uapi.ads.heytapmobi.com
-- +.uba.huaweicloud.com
 - +.ubacollect-drcn.cloud.dbankcloud.cn
 - +.ubt-sin.tripcdn.com
 - +.ubxqerc.cn
@@ -5604,7 +5596,6 @@ payload:
 - +.ulogvg.gifshow.com
 - +.ultrapay.net
 - +.umami.huexef.cn
-- +.umami.ihuyi.com
 - +.umami.ikxin.com.a1.initdd.com
 - +.umami.kevinliu.cn
 - +.umami.kiz.ac.cn
@@ -5628,7 +5619,6 @@ payload:
 - +.ums-telemetry-sgp.heytapmobi.com
 - +.un-acs.youku.com
 - +.un1.lawyernet.cn
-- +.unby6r.oss-cn-beijing.aliyuncs.com
 - +.unified-ter-na.hismarttv.com
 - +.union-mlog.bigda.com
 - +.union-record.oss-cn-zhangjiakou.aliyuncs.com
@@ -5772,7 +5762,6 @@ payload:
 - +.video-ad.sm.cn
 - +.video-dsp.pddpic.com
 - +.video.dispatch.tc.qq.com
-- +.video.kts.g.mi.com
 - +.video.market.xiaomi.com
 - +.video.upqzfile.com
 - +.video231.oss-cn-beijing.aliyuncs.com
@@ -5835,7 +5824,6 @@ payload:
 - +.wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
 - +.wanproxy.127.net
 - +.warezkeeper.com
-- +.watchmovies.just4umedia.com
 - +.wbapp.mobile.sina.cn
 - +.wbclick.mobile.sina.cn
 - +.wbesryx.cn
@@ -6006,7 +5994,6 @@ payload:
 - +.xhyktech.com
 - +.xianshangzixun.com
 - +.xianshangzixun.net
-- +.xiaobaixitong.com
 - +.xiaojifly.cn
 - +.xiaomifood.cn
 - +.xiaoxiuapp.com
@@ -6150,7 +6137,6 @@ payload:
 - +.yt-adp.nosdn.127.net
 - +.yt-adp.ws.126.net
 - +.ytx-file.110route.cn
-- +.yu8y1w.oss-cn-beijing.aliyuncs.com
 - +.yuedu.iqiyi.com
 - +.yule.360.com
 - +.yule.sohu.com

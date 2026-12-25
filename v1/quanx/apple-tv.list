@@ -1,5 +1,6 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/661ebff55677c4bb771bd7fa71ebd225c1e7e711/geo/geosite/apple-tvplus.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8b7549438a0fcd7d7c925b1d7fc0351402774eb6/geo/geosite/apple-tvplus.yaml
 # License: ../LICENSE-MetaCubeX.txt
+host-suffix, tv.apple.com, AppleTV
 host, apple-tv-plus-press.apple.com, AppleTV
 host, hls-amt.itunes.apple.com, AppleTV
 host, hls.itunes.apple.com, AppleTV
@@ -7,4 +8,3 @@ host, np-edge.itunes.apple.com, AppleTV
 host, play-edge.itunes.apple.com, AppleTV
 host, tv.applemusic.com, AppleTV
 host, uts-api.itunes.apple.com, AppleTV
-host-suffix, tv.apple.com, AppleTV

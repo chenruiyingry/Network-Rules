@@ -150,7 +150,6 @@ payload:
 - +.54kefu.net
 - +.55.la
 - +.555sq.com.cn
-- +.5566333.cn
 - +.55726zubo56686.com
 - +.5646.cn
 - +.56hj.cn
@@ -414,6 +413,7 @@ payload:
 - +.ad.lelongpp.com
 - +.ad.lhyghh.cn
 - +.ad.life.360.cn
+- +.ad.linkedin.com
 - +.ad.lofter.com
 - +.ad.maoyan.com
 - +.ad.mcloud.139.com
@@ -850,6 +850,7 @@ payload:
 - +.aicleaner.shouji.360.cn
 - +.aihaoduo.cn
 - +.ailvgo.com
+- +.ainb12251zh.com
 - +.aiseet.aa.atianqi.com
 - +.aisnj.cn
 - +.aivaylaco.com
@@ -1178,6 +1179,7 @@ payload:
 - +.appc.baidu.com
 - +.appcfg.v.qq.com
 - +.appconf.heytapdownload.com
+- +.appdriver.cn
 - +.appgiftwall.oss-us-west-1.aliyuncs.com
 - +.apple.www.letv.com
 - +.applk.cn
@@ -1260,7 +1262,6 @@ payload:
 - +.astat-bugly-tgw4l.mig.tencent-cloud.net
 - +.astro.awwlrd.cn
 - +.aswlx.cn
-- +.asyn.cn
 - +.at-af.outfit7.com
 - +.at.tv.global.mi.com
 - +.at3.doubanio.com
@@ -1555,6 +1556,7 @@ payload:
 - +.cdn-ad.wtzw.com
 - +.cdn-ads.oss-cn-shanghai.aliyuncs.com
 - +.cdn-exp-sg-recommend.pt.xiaomi.com
+- +.cdn-new-ad.wtzw.com
 - +.cdn-plugin-sync-upgrade-juui.hismarttv.com
 - +.cdn.7nsc.cn
 - +.cdn.exp.xiaomi.com
@@ -1577,7 +1579,6 @@ payload:
 - +.cdu.cc
 - +.cdxyb.cn
 - +.cee1.iteye.com
-- +.ceroppse.click
 - +.ceshi127722.obs.cn-north-4.myhuaweicloud.com
 - +.cf1p.nvshengjie.cn
 - +.cfg.imtt.qq.com
@@ -2682,7 +2683,6 @@ payload:
 - +.hao123.xywy.com
 - +.haostat.qihoo.com
 - +.haozhuangji.com
-- +.happybao.com.cn
 - +.hapying.com
 - +.hashnest.com
 - +.hb-af-us-central1.outfit7.com
@@ -2950,6 +2950,7 @@ payload:
 - +.img.dubyc.com
 - +.img.ferlie.net
 - +.img.ssl.msdk.qq.com
+- +.img.starpc.cn
 - +.img.yangshengtang123.com
 - +.img001.com
 - +.img1.126.net
@@ -3363,10 +3364,6 @@ payload:
 - +.liveats-vod.video.ptqy.gitv.tv
 - +.livechat.nextop.com
 - +.livemonitor.huan.tv
-- +.livetech.shopee.co.id.txlivecdn.com
-- +.livetech.shopee.com.br.tlivecdn.com
-- +.livetech.shopee.com.br.txlivecdn.com
-- +.livetech.shopee.vn.txlivecdn.com
 - +.livewebbs2pcdn.msstatic.com
 - +.liyelaowu.cn
 - +.ljsyxx.cn
@@ -3657,6 +3654,8 @@ payload:
 - +.mapi.m.jd.com
 - +.market.duowan.com
 - +.marketing.alibaba.com
+- +.marketing.net.daraz.lk
+- +.marketing.net.daraz.pk
 - +.mars.jd.com
 - +.masdk.3g.qq.com
 - +.masdkv6.3g.qq.com
@@ -3696,6 +3695,7 @@ payload:
 - +.md.tvzhe.com
 - +.mdevstat.qqlive.qq.com
 - +.mdp-usertrace-cn.heytapmobi.com
+- +.medad.med.wanfangdata.com.cn
 - +.media.cheshi-img.com
 - +.media.cheshi.com
 - +.mediation.goog
@@ -3992,8 +3992,6 @@ payload:
 - +.nebula-collector.huawei.com
 - +.neirong.funshion.com
 - +.nejmqianyan.cn
-- +.net.daraz.lk
-- +.net.daraz.pk
 - +.netapm.music.163.com
 - +.netstat.yunnan.cn
 - +.networkbench.com
@@ -4070,6 +4068,7 @@ payload:
 - +.obus-jssdk-cn.heytapmobi.com
 - +.obv3epx22d.com
 - +.ocd.yodo1api.com
+- +.oeazxrs.bond
 - +.offer.alibaba.com
 - +.offerstrack.net
 - +.offie-wps.com.cn
@@ -4282,6 +4281,7 @@ payload:
 - +.pics.xgo-img.com.cn
 - +.picture.duokan.com
 - +.pig.pupuapi.com
+- +.pigewang.com.cn
 - +.pimlog.baidu.com
 - +.ping.pinyin.sogou.com
 - +.pingjs.qq.com
@@ -4606,6 +4606,7 @@ payload:
 - +.rtbasia.com
 - +.rtbmax.com
 - +.rtbwave.com
+- +.rtcxzso.bond
 - +.rtlog3-applog-hl.amemv.com
 - +.rtlog3-applog-hl.fqnovel.com
 - +.rtlog3-applog-hl.toutiaoapi.com
@@ -4779,6 +4780,7 @@ payload:
 - +.seiya.tantanapp.com
 - +.sellfox.com
 - +.senbiaojita.com
+- +.senlog.cmpassport.com
 - +.sensors-log.allfootballapp.com
 - +.sensors-log.dongqiudi.com
 - +.sensors.cloud.tencent.com
@@ -4892,6 +4894,7 @@ payload:
 - +.shuiguo.com
 - +.shuzilm.cn
 - +.shy-breeze-a12b.edmundzola923udg3.workers.dev
+- +.si1.go2yd.com
 - +.sifa.aak7.cn
 - +.sig.ig.com
 - +.sigma-agentlog-mumusdk.proxima.nie.netease.com
@@ -4914,7 +4917,6 @@ payload:
 - +.sjh.baidu.com
 - +.sjoy7rq.cn
 - +.skdisplay.jd.com
-- +.skwmw.cn
 - +.sl-log.oray.net
 - +.sla-media.immomo.com
 - +.slb-p2p.vcloud.ks-live.com
@@ -4982,6 +4984,7 @@ payload:
 - +.softdl4.360.cn
 - +.softstart.kugou.com
 - +.sogo-download.oss-cn-hongkong.aliyuncs.com
+- +.solitaire47.com
 - +.solutions.refinitiv.cn
 - +.somni.aussiespecialist.cn
 - +.somni.australia.cn
@@ -5519,7 +5522,6 @@ payload:
 - +.trxznvd.bond
 - +.ts166.net
 - +.tsearch.snssdk.com
-- +.ttdbh.com
 - +.tuhzjrr.cn
 - +.tui.weibo.com
 - +.tuia.cn
@@ -5543,7 +5545,6 @@ payload:
 - +.tx-p2p-v2.pull.yximgs.com
 - +.tx-p2p.pull.yximgs.com
 - +.txscn.cn
-- +.ty.cn
 - +.tyh.taobao.com
 - +.tz.sec.xiaomi.com
 - +.tzcfyre.cn
@@ -5805,6 +5806,7 @@ payload:
 - +.vpic.video.qq.com
 - +.vpsgu.cn
 - +.vrbrothers.com
+- +.vrfgtsd.bond
 - +.vrr.name
 - +.vs.funshion.com
 - +.vsnoon.com
@@ -5836,6 +5838,7 @@ payload:
 - +.wan.ngx.bdy.gray.jcss.iyunxiao.com
 - +.wan.sogou.com
 - +.wan.youku.com
+- +.wangbiaowangzhan.cn
 - +.wangmeng.baidu.com
 - +.wangsu-smetrics.redhat.com.edgekey.net
 - +.wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
@@ -6059,7 +6062,6 @@ payload:
 - +.xt8esrr.com
 - +.xtianqi.com.cn
 - +.xtjpdfr.cn
-- +.xtwjx.cn
 - +.xuan5.com
 - +.xue.zbyw.cn
 - +.xueaaaw.cn

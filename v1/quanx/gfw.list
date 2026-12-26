@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c/geo/geosite/gfw.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/gfw.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, GFW
 host-suffix, 0rz.tw, GFW
@@ -4136,6 +4136,7 @@ host-suffix, weights.com, GFW
 host-suffix, weijingsheng.org, GFW
 host-suffix, weiming.info, GFW
 host-suffix, weisuo.ws, GFW
+host-suffix, welib.gl, GFW
 host-suffix, welt.de, GFW
 host-suffix, wemigrate.org, GFW
 host-suffix, wengewang.org, GFW

@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, 自动选择
 host-suffix, 01.org, 自动选择
@@ -24747,6 +24747,7 @@ host-suffix, welcomix.com, 自动选择
 host-suffix, weldberies.ru, 自动选择
 host-suffix, weldberres.ru, 自动选择
 host-suffix, weldberric.ru, 自动选择
+host-suffix, welib.gl, 自动选择
 host-suffix, wellberes.ru, 自动选择
 host-suffix, wellberies.ru, 自动选择
 host-suffix, wellfuckedwife.com, 自动选择

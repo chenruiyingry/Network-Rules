@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8b7549438a0fcd7d7c925b1d7fc0351402774eb6/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, 自动选择
 host-suffix, 01.org, 自动选择
@@ -3676,6 +3676,7 @@ host-suffix, binance.us, 自动选择
 host-suffix, binance.vision, 自动选择
 host-suffix, binanceapi.com, 自动选择
 host-suffix, binancecnt.com, 自动选择
+host-suffix, binancefuture.com, 自动选择
 host-suffix, binanceru.net, 自动选择
 host-suffix, binancezh.be, 自动选择
 host-suffix, binancezh.biz, 自动选择
@@ -6643,6 +6644,7 @@ host-suffix, delltechcenter.com, 自动选择
 host-suffix, delltechnologies.com, 自动选择
 host-suffix, delltechnologiescapital.com, 自动选择
 host-suffix, delltechnologiesworld.com, 自动选择
+host-suffix, delta-dubbing.online, 自动选择
 host-suffix, deltacredit.ru, 自动选择
 host-suffix, deluxe.com.hk, 自动选择
 host-suffix, delvenetworks.com, 自动选择
@@ -19649,6 +19651,7 @@ host-suffix, redditmedia.com, 自动选择
 host-suffix, redditspace.com, 自动选择
 host-suffix, redditstatic.com, 自动选择
 host-suffix, redditstatus.com, 自动选择
+host-suffix, reddituploads.com, 自动选择
 host-suffix, redfaptube.com, 自动选择
 host-suffix, redgifs.com, 自动选择
 host-suffix, redhat.com, 自动选择
@@ -23697,6 +23700,7 @@ host-suffix, ventureswell.com, 自动选择
 host-suffix, veporn.com, 自动选择
 host-suffix, vepornhd.club, 自动选择
 host-suffix, veporno.net, 自动选择
+host-suffix, vercel-analytics.com, 自动选择
 host-suffix, vercel-dns.com, 自动选择
 host-suffix, vercel-insights.com, 自动选择
 host-suffix, vercel-status.com, 自动选择
@@ -23706,6 +23710,7 @@ host-suffix, vercel.blog, 自动选择
 host-suffix, vercel.com, 自动选择
 host-suffix, vercel.dev, 自动选择
 host-suffix, vercel.events, 自动选择
+host-suffix, vercel.link, 自动选择
 host-suffix, vercel.live, 自动选择
 host-suffix, vercel.pub, 自动选择
 host-suffix, vercel.sh, 自动选择

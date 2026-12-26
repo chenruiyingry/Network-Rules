@@ -374,6 +374,7 @@ rules:
 - DOMAIN-SUFFIX,binance.vision,节点选择
 - DOMAIN-SUFFIX,binanceapi.com,节点选择
 - DOMAIN-SUFFIX,binancecnt.com,节点选择
+- DOMAIN-SUFFIX,binancefuture.com,节点选择
 - DOMAIN-SUFFIX,binanceru.net,节点选择
 - DOMAIN-SUFFIX,binancezh.be,节点选择
 - DOMAIN-SUFFIX,binancezh.biz,节点选择
@@ -2334,6 +2335,7 @@ rules:
 - DOMAIN-SUFFIX,adwords-community.com,节点选择
 - DOMAIN-SUFFIX,adwords.com,节点选择
 - DOMAIN-SUFFIX,adwordsexpress.com,节点选择
+- DOMAIN-SUFFIX,ai.dev,节点选择
 - DOMAIN-SUFFIX,ai.studio,节点选择
 - DOMAIN-SUFFIX,analytics-alv.google.com,节点选择
 - DOMAIN-SUFFIX,android,节点选择

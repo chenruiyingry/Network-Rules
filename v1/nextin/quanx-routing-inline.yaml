@@ -382,6 +382,7 @@ rules:
 - DOMAIN-SUFFIX,binance.vision,通用分流
 - DOMAIN-SUFFIX,binanceapi.com,通用分流
 - DOMAIN-SUFFIX,binancecnt.com,通用分流
+- DOMAIN-SUFFIX,binancefuture.com,通用分流
 - DOMAIN-SUFFIX,binanceru.net,通用分流
 - DOMAIN-SUFFIX,binancezh.be,通用分流
 - DOMAIN-SUFFIX,binancezh.biz,通用分流

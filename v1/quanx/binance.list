@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8b7549438a0fcd7d7c925b1d7fc0351402774eb6/geo/geosite/binance.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c/geo/geosite/binance.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, binance.cc, 自动选择
 host-suffix, binance.charity, 自动选择
@@ -13,6 +13,7 @@ host-suffix, binance.us, 自动选择
 host-suffix, binance.vision, 自动选择
 host-suffix, binanceapi.com, 自动选择
 host-suffix, binancecnt.com, 自动选择
+host-suffix, binancefuture.com, 自动选择
 host-suffix, binanceru.net, 自动选择
 host-suffix, binancezh.be, 自动选择
 host-suffix, binancezh.biz, 自动选择

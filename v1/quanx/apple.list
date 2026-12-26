@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8b7549438a0fcd7d7c925b1d7fc0351402774eb6/geo/geosite/apple.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/d03eb1d1a9bf8daa5017c98c02595cf00b24d31c/geo/geosite/apple.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 100beatscheap.com, Apple
 host-suffix, 12diasdepresentesdeitunes.com, Apple

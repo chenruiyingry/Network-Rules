@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/gfw.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/a8dc064e04882da27e3fd19c22c4f9498b235c66/geo/geosite/gfw.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, GFW
 host-suffix, 0rz.tw, GFW
@@ -204,6 +204,7 @@ host-suffix, aniscartujo.com, GFW
 host-suffix, annas-archive.gd, GFW
 host-suffix, annas-archive.gl, GFW
 host-suffix, annas-archive.pk, GFW
+host-suffix, anntw.com, GFW
 host-suffix, anobii.com, GFW
 host-suffix, anonfiles.com, GFW
 host-suffix, anonymouse.org, GFW
@@ -287,6 +288,7 @@ host-suffix, asianfanfics.com, GFW
 host-suffix, asiansexdiary.com, GFW
 host-suffix, asiaone.com, GFW
 host-suffix, asiasociety.org, GFW
+host-suffix, asiatimes.com, GFW
 host-suffix, ask.com, GFW
 host-suffix, askstudent.com, GFW
 host-suffix, askynz.net, GFW
@@ -604,10 +606,12 @@ host-suffix, bullog.org, GFW
 host-suffix, bullogger.com, GFW
 host-suffix, bumingbai.net, GFW
 host-suffix, bunbunhk.com, GFW
+host-suffix, bunshun.jp, GFW
 host-suffix, busayari.com, GFW
 host-suffix, business-humanrights.org, GFW
 host-suffix, business.page, GFW
 host-suffix, businessinsider.com, GFW
+host-suffix, businessinsider.jp, GFW
 host-suffix, businesstoday.com.tw, GFW
 host-suffix, busu.org, GFW
 host-suffix, buygpt.pro, GFW
@@ -689,6 +693,7 @@ host-suffix, cdn.seatguru.com, GFW
 host-suffix, cdn.softlayer.net, GFW
 host-suffix, cdn.statically.io, GFW
 host-suffix, cdninstagram.com, GFW
+host-suffix, cdns.com.tw, GFW
 host-suffix, cdp1998.org, GFW
 host-suffix, cdp2006.org, GFW
 host-suffix, cdpeu.org, GFW
@@ -729,6 +734,8 @@ host-suffix, chenpokong.com, GFW
 host-suffix, chenpokongvip.com, GFW
 host-suffix, cherrysave.com, GFW
 host-suffix, chhongbi.org, GFW
+host-suffix, chiangraitimes.com, GFW
+host-suffix, chibanippo.co.jp, GFW
 host-suffix, chii.in, GFW
 host-suffix, china-mmm.net, GFW
 host-suffix, china-review.com.ua, GFW
@@ -785,6 +792,7 @@ host-suffix, chromecast.com, GFW
 host-suffix, chromeexperiments.com, GFW
 host-suffix, chromestatus.com, GFW
 host-suffix, cht.com.tw, GFW
+host-suffix, chugoku-np.co.jp, GFW
 host-suffix, ci-en.jp, GFW
 host-suffix, cia.gov, GFW
 host-suffix, cici.com, GFW
@@ -839,6 +847,7 @@ host-suffix, cn.theaustralian.com.au, GFW
 host-suffix, cna.com.tw, GFW
 host-suffix, cnbeta.com.tw, GFW
 host-suffix, cnd.org, GFW
+host-suffix, cnews.com.tw, GFW
 host-suffix, cnnews.chosun.com, GFW
 host-suffix, cnpolitics.org, GFW
 host-suffix, cnyes.com, GFW
@@ -1004,6 +1013,7 @@ host-suffix, devio.us, GFW
 host-suffix, devpn.com, GFW
 host-suffix, devv.ai, GFW
 host-suffix, dh.net, GFW
+host-suffix, diamond.jp, GFW
 host-suffix, diaoyuislands.org, GFW
 host-suffix, digiland.tw, GFW
 host-suffix, digisfera.com, GFW
@@ -1521,6 +1531,7 @@ host-suffix, glass8.eu, GFW
 host-suffix, global.bing.com, GFW
 host-suffix, global.ssl.fastly.net, GFW
 host-suffix, globaljihad.net, GFW
+host-suffix, globalnewstv.com.tw, GFW
 host-suffix, globalrescue.net, GFW
 host-suffix, globalvoices.org, GFW
 host-suffix, globalvoicesonline.org, GFW
@@ -1830,6 +1841,7 @@ host-suffix, guaguass.com, GFW
 host-suffix, guangming.com.my, GFW
 host-suffix, guishan.org, GFW
 host-suffix, gumroad.com, GFW
+host-suffix, gunosy.com, GFW
 host-suffix, gunsamerica.com, GFW
 host-suffix, gutteruncensored.com, GFW
 host-suffix, gvlib.com, GFW
@@ -1934,6 +1946,7 @@ host-suffix, hmvdigital.ca, GFW
 host-suffix, hmvdigital.com, GFW
 host-suffix, hnjhj.com, GFW
 host-suffix, hojemacau.com.mo, GFW
+host-suffix, hokkaido-np.co.jp, GFW
 host-suffix, hola.com, GFW
 host-suffix, hola.org, GFW
 host-suffix, hole.thu.monster, GFW
@@ -2009,6 +2022,7 @@ host-suffix, hybrid-analysis.com, GFW
 host-suffix, hyperbeam.com, GFW
 host-suffix, hyperrate.com, GFW
 host-suffix, hypothes.is, GFW
+host-suffix, i-meihua.com, GFW
 host-suffix, i-scmp.com, GFW
 host-suffix, i.111666.best, GFW
 host-suffix, i.lithium.com, GFW
@@ -2150,6 +2164,7 @@ host-suffix, iwara.tv, GFW
 host-suffix, ixquick.com, GFW
 host-suffix, iyouport.com, GFW
 host-suffix, iyouport.org, GFW
+host-suffix, j-cast.com, GFW
 host-suffix, j.mp, GFW
 host-suffix, jable.tv, GFW
 host-suffix, jamestown.org, GFW
@@ -2171,6 +2186,7 @@ host-suffix, javhuge.com, GFW
 host-suffix, javlibrary.com, GFW
 host-suffix, javmobile.net, GFW
 host-suffix, javseen.com, GFW
+host-suffix, jbpress.ismedia.jp, GFW
 host-suffix, jcpenney.com, GFW
 host-suffix, jex.com, GFW
 host-suffix, jgoodies.com, GFW
@@ -2216,6 +2232,7 @@ host-suffix, kagyuoffice.org, GFW
 host-suffix, kagyuoffice.org.tw, GFW
 host-suffix, kakao.com, GFW
 host-suffix, kanald.com.tr, GFW
+host-suffix, kanaloco.jp, GFW
 host-suffix, kannewyork.com, GFW
 host-suffix, kanshifang.com, GFW
 host-suffix, kantie.org, GFW
@@ -2253,6 +2270,7 @@ host-suffix, kk-whys.co.jp, GFW
 host-suffix, kkbox.com, GFW
 host-suffix, kknews.cc, GFW
 host-suffix, knowyourmeme.com, GFW
+host-suffix, kobe-np.co.jp, GFW
 host-suffix, kobo.com, GFW
 host-suffix, kobobooks.com, GFW
 host-suffix, kompozer.net, GFW
@@ -2272,6 +2290,7 @@ host-suffix, kurtmunger.com, GFW
 host-suffix, kwcg.ca, GFW
 host-suffix, kwongwah.com.my, GFW
 host-suffix, kxsw.life, GFW
+host-suffix, kyoto-np.co.jp, GFW
 host-suffix, kzaobao.com, GFW
 host-suffix, kzeng.info, GFW
 host-suffix, lab.skk.moe, GFW
@@ -2413,6 +2432,7 @@ host-suffix, madrau.com, GFW
 host-suffix, madthumbs.com, GFW
 host-suffix, mahjongsoul.com, GFW
 host-suffix, main-ecnpaper-economist.content.pugpig.com, GFW
+host-suffix, mainichi.jp, GFW
 host-suffix, maiplus.com, GFW
 host-suffix, makemymood.com, GFW
 host-suffix, mandiant.com, GFW
@@ -2672,7 +2692,9 @@ host-suffix, newhighlandvision.com, GFW
 host-suffix, newindianexpress.com, GFW
 host-suffix, newmitbbs.com, GFW
 host-suffix, news.ebc.net.tw, GFW
+host-suffix, news.livedoor.com, GFW
 host-suffix, news.mt.co.kr, GFW
+host-suffix, news.ntv.co.jp, GFW
 host-suffix, news.seehua.com, GFW
 host-suffix, news.tvbs.com.tw, GFW
 host-suffix, news.ycombinator.com, GFW
@@ -2680,8 +2702,10 @@ host-suffix, news1.kr, GFW
 host-suffix, news18.com, GFW
 host-suffix, newsancai.com, GFW
 host-suffix, newsblur.com, GFW
+host-suffix, newsdig.tbs.co.jp, GFW
 host-suffix, newshub.co.nz, GFW
 host-suffix, newsmax.com, GFW
+host-suffix, newspicks.com, GFW
 host-suffix, newstamago.com, GFW
 host-suffix, newstapa.org, GFW
 host-suffix, newstatesman.com, GFW
@@ -2711,6 +2735,7 @@ host-suffix, nic.cz.cc, GFW
 host-suffix, nic.gov, GFW
 host-suffix, nicoseiga.jp, GFW
 host-suffix, nicovideo.jp, GFW
+host-suffix, nifty.com, GFW
 host-suffix, nightswatch.top, GFW
 host-suffix, nikke-en.com, GFW
 host-suffix, nikke-jp.com, GFW
@@ -2719,6 +2744,7 @@ host-suffix, nikke.hotcool.tw, GFW
 host-suffix, nikkei.com, GFW
 host-suffix, ninjaproxy.ninja, GFW
 host-suffix, nirsoft.net, GFW
+host-suffix, nishinippon.co.jp, GFW
 host-suffix, nitter.cc, GFW
 host-suffix, nitter.net, GFW
 host-suffix, niu.moe, GFW
@@ -2795,6 +2821,7 @@ host-suffix, ok.ru, GFW
 host-suffix, okayfreedom.com, GFW
 host-suffix, okcoin.com, GFW
 host-suffix, okex.com, GFW
+host-suffix, okinawatimes.co.jp, GFW
 host-suffix, okk.tw, GFW
 host-suffix, oklink.com, GFW
 host-suffix, okpool.me, GFW
@@ -2961,6 +2988,7 @@ host-suffix, pinterest.nz, GFW
 host-suffix, pinterest.ph, GFW
 host-suffix, pinterest.pt, GFW
 host-suffix, pinterest.se, GFW
+host-suffix, pinview.com.tw, GFW
 host-suffix, pixeldrain.com, GFW
 host-suffix, pixelqi.com, GFW
 host-suffix, pixiv.net, GFW
@@ -3030,6 +3058,7 @@ host-suffix, premproxy.com, GFW
 host-suffix, presentation.new, GFW
 host-suffix, presentationzen.com, GFW
 host-suffix, president.ir, GFW
+host-suffix, president.jp, GFW
 host-suffix, presidentlee.tw, GFW
 host-suffix, prestige-av.com, GFW
 host-suffix, primevideo.com, GFW
@@ -3364,9 +3393,11 @@ host-suffix, slickvpn.com, GFW
 host-suffix, slides.com, GFW
 host-suffix, slides.new, GFW
 host-suffix, slideshare.net, GFW
+host-suffix, slownews.com, GFW
 host-suffix, slutmoonbeam.com, GFW
 host-suffix, sm-miracle.com, GFW
 host-suffix, smartdnsproxy.com, GFW
+host-suffix, smartnews.com, GFW
 host-suffix, smh.com.au, GFW
 host-suffix, smn.news, GFW
 host-suffix, snapseed.com, GFW
@@ -3545,6 +3576,7 @@ host-suffix, taiwanhot.net, GFW
 host-suffix, taiwanjustice.net, GFW
 host-suffix, taiwanncf.org.tw, GFW
 host-suffix, taiwannews.com.tw, GFW
+host-suffix, taiwantimes.com.tw, GFW
 host-suffix, taiwantoday.tw, GFW
 host-suffix, taiwantt.org.tw, GFW
 host-suffix, talkatone.com, GFW
@@ -3559,6 +3591,7 @@ host-suffix, tapanwap.com, GFW
 host-suffix, tapatalk.com, GFW
 host-suffix, taptap.io, GFW
 host-suffix, tardigrade.io, GFW
+host-suffix, taronews.tw, GFW
 host-suffix, tarr.uspto.gov, GFW
 host-suffix, taup.net, GFW
 host-suffix, taweet.com, GFW
@@ -3600,6 +3633,9 @@ host-suffix, tfiflve.com, GFW
 host-suffix, tg-me.com, GFW
 host-suffix, tg.dev, GFW
 host-suffix, tgstat.com, GFW
+host-suffix, thaiexaminer.com, GFW
+host-suffix, thaipbsworld.com, GFW
+host-suffix, thaipublica.org, GFW
 host-suffix, the-sun.com, GFW
 host-suffix, theatlantic.com, GFW
 host-suffix, theatrum-belli.com, GFW
@@ -3750,6 +3786,7 @@ host-suffix, togetter.com, GFW
 host-suffix, token.im, GFW
 host-suffix, tokenlon.im, GFW
 host-suffix, tokenplus.app, GFW
+host-suffix, tokyo-np.co.jp, GFW
 host-suffix, tokyo-porn-tube.com, GFW
 host-suffix, tokyocn.com, GFW
 host-suffix, tomp3.cc, GFW
@@ -3890,6 +3927,7 @@ host-suffix, twt.tl, GFW
 host-suffix, twtkr.com, GFW
 host-suffix, twttr.com, GFW
 host-suffix, tx.me, GFW
+host-suffix, txbiz.tv-tokyo.co.jp, GFW
 host-suffix, tybio.com.tw, GFW
 host-suffix, tycool.com, GFW
 host-suffix, typepad.com, GFW
@@ -4272,6 +4310,7 @@ host-suffix, www.wan-press.org, GFW
 host-suffix, www.websnapr.com, GFW
 host-suffix, www.xicons.org, GFW
 host-suffix, www.zensur.freerk.com, GFW
+host-suffix, www3.nhk.or.jp, GFW
 host-suffix, wxw.cat, GFW
 host-suffix, wxw.moe, GFW
 host-suffix, x-art.com, GFW
@@ -4377,6 +4416,7 @@ host-suffix, yizhihongxing.com, GFW
 host-suffix, yobit.net, GFW
 host-suffix, yobt.tv, GFW
 host-suffix, yogichen.org, GFW
+host-suffix, yomiuri.co.jp, GFW
 host-suffix, you-get.org, GFW
 host-suffix, you.com, GFW
 host-suffix, youjizz.com, GFW

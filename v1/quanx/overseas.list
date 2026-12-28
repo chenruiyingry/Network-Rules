@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/a8dc064e04882da27e3fd19c22c4f9498b235c66/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, 自动选择
 host-suffix, 01.org, 自动选择
@@ -1807,6 +1807,7 @@ host-suffix, annamilk.com, 自动选择
 host-suffix, annas-archive.gd, 自动选择
 host-suffix, annas-archive.gl, 自动选择
 host-suffix, annas-archive.pk, 自动选择
+host-suffix, anntw.com, 自动选择
 host-suffix, annualpelvicexam.com, 自动选择
 host-suffix, annualreviews.org, 自动选择
 host-suffix, anobii.com, 自动选择
@@ -2406,6 +2407,7 @@ host-suffix, asianwifeporn.com, 自动选择
 host-suffix, asianxxxvideos.cc, 自动选择
 host-suffix, asiaone.com, 自动选择
 host-suffix, asiasociety.org, 自动选择
+host-suffix, asiatimes.com, 自动选择
 host-suffix, asjmapihost.cc, 自动选择
 host-suffix, ask.com, 自动选择
 host-suffix, askfacebook.net, 自动选择
@@ -4722,6 +4724,7 @@ host-suffix, bunka.go.jp, 自动选择
 host-suffix, bunny.net, 自动选择
 host-suffix, bunnycdn.com, 自动选择
 host-suffix, bunnylust.com, 自动选择
+host-suffix, bunshun.jp, 自动选择
 host-suffix, burningcamel.com, 自动选择
 host-suffix, burstly.net, 自动选择
 host-suffix, burstlyrewards.com, 自动选择
@@ -5220,6 +5223,7 @@ host-suffix, cdnmail.ru, 自动选择
 host-suffix, cdnmhws.cc, 自动选择
 host-suffix, cdnmhwscc.vip, 自动选择
 host-suffix, cdnpure.com, 自动选择
+host-suffix, cdns.com.tw, 自动选择
 host-suffix, cdnuc.vip, 自动选择
 host-suffix, cdnvideo.ru, 自动选择
 host-suffix, cdnvideohub.com, 自动选择
@@ -5417,9 +5421,11 @@ host-suffix, cherrysave.com, 自动选择
 host-suffix, chess.com, 自动选择
 host-suffix, chesscomfiles.com, 自动选择
 host-suffix, chhongbi.org, 自动选择
+host-suffix, chiangraitimes.com, 自动选择
 host-suffix, chianxv.buzz, 自动选择
 host-suffix, chibabank.co.jp, 自动选择
 host-suffix, chibakogyo-bank.co.jp, 自动选择
+host-suffix, chibanippo.co.jp, 自动选择
 host-suffix, chicagolandbmw.com, 自动选择
 host-suffix, chicksonblackdicks.com, 自动选择
 host-suffix, chickstagram.com, 自动选择
@@ -5517,6 +5523,7 @@ host-suffix, cht.com.tw, 自动选择
 host-suffix, chtf.org.tw, 自动选择
 host-suffix, chuangb15.xyz, 自动选择
 host-suffix, chubbypornonly.com, 自动选择
+host-suffix, chugoku-np.co.jp, 自动选择
 host-suffix, chugokubank.co.jp, 自动选择
 host-suffix, chuneo.xyz, 自动选择
 host-suffix, chunja19.net, 自动选择
@@ -5789,6 +5796,7 @@ host-suffix, cnet.co.kr, 自动选择
 host-suffix, cnet.com, 自动选择
 host-suffix, cnet.de, 自动选择
 host-suffix, cnetfrance.fr, 自动选择
+host-suffix, cnews.com.tw, 自动选择
 host-suffix, cnivogue.com.au, 自动选择
 host-suffix, cnix-gov-cn.com, 自动选择
 host-suffix, cnn.com, 自动选择
@@ -6784,6 +6792,7 @@ host-suffix, diabrowser.engineering, 自动选择
 host-suffix, dialga.com, 自动选择
 host-suffix, dialogflow.com, 自动选择
 host-suffix, diamantewebcam.com, 自动选择
+host-suffix, diamond.jp, 自动选择
 host-suffix, diamondgirls.co.uk, 自动选择
 host-suffix, diamondgirlstudio.com, 自动选择
 host-suffix, dianapost.com, 自动选择
@@ -10150,6 +10159,7 @@ host-suffix, glitchwave.com, 自动选择
 host-suffix, global-sci.org, 自动选择
 host-suffix, globaledu.org, 自动选择
 host-suffix, globaljihad.net, 自动选择
+host-suffix, globalnewstv.com.tw, 自动选择
 host-suffix, globalrescue.net, 自动选择
 host-suffix, globalriskregulator.com, 自动选择
 host-suffix, globalsecurity.org, 自动选择
@@ -10771,6 +10781,7 @@ host-suffix, guishan.org, 自动选择
 host-suffix, gumroad.com, 自动选择
 host-suffix, gumtree.sg, 自动选择
 host-suffix, gunmabank.co.jp, 自动选择
+host-suffix, gunosy.com, 自动选择
 host-suffix, gunsamerica.com, 自动选择
 host-suffix, guo.media, 自动选择
 host-suffix, guochantube.com, 自动选择
@@ -11393,6 +11404,7 @@ host-suffix, hochu.tv, 自动选择
 host-suffix, hoes.com, 自动选择
 host-suffix, hoge.7jp.info, 自动选择
 host-suffix, hojemacau.com.mo, 自动选择
+host-suffix, hokkaido-np.co.jp, 自动选择
 host-suffix, hokkoku.co.jp, 自动选择
 host-suffix, hokuetsubank.co.jp, 自动选择
 host-suffix, hokutobank.co.jp, 自动选择
@@ -11920,6 +11932,7 @@ host-suffix, i-book.com, 自动选择
 host-suffix, i-book.net, 自动选择
 host-suffix, i-cable.com, 自动选择
 host-suffix, i-cablecomm.com, 自动选择
+host-suffix, i-meihua.com, 自动选择
 host-suffix, i-mobile.co.jp, 自动选择
 host-suffix, i-o-u.info, 自动选择
 host-suffix, i-scmp.com, 自动选择
@@ -13102,6 +13115,7 @@ host-suffix, iyouport.org, 自动选择
 host-suffix, iza.ne.jp, 自动选择
 host-suffix, izbank.ir, 自动选择
 host-suffix, izmirautodeskegitimleri.com, 自动选择
+host-suffix, j-cast.com, 自动选择
 host-suffix, j.mp, 自动选择
 host-suffix, j2objc.org, 自动选择
 host-suffix, jabcomix.com, 自动选择
@@ -13302,6 +13316,7 @@ host-suffix, jayspov.net, 自动选择
 host-suffix, jb.gg, 自动选择
 host-suffix, jb22.lol, 自动选择
 host-suffix, jbe-platform.com, 自动选择
+host-suffix, jbpress.ismedia.jp, 自动选择
 host-suffix, jburl.top, 自动选择
 host-suffix, jc11.tw, 自动选择
 host-suffix, jcpenney.com, 自动选择
@@ -13609,6 +13624,7 @@ host-suffix, kamisama-maeda-lab.com, 自动选择
 host-suffix, kamkombank.ru, 自动选择
 host-suffix, kampalaexclusiveescorts.com, 自动选择
 host-suffix, kanald.com.tr, 自动选择
+host-suffix, kanaloco.jp, 自动选择
 host-suffix, kanav.info, 自动选择
 host-suffix, kannewyork.com, 自动选择
 host-suffix, kanporno.com, 自动选择
@@ -13848,6 +13864,7 @@ host-suffix, knowyourmeme.com, 自动选择
 host-suffix, knoxemm.com, 自动选择
 host-suffix, koalaporn.com, 自动选择
 host-suffix, kobbeatssbydredk.com, 自动选择
+host-suffix, kobe-np.co.jp, 自动选择
 host-suffix, kobe-pastel.com, 自动选择
 host-suffix, kobo.com, 自动选择
 host-suffix, kobobooks.com, 自动选择
@@ -13949,6 +13966,7 @@ host-suffix, kyodo-d.jp, 自动选择
 host-suffix, kyodoimages.jp, 自动选择
 host-suffix, kyodonews.jp, 自动选择
 host-suffix, kyodonews.net, 自动选择
+host-suffix, kyoto-np.co.jp, 自动选择
 host-suffix, kyotobank.co.jp, 自动选择
 host-suffix, kyurem.com, 自动选择
 host-suffix, kzaobao.com, 自动选择
@@ -16623,8 +16641,10 @@ host-suffix, newpipe.net, 自动选择
 host-suffix, newpppp.com, 自动选择
 host-suffix, news.co.uk, 自动选择
 host-suffix, news.com.au, 自动选择
+host-suffix, news.livedoor.com, 自动选择
 host-suffix, news.mt.co.kr, 自动选择
 host-suffix, news.net.au, 自动选择
+host-suffix, news.ntv.co.jp, 自动选择
 host-suffix, news.seehua.com, 自动选择
 host-suffix, news1.kr, 自动选择
 host-suffix, news18.com, 自动选择
@@ -16639,6 +16659,7 @@ host-suffix, newscommercial.co.uk, 自动选择
 host-suffix, newsconcierge.com.au, 自动选择
 host-suffix, newscorp.com, 自动选择
 host-suffix, newscorpaustralia.com, 自动选择
+host-suffix, newsdig.tbs.co.jp, 自动选择
 host-suffix, newsensations.com, 自动选择
 host-suffix, newsextv.com, 自动选择
 host-suffix, newsexwap.com, 自动选择
@@ -16652,6 +16673,7 @@ host-suffix, newsmax.com, 自动选择
 host-suffix, newsmax.in, 自动选择
 host-suffix, newsmaxtv.com, 自动选择
 host-suffix, newsnowfox.com, 自动选择
+host-suffix, newspicks.com, 自动选择
 host-suffix, newsprestigenetwork.com.au, 自动选择
 host-suffix, newsprinters.co.uk, 自动选择
 host-suffix, newssyndication.com, 自动选择
@@ -16775,6 +16797,7 @@ host-suffix, nicomanga.jp, 自动选择
 host-suffix, niconico.com, 自动选择
 host-suffix, nicoseiga.jp, 自动选择
 host-suffix, nicovideo.jp, 自动选择
+host-suffix, nifty.com, 自动选择
 host-suffix, night.livedoor.biz, 自动选择
 host-suffix, nightclub.eu, 自动选择
 host-suffix, nights.fun, 自动选择
@@ -16991,6 +17014,7 @@ host-suffix, niosii.com, 自动选择
 host-suffix, niosii.net, 自动选择
 host-suffix, nipbank.ru, 自动选择
 host-suffix, nirsoft.net, 自动选择
+host-suffix, nishinippon.co.jp, 自动选择
 host-suffix, nishinipponbank.co.jp, 自动选择
 host-suffix, nist.gov, 自动选择
 host-suffix, nitter.cc, 自动选择
@@ -17450,6 +17474,7 @@ host-suffix, okcdn.ru, 自动选择
 host-suffix, okcoin.com, 自动选择
 host-suffix, okex.com, 自动选择
 host-suffix, okinawabank.co.jp, 自动选择
+host-suffix, okinawatimes.co.jp, 自动选择
 host-suffix, okiwine.jp, 自动选择
 host-suffix, okk.tw, 自动选择
 host-suffix, okkisokuho.com, 自动选择
@@ -18386,6 +18411,7 @@ host-suffix, pinterest.uk, 自动选择
 host-suffix, pinterest.vn, 自动选择
 host-suffix, pinterestmail.com, 自动选择
 host-suffix, pintool.com, 自动选择
+host-suffix, pinview.com.tw, 自动选择
 host-suffix, piratecams.com, 自动选择
 host-suffix, pirates-forum.org, 自动选择
 host-suffix, pirouvr.com, 自动选择
@@ -19017,6 +19043,7 @@ host-suffix, prepsure.com, 自动选择
 host-suffix, presentation.new, 自动选择
 host-suffix, presentationzen.com, 自动选择
 host-suffix, president.ir, 自动选择
+host-suffix, president.jp, 自动选择
 host-suffix, presidentlee.tw, 自动选择
 host-suffix, press.vin, 自动选择
 host-suffix, pressria.ru, 自动选择
@@ -21030,6 +21057,7 @@ host-suffix, sling.com, 自动选择
 host-suffix, slinginternational.com, 自动选择
 host-suffix, slobodnaevropa.mk, 自动选择
 host-suffix, slotbitches.com, 自动选择
+host-suffix, slownews.com, 自动选择
 host-suffix, slutload.com, 自动选择
 host-suffix, slutmoonbeam.com, 自动选择
 host-suffix, sluts.xyz, 自动选择
@@ -21053,6 +21081,7 @@ host-suffix, smartexpos.com, 自动选择
 host-suffix, smartfea.com, 自动选择
 host-suffix, smartline.com.au, 自动选择
 host-suffix, smartnastran.com, 自动选择
+host-suffix, smartnews.com, 自动选择
 host-suffix, smartone.com, 自动选择
 host-suffix, smartoneholdings.com, 自动选择
 host-suffix, smartonerobotics.com, 自动选择
@@ -22028,6 +22057,7 @@ host-suffix, taiwanjustice.net, 自动选择
 host-suffix, taiwanncf.org.tw, 自动选择
 host-suffix, taiwannews.com.tw, 自动选择
 host-suffix, taiwansex.tw, 自动选择
+host-suffix, taiwantimes.com.tw, 自动选择
 host-suffix, taiwantoday.tw, 自动选择
 host-suffix, taiwantt.org.tw, 自动选择
 host-suffix, tajimabank.co.jp, 自动选择
@@ -22076,6 +22106,7 @@ host-suffix, target.my.com, 自动选择
 host-suffix, target.vk.ru, 自动选择
 host-suffix, targetimg1.com, 自动选择
 host-suffix, tarkov.com, 自动选择
+host-suffix, taronews.tw, 自动选择
 host-suffix, tarr.uspto.gov, 自动选择
 host-suffix, tasexy.com, 自动选择
 host-suffix, tasexy.top, 自动选择
@@ -22274,8 +22305,11 @@ host-suffix, thai-xxx.com, 自动选择
 host-suffix, thai69.com, 自动选择
 host-suffix, thaichix.com, 自动选择
 host-suffix, thaicuties.com, 自动选择
+host-suffix, thaiexaminer.com, 自动选择
 host-suffix, thaigirls.net, 自动选择
 host-suffix, thaigirls100.net, 自动选择
+host-suffix, thaipbsworld.com, 自动选择
+host-suffix, thaipublica.org, 自动选择
 host-suffix, thanksloyalty.com, 自动选择
 host-suffix, thawte.com, 自动选择
 host-suffix, thawte.de, 自动选择
@@ -22708,6 +22742,7 @@ host-suffix, token.im, 自动选择
 host-suffix, tokenlon.im, 自动选择
 host-suffix, tokenplus.app, 自动选择
 host-suffix, tokyo-hot.com, 自动选择
+host-suffix, tokyo-np.co.jp, 自动选择
 host-suffix, tokyo-porn-tube.com, 自动选择
 host-suffix, tokyo-sports.co.jp, 自动选择
 host-suffix, tokyo-tosho.net, 自动选择
@@ -23206,6 +23241,7 @@ host-suffix, twttr.net, 自动选择
 host-suffix, twvid.com, 自动选择
 host-suffix, tx.me, 自动选择
 host-suffix, tx5254.com, 自动选择
+host-suffix, txbiz.tv-tokyo.co.jp, 自动选择
 host-suffix, txcloud.net, 自动选择
 host-suffix, txdirectv.com, 自动选择
 host-suffix, txqzz34r.com, 自动选择

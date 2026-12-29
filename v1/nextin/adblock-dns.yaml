@@ -46,6 +46,7 @@ payload:
 - +.123cha.com
 - +.12551-1311572332.cos.ap-shanghai.myqcloud.com
 - +.125jia.cn
+- +.126.cn
 - +.129esrd5q5.com
 - +.14198.com
 - +.1500020991.vodplayer.wxamedia.com
@@ -117,7 +118,6 @@ payload:
 - +.3gimg.qq.com
 - +.3hg6yh6h0.com
 - +.3is34bpqs4.com
-- +.3p.ampproject.net
 - +.3p8801.co
 - +.3pf2kwmc3g.com
 - +.3q3l.cn
@@ -519,6 +519,7 @@ payload:
 - +.adfuture.cn
 - +.adgame.waimai.meituan.com
 - +.adgeo.163.com
+- +.adgw.alipay.com
 - +.adhdsb.cn
 - +.adim.pinduoduo.com
 - +.adimage.bwton.com
@@ -598,8 +599,6 @@ payload:
 - +.ads-shopping.shouqianba.com
 - +.ads-splash-i1.xhscdn.com
 - +.ads-splash-i2.xhscdn.com
-- +.ads-splash-v1.xhscdn.com
-- +.ads-splash-v2.xhscdn.com
 - +.ads-union.jd.com
 - +.ads-v1.xhscdn.com
 - +.ads-video-al.xhscdn.com
@@ -612,7 +611,6 @@ payload:
 - +.ads.adagent.chacha.com
 - +.ads.adyoung.cn
 - +.ads.api.my7v.com
-- +.ads.bestads.com
 - +.ads.bestads.com.queniuaa.com
 - +.ads.cdn.951dns.com
 - +.ads.cecb2b.com
@@ -631,7 +629,6 @@ payload:
 - +.ads.huawei.com
 - +.ads.icloseli.cn
 - +.ads.inteyun.cn
-- +.ads.ishansong.com
 - +.ads.linkedin.cn
 - +.ads.manguoguo.com
 - +.ads.morefreegame.com
@@ -717,7 +714,6 @@ payload:
 - +.adshow.58.com
 - +.adshow.it168.com
 - +.adshownew.it168.com
-- +.adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 - +.adsimg.s3.cn-northwest-1.amazonaws.com.cn
 - +.adslvfile.qq.com
 - +.adslvseed.qq.com
@@ -888,12 +884,15 @@ payload:
 - +.allcars.cn
 - +.alliance-adreq-asia.vivoglobal.com
 - +.allstarmediagroup.com
-- +.alltbcsp2p.baidu.com
 - +.allyes.cn
 - +.als.baidu.com
 - +.am.szhome.com
 - +.amap-aos-info-nogw.amap.com
+- +.amdc-sibling.alipay.com.cn
+- +.amdc-tb.alipay.com.cn
+- +.amdc-thirdparty.alipay.com
 - +.amdc.alipay.com
+- +.amdc.alipay.com.cn
 - +.amdc.lazada.com
 - +.amdcopen.m.taobao.com
 - +.amino-cn.com
@@ -1002,6 +1001,7 @@ payload:
 - +.apd-pcdnwxnat.teg.tencent-cloud.net
 - +.apd-pcdnwxstat.teg.tencent-cloud.net
 - +.apdfmhp.cn
+- +.api-1.data.meitu.com
 - +.api-4know-em.hismarttv.com
 - +.api-access.pangolin-sdk-toutiao-b.com.bytedns1.com
 - +.api-access.pangolin-sdk-toutiao-b.com.queniuyk.com
@@ -1273,6 +1273,7 @@ payload:
 - +.atiws.aipai.com
 - +.ato.tooopen.com
 - +.atpanel.com
+- +.attr-asia.vivoglobal.com
 - +.attribuly.com
 - +.au.tv.global.mi.com
 - +.audid-api-sg.taobao.com
@@ -1513,7 +1514,6 @@ payload:
 - +.c.sayhi.360.cn
 - +.c.sm.cn
 - +.c.uaa.iqiyi.com
-- +.c.vrrzmvb.cn
 - +.c.webp2p.letv.com
 - +.c.youdao.com
 - +.c0.ifengimg.com
@@ -1649,6 +1649,7 @@ payload:
 - +.clientlog3.music.163.com
 - +.clientlogdep.music.163.com
 - +.clientlogsf.music.163.com
+- +.clientlogusf.music.163.com
 - +.clk-m.joybuy.com
 - +.clkads.com
 - +.clkservice.youdao.com
@@ -1661,6 +1662,7 @@ payload:
 - +.cloudservice24.kingsoft-office-service.com
 - +.cloudtask.cn
 - +.cm.baidu.com
+- +.cm.bilibili.com
 - +.cm.jd.com
 - +.cm.passport.iqiyi.com
 - +.cmbkgmx.cn
@@ -1692,6 +1694,7 @@ payload:
 - +.cnlink8.com
 - +.cnlr.thepornstar.com
 - +.cnuspider.yuanshen.com
+- +.cnxad.com
 - +.cnzz.cn
 - +.cnzz.com
 - +.co-album-api.vivoglobal.com
@@ -1797,6 +1800,7 @@ payload:
 - +.cpux.gmud.top
 - +.cr.tv.global.mi.com
 - +.crab.baidu.com
+- +.cradfgt.bond
 - +.crash.163.com
 - +.crash.rednote.life
 - +.crash.rnote.com
@@ -1905,6 +1909,7 @@ payload:
 - +.data.ajo-stage.notifications.future.smart.com
 - +.data.ajo-stage.srv.smart.com
 - +.data.bilibili.com
+- +.data.biliintl.com
 - +.data.chsmarttv.com
 - +.data.dev-notifications.future.smart.com
 - +.data.game.xiaomi.com
@@ -2262,6 +2267,7 @@ payload:
 - +.euroasia-p.com
 - +.event-log-api-data-platform-data-lake-prod.gryphline.com
 - +.event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com
+- +.event.anycubic.com
 - +.event.bblmw.com
 - +.event.csdn.net
 - +.event.stat.wedobest.com.cn
@@ -2292,7 +2298,6 @@ payload:
 - +.events-drru.op.dbankcloud.ru
 - +.events-drru.op.hicloud.com
 - +.events.baicizhan.com
-- +.events.op.hicloud.com
 - +.eventv1.leidong.rayenergytech.com
 - +.evzxcry.bond
 - +.ex-adreq-asia.vivoglobal.com
@@ -2349,6 +2354,7 @@ payload:
 - +.feedbackstorage.blob.core.chinacloudapi.cn
 - +.feedbackws.fe.apple-dns.cn
 - +.feet-clasp.shop
+- +.feishu-app.com.cn
 - +.feitian001.com
 - +.fengshuijia.com.cn
 - +.fengyixin.com
@@ -2454,6 +2460,7 @@ payload:
 - +.ga1.3dmgame.com
 - +.gainifyads.com
 - +.galileotelemetry.tencent.com
+- +.game-attribute.biligame.com
 - +.game-res.meizu.com
 - +.game.51yund.com
 - +.game.loveota.com
@@ -2938,6 +2945,7 @@ payload:
 - +.images.sohu.com
 - +.images8.gaotie.cn
 - +.imageter.com
+- +.imdap-sea.alipay.com
 - +.ime-ad-reporter.badambiz.com
 - +.img-c.heytapimage.com
 - +.img-x.jd.com
@@ -2972,6 +2980,7 @@ payload:
 - +.imp.xgo.com.cn
 - +.imp.zol.com.cn
 - +.impdsp.meituan.com
+- +.impression.biligame.com
 - +.in-ad-mkt-vivofs.vivoglobal.com
 - +.in-adlog.vivoglobal.com
 - +.in-adreq.vivoglobal.com
@@ -3236,6 +3245,7 @@ payload:
 - +.knehcrw.cn
 - +.knie8wmsk.com
 - +.knliylh.cn
+- +.knlrfijhvch.com
 - +.knockknock.top
 - +.knowsafe.com
 - +.knshe.com
@@ -3357,6 +3367,7 @@ payload:
 - +.live-api.hktvmall.com
 - +.live-api.immomo.com
 - +.live-ifs.tanx.com
+- +.live-player-log-service.bytedance.com
 - +.live-redpackrain.ksapisrv.com
 - +.live.ksapisrv.com
 - +.liveats-vod.video.ptqy.gitv.tv
@@ -3690,6 +3701,7 @@ payload:
 - +.mcs.snssdk.com
 - +.mcs.zijieapi.com
 - +.md.tvzhe.com
+- +.mdap.mpaas.cn-hangzhou.aliyuncs.com
 - +.mdevstat.qqlive.qq.com
 - +.mdp-usertrace-cn.heytapmobi.com
 - +.medad.med.wanfangdata.com.cn
@@ -4252,7 +4264,6 @@ payload:
 - +.pdfxd.com
 - +.pdhhmf.cn
 - +.pdns.nudt.edu.cn
-- +.penaikaucmu.net
 - +.pengauto.cn
 - +.penxiangge.com
 - +.pepnsnq.cn
@@ -4463,7 +4474,6 @@ payload:
 - +.qpb.sohu.com
 - +.qpb0.sohu.com
 - +.qpb1.sohu.com
-- +.qpb1.sohu.com.cname209.yjs-cdn.com
 - +.qqdata.ab.qq.com
 - +.qqlogo.qq.com
 - +.qqqwww2222222.tos-cn-shanghai.volces.com
@@ -4539,7 +4549,6 @@ payload:
 - +.report-oversea2.agora.io
 - +.report-us.agora.io
 - +.report-us2.agora.io
-- +.report.dxunion.cn
 - +.report.gamecenter.qq.com
 - +.report.huoying.qq.com
 - +.report.iciba.com
@@ -4581,6 +4590,7 @@ payload:
 - +.river.zhidao.baidu.com
 - +.rj.m.taobao.com
 - +.rkcfmfm97.com
+- +.rljjt.cn
 - +.rlog.video.qq.com
 - +.rlri.cn
 - +.rmonitor.qq.com
@@ -4755,7 +4765,6 @@ payload:
 - +.sdkinit.taobao.com
 - +.sdklog.uu.cc
 - +.sdkoptedge.chinanetcenter.com
-- +.sdkserver-dra.op.hicloud.com
 - +.sdksp.video.qq.com
 - +.sdn.kugou.com
 - +.sdzhongke.cn
@@ -4952,7 +4961,6 @@ payload:
 - +.smetrics.rolex.cn
 - +.smetrics.samsung.com.cn
 - +.smetrics.sandbox.ford.com
-- +.smetrics.schindler.cn
 - +.smetrics.solidigmtech.com.cn
 - +.smetrics.solidigmtechnology.cn
 - +.smetrics.tiffany.cn
@@ -5014,8 +5022,8 @@ payload:
 - +.ssgg.chazidian.com
 - +.ssl-google-analytics.l.google.com
 - +.ssp-adx.ads.heytapmobi.com
-- +.ssp.1nmob.com
 - +.ssp.21ic.com
+- +.ssp.iytcdn.com
 - +.ssp.kdnet.net
 - +.ssp.qq.com
 - +.sssvd.china.com
@@ -5405,6 +5413,7 @@ payload:
 - +.trace.51jingying.com
 - +.trace.free-reels.com
 - +.trace.mjyx.com
+- +.trace.mydramawave.com
 - +.trace.qq.com
 - +.trace.seeyouyima.com
 - +.trace.zhiyan.tencent-cloud.net
@@ -5456,6 +5465,7 @@ payload:
 - +.tracking.mcdonalds.com.cn
 - +.tracking.miui.com
 - +.tracking.nesox.com
+- +.tracking.ssab.cn
 - +.tracking.t.mercedes-benz.com.cn
 - +.tracking.tdk.cn
 - +.trackingprd.hwwt8.com
@@ -5483,10 +5493,12 @@ payload:
 - +.trk.irco.com.cn
 - +.trk.miltonroy.com.cn
 - +.trk.thomas-pump.cn
+- +.truly0-corrupti55.cfd
 - +.truly0-sit7.cfd
 - +.truly1-excepturi91.cfd
 - +.truly1-quam7.cfd
 - +.truly2-est68.cfd
+- +.truly2-impedit23.cfd
 - +.truly3-enim14.cfd
 - +.truly3-tempore86.cfd
 - +.truly4-aut93.cfd
@@ -5495,6 +5507,7 @@ payload:
 - +.truly5-nulla49.cfd
 - +.truly5-praesentium82.cfd
 - +.truly5-voluptates46.cfd
+- +.truly6-natus22.cfd
 - +.truly6-sequi12.cfd
 - +.truly7-perferendis75.cfd
 - +.truly8-ad24.cfd
@@ -5505,10 +5518,13 @@ payload:
 - +.truly9-id80.cfd
 - +.truly9-sit18.cfd
 - +.truly9-ut41.cfd
+- +.truly9-veritatis44.cfd
 - +.trustutn.org
 - +.trxznvd.bond
 - +.ts166.net
 - +.tsearch.snssdk.com
+- +.tstatic.66mobi.com
+- +.ttdbh.com
 - +.tuhzjrr.cn
 - +.tui.weibo.com
 - +.tuia.cn
@@ -5624,7 +5640,6 @@ payload:
 - +.un1.lawyernet.cn
 - +.unified-ter-na.hismarttv.com
 - +.union-mlog.bigda.com
-- +.union-record.oss-cn-zhangjiakou.aliyuncs.com
 - +.union.56.com
 - +.union.6.cn
 - +.union.baidu.cn
@@ -6224,6 +6239,7 @@ payload:
 - +.zukddms.cn
 - +.zuowen.hydcd.com
 - +.zvoeanf.bond
+- +.zvstrfk.bond
 - +.zwlpdo.cn
 - +.zx.docin.com
 - +.zxzs365.cn

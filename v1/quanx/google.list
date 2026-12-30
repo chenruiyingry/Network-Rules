@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/339cbd70d827d5461fa04a83a11319a637cb5a87/geo/geosite/google.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/google.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 0emm.com, 自动选择
 host-suffix, 1e100.net, 自动选择
@@ -702,11 +702,16 @@ host-suffix, youtube.co.hu, 自动选择
 host-suffix, youtube.co.id, 自动选择
 host-suffix, youtube.co.il, 自动选择
 host-suffix, youtube.co.in, 自动选择
+host-suffix, youtube.co.it, 自动选择
 host-suffix, youtube.co.jp, 自动选择
 host-suffix, youtube.co.ke, 自动选择
 host-suffix, youtube.co.kr, 自动选择
 host-suffix, youtube.co.ma, 自动选择
+host-suffix, youtube.co.me, 自动选择
+host-suffix, youtube.co.ni, 自动选择
+host-suffix, youtube.co.nl, 自动选择
 host-suffix, youtube.co.nz, 自动选择
+host-suffix, youtube.co.rs, 自动选择
 host-suffix, youtube.co.th, 自动选择
 host-suffix, youtube.co.tz, 自动选择
 host-suffix, youtube.co.ug, 自动选择
@@ -724,6 +729,7 @@ host-suffix, youtube.com.bo, 自动选择
 host-suffix, youtube.com.br, 自动选择
 host-suffix, youtube.com.by, 自动选择
 host-suffix, youtube.com.co, 自动选择
+host-suffix, youtube.com.cy, 自动选择
 host-suffix, youtube.com.do, 自动选择
 host-suffix, youtube.com.ec, 自动选择
 host-suffix, youtube.com.ee, 自动选择
@@ -737,6 +743,7 @@ host-suffix, youtube.com.hn, 自动选择
 host-suffix, youtube.com.hr, 自动选择
 host-suffix, youtube.com.jm, 自动选择
 host-suffix, youtube.com.jo, 自动选择
+host-suffix, youtube.com.kh, 自动选择
 host-suffix, youtube.com.kw, 自动选择
 host-suffix, youtube.com.lb, 自动选择
 host-suffix, youtube.com.lv, 自动选择
@@ -769,6 +776,7 @@ host-suffix, youtube.cr, 自动选择
 host-suffix, youtube.cz, 自动选择
 host-suffix, youtube.de, 自动选择
 host-suffix, youtube.dk, 自动选择
+host-suffix, youtube.ec, 自动选择
 host-suffix, youtube.ee, 自动选择
 host-suffix, youtube.es, 自动选择
 host-suffix, youtube.fi, 自动选择
@@ -777,8 +785,10 @@ host-suffix, youtube.ge, 自动选择
 host-suffix, youtube.gr, 自动选择
 host-suffix, youtube.gt, 自动选择
 host-suffix, youtube.hk, 自动选择
+host-suffix, youtube.hn, 自动选择
 host-suffix, youtube.hr, 自动选择
 host-suffix, youtube.hu, 自动选择
+host-suffix, youtube.id, 自动选择
 host-suffix, youtube.ie, 自动选择
 host-suffix, youtube.in, 自动选择
 host-suffix, youtube.iq, 自动选择
@@ -789,6 +799,7 @@ host-suffix, youtube.jp, 自动选择
 host-suffix, youtube.kr, 自动选择
 host-suffix, youtube.kz, 自动选择
 host-suffix, youtube.la, 自动选择
+host-suffix, youtube.li, 自动选择
 host-suffix, youtube.lk, 自动选择
 host-suffix, youtube.lt, 自动选择
 host-suffix, youtube.lu, 自动选择
@@ -830,6 +841,7 @@ host-suffix, youtube.ua, 自动选择
 host-suffix, youtube.ug, 自动选择
 host-suffix, youtube.uy, 自动选择
 host-suffix, youtube.vn, 自动选择
+host-suffix, youtubebrandcast.com, 自动选择
 host-suffix, youtubeeducation.com, 自动选择
 host-suffix, youtubefanfest.com, 自动选择
 host-suffix, youtubegaming.com, 自动选择
@@ -841,6 +853,8 @@ host-suffix, youtubego.id, 自动选择
 host-suffix, youtubego.in, 自动选择
 host-suffix, youtubekids.com, 自动选择
 host-suffix, youtubemobilesupport.com, 自动选择
+host-suffix, youtubemusic.com, 自动选择
+host-suffix, youtubetv.com, 自动选择
 host-suffix, yt.be, 自动选择
 host-suffix, ytimg.com, 自动选择
 host-suffix, zukunftswerkstatt.de, 自动选择

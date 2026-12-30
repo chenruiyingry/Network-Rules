@@ -1928,6 +1928,7 @@ rules:
 - DOMAIN,cstat.cdn-apple.com,Apple
 - DOMAIN,dd-cdn.origin-apple.com.akadns.net,Apple
 - DOMAIN,dejavu.apple.com,Apple
+- DOMAIN,device-config.pcms.apple.com,Apple
 - DOMAIN,devimages-cdn.apple.com,Apple
 - DOMAIN,devstreaming-cdn.apple.com,Apple
 - DOMAIN,discussionschinese.apple.com,Apple

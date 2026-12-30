@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/339cbd70d827d5461fa04a83a11319a637cb5a87/geo/geosite/telegram.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/telegram.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, cdn-telegram.org, Telegram
 host-suffix, comments.app, Telegram
@@ -6,6 +6,7 @@ host-suffix, contest.com, Telegram
 host-suffix, fragment.com, Telegram
 host-suffix, graph.org, Telegram
 host-suffix, quiz.directory, Telegram
+host-suffix, stel.com, Telegram
 host-suffix, t.me, Telegram
 host-suffix, tdesktop.com, Telegram
 host-suffix, telega.one, Telegram

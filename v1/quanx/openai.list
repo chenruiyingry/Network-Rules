@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/339cbd70d827d5461fa04a83a11319a637cb5a87/geo/geosite/openai.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/openai.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, chat.com, OpenAI
 host-suffix, chatgpt.com, OpenAI

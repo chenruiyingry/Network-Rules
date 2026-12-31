@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, 自动选择
 host-suffix, 01.org, 自动选择
@@ -922,9 +922,12 @@ host-suffix, adpl.org.hk, 自动选择
 host-suffix, adporn.cc, 自动选择
 host-suffix, adpornu.xyz, 自动选择
 host-suffix, ads-api.duolingo.com, 自动选择
+host-suffix, ads-api.tiktok.com, 自动选择
 host-suffix, ads-pixiv.net, 自动选择
+host-suffix, ads-sg.tiktok.com, 自动选择
 host-suffix, ads-twitter.com, 自动选择
 host-suffix, ads.sber.ru, 自动选择
+host-suffix, ads.tiktok.com, 自动选择
 host-suffix, ads.viqeo.tv, 自动选择
 host-suffix, ads.yahoo.com, 自动选择
 host-suffix, ads.yandex.ru, 自动选择
@@ -1734,6 +1737,7 @@ host-suffix, analscreen.com, 自动选择
 host-suffix, analtime.org, 自动选择
 host-suffix, analvids.com, 自动选择
 host-suffix, analytics-alv.google.com, 自动选择
+host-suffix, analytics-sg.tiktok.com, 自动选择
 host-suffix, analytics.cloud.unity3d.com, 自动选择
 host-suffix, analytics.facebook.com, 自动选择
 host-suffix, analytics.tiktok.com, 自动选择
@@ -2245,6 +2249,7 @@ host-suffix, applexpo.net, 自动选择
 host-suffix, applezh.com, 自动选择
 host-suffix, applf.com, 自动选择
 host-suffix, applfe.com, 自动选择
+host-suffix, applicationinsights.azure.com, 自动选择
 host-suffix, applicationinsights.io, 自动选择
 host-suffix, applicationinsights.net, 自动选择
 host-suffix, applle.com, 自动选择
@@ -12402,7 +12407,6 @@ host-suffix, imtagram.com, 自动选择
 host-suffix, imtintl.com, 自动选择
 host-suffix, imzog.com, 自动选择
 host-suffix, in-bank.ru, 自动选择
-host-suffix, in.applicationinsights.azure.com, 自动选择
 host-suffix, inaporn.com, 自动选择
 host-suffix, inasian.club, 自动选择
 host-suffix, inbox.ru, 自动选择
@@ -12565,6 +12569,7 @@ host-suffix, instgram.com, 自动选择
 host-suffix, institut-tibetain.org, 自动选择
 host-suffix, instituteofwar.org, 自动选择
 host-suffix, insuyo.xyz, 自动选择
+host-suffix, int-azure-api.net, 自动选择
 host-suffix, intagram.com, 自动选择
 host-suffix, intagrm.com, 自动选择
 host-suffix, intc.com, 自动选择
@@ -16423,6 +16428,7 @@ host-suffix, namethatporn.com, 自动选择
 host-suffix, namethatpornad.com, 自动选择
 host-suffix, namu.wiki, 自动选择
 host-suffix, nan-net.com, 自动选择
+host-suffix, nano.org, 自动选择
 host-suffix, nanopool.org, 自动选择
 host-suffix, nantobank.co.jp, 自动选择
 host-suffix, nanyang.com, 自动选择
@@ -21620,6 +21626,7 @@ host-suffix, starlink.com, 自动选择
 host-suffix, starott.com, 自动选择
 host-suffix, starp2p.com, 自动选择
 host-suffix, starplus.com, 自动选择
+host-suffix, starrails.com, 自动选择
 host-suffix, starship-ent.com, 自动选择
 host-suffix, starsze.icu, 自动选择
 host-suffix, start.com, 自动选择
@@ -23513,6 +23520,7 @@ host-suffix, ustream.tv, 自动选择
 host-suffix, usvimosquito.com, 自动选择
 host-suffix, usvimosquitoproject.com, 自动选择
 host-suffix, utdstc.com, 自动选择
+host-suffix, utopia.cool, 自动选择
 host-suffix, utopianpal.com, 自动选择
 host-suffix, uug22.com, 自动选择
 host-suffix, uug23.com, 自动选择
@@ -24229,6 +24237,7 @@ host-suffix, vmwsalesrewards.com, 自动选择
 host-suffix, vmwservices.com, 自动选择
 host-suffix, vmwxw.com, 自动选择
 host-suffix, vnanchoi.ca, 自动选择
+host-suffix, vneshtbank.ru, 自动选择
 host-suffix, vnet.link, 自动选择
 host-suffix, vnware.net, 自动选择
 host-suffix, voa.gov, 自动选择
@@ -24993,6 +25002,7 @@ host-suffix, wilsoncenter.org, 自动选择
 host-suffix, wimpmusic.com, 自动选择
 host-suffix, windows, 自动选择
 host-suffix, windows-int.net, 自动选择
+host-suffix, windows-ppe.net, 自动选择
 host-suffix, windows.com, 自动选择
 host-suffix, windows.net, 自动选择
 host-suffix, windows.nl, 自动选择
@@ -26748,6 +26758,7 @@ host, adblogger.vk.ru, 自动选择
 host, adeventtracker.spotify.com, 自动选择
 host, adfstat.yandex.ru, 自动选择
 host, adobeereg.com, 自动选择
+host, ads-api.twitter.com, 自动选择
 host, ads-gate.wildberries.ru, 自动选择
 host, ads-img.mozilla.org, 自动选择
 host, ads-integration.rustore.ru, 自动选择
@@ -26837,7 +26848,6 @@ host, courses.myecnu.org, 自动选择
 host, crl.versign.net, 自动选择
 host, databank.worldbank.org, 自动选择
 host, datarouter.apps.netherrealm.com, 自动选择
-host, dc.applicationinsights.azure.com, 自动选择
 host, dc.services.visualstudio.com, 自动选择
 host, deribit.cdn.prismic.io, 自动选择
 host, deutschewelle.h-cdn.com, 自动选择
@@ -26866,7 +26876,6 @@ host, informer.yandex.ru, 自动选择
 host, licdn.cn.cdn20.com, 自动选择
 host, link.theplatform.com, 自动选择
 host, live-patreon-marketing.pantheonsite.io, 自动选择
-host, live.applicationinsights.azure.com, 自动选择
 host, log.strm.yandex.ru, 自动选择
 host, loyalnost-adv.ozon.ru, 自动选择
 host, marketing-info.wildberries.ru, 自动选择
@@ -26958,6 +26967,8 @@ host, stats.dev.telega.info, 自动选择
 host, stats.rustore.ru, 自动选择
 host, stats.telega.info, 自动选择
 host, stats.vk-portal.net, 自动选择
+host, stats.wordpress.com, 自动选择
+host, stats.wp.com, 自动选择
 host, stdtime.gov.hk, 自动选择
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, 自动选择
 host, supercell.helpshift.com, 自动选择

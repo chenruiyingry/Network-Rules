@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/google.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/google.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 0emm.com, 自动选择
 host-suffix, 1e100.net, 自动选择
@@ -252,6 +252,7 @@ host-suffix, google-analytics.com, 自动选择
 host-suffix, google-syndication.com, 自动选择
 host-suffix, google.ad, 自动选择
 host-suffix, google.ae, 自动选择
+host-suffix, google.ai, 自动选择
 host-suffix, google.al, 自动选择
 host-suffix, google.am, 自动选择
 host-suffix, google.as, 自动选择

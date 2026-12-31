@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/github.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/github.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, atom.io, GitHub
 host-suffix, cafe.github.com, GitHub

@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4/geo/geosite/cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 0.zone, DIRECT
 host-suffix, 00.net, DIRECT
@@ -10607,6 +10607,10 @@ host-suffix, allptt.com, DIRECT
 host-suffix, allrace.com, DIRECT
 host-suffix, allred.vip, DIRECT
 host-suffix, allsafeip.com, DIRECT
+host-suffix, allsaints.group, DIRECT
+host-suffix, allsaints.site, DIRECT
+host-suffix, allsaints.tv, DIRECT
+host-suffix, allsaintsm.com, DIRECT
 host-suffix, allsaintsmusic.com, DIRECT
 host-suffix, allschool.com, DIRECT
 host-suffix, allschoolcdn.com, DIRECT
@@ -11857,6 +11861,9 @@ host-suffix, aso100.com, DIRECT
 host-suffix, aso114.com, DIRECT
 host-suffix, aso120.com, DIRECT
 host-suffix, asoasm.com, DIRECT
+host-suffix, asofme.com, DIRECT
+host-suffix, asofone.com, DIRECT
+host-suffix, asofone.xyz, DIRECT
 host-suffix, asosde.com, DIRECT
 host-suffix, asosoaiid.com, DIRECT
 host-suffix, asp168.com, DIRECT
@@ -12737,6 +12744,7 @@ host-suffix, baiduwebgame.com, DIRECT
 host-suffix, baiduxiaodai.com, DIRECT
 host-suffix, baiduxiaoshuo.com, DIRECT
 host-suffix, baiduyangguang.org, DIRECT
+host-suffix, baiduyijian.com, DIRECT
 host-suffix, baiduyun.com, DIRECT
 host-suffix, baiduyun.wiki, DIRECT
 host-suffix, baiduyuncdn.com, DIRECT
@@ -18117,6 +18125,7 @@ host-suffix, cddq120.com, DIRECT
 host-suffix, cddscj.com, DIRECT
 host-suffix, cddsgk.com, DIRECT
 host-suffix, cddwlkj.com, DIRECT
+host-suffix, cddyjy.com, DIRECT
 host-suffix, cdeaa.com, DIRECT
 host-suffix, cdedu.com, DIRECT
 host-suffix, cdeledu.com, DIRECT
@@ -18852,6 +18861,7 @@ host-suffix, cgreentown.com, DIRECT
 host-suffix, cgris.net, DIRECT
 host-suffix, cgrpark.com, DIRECT
 host-suffix, cgrzzl.com, DIRECT
+host-suffix, cgsan.com, DIRECT
 host-suffix, cgsec.com, DIRECT
 host-suffix, cgsfusion.com, DIRECT
 host-suffix, cgsoft.net, DIRECT
@@ -25294,6 +25304,7 @@ host-suffix, cyrx.com, DIRECT
 host-suffix, cys.world, DIRECT
 host-suffix, cysq.com, DIRECT
 host-suffix, cystool.com, DIRECT
+host-suffix, cysuo.com, DIRECT
 host-suffix, cyswkj.com, DIRECT
 host-suffix, cyswxa.com, DIRECT
 host-suffix, cysy-cn.com, DIRECT
@@ -28469,6 +28480,7 @@ host-suffix, doubaninfo.com, DIRECT
 host-suffix, doubanio.com, DIRECT
 host-suffix, doubao-dev.com, DIRECT
 host-suffix, doubao.com, DIRECT
+host-suffix, doubao.link, DIRECT
 host-suffix, doubaoapps.com, DIRECT
 host-suffix, doubaocdn.com, DIRECT
 host-suffix, doubaozhidao.com, DIRECT
@@ -55281,6 +55293,7 @@ host-suffix, kdcloud.com, DIRECT
 host-suffix, kdclub.net, DIRECT
 host-suffix, kdcnu.com, DIRECT
 host-suffix, kdf.ink, DIRECT
+host-suffix, kdgalaxy.com, DIRECT
 host-suffix, kdgcsoft.com, DIRECT
 host-suffix, kdhaf.com, DIRECT
 host-suffix, kdhj-edu.net, DIRECT
@@ -71862,6 +71875,7 @@ host-suffix, qianwa.com, DIRECT
 host-suffix, qianwanku.com, DIRECT
 host-suffix, qianwen.com, DIRECT
 host-suffix, qianwenai.com, DIRECT
+host-suffix, qianwenaiapi.com, DIRECT
 host-suffix, qianxiangbank.com, DIRECT
 host-suffix, qianxibj.net, DIRECT
 host-suffix, qianximiye.com, DIRECT
@@ -85282,6 +85296,7 @@ host-suffix, tencentcloudga030.net, DIRECT
 host-suffix, tencentcloudipv6.com, DIRECT
 host-suffix, tencentcloudlab.com, DIRECT
 host-suffix, tencentcloudlive.com, DIRECT
+host-suffix, tencentcloudmaas.com, DIRECT
 host-suffix, tencentcloudmarket.com, DIRECT
 host-suffix, tencentcloudmq.com, DIRECT
 host-suffix, tencentcloudns.com, DIRECT

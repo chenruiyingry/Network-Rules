@@ -321,6 +321,10 @@ rules:
 - IP-CIDR,207.241.226.111/32,DIRECT
 - IP-CIDR,207.241.231.226/32,DIRECT
 - IP-CIDR,52.58.128.163/32,DIRECT
+- DOMAIN-SUFFIX,ads-api.tiktok.com,节点选择
+- DOMAIN-SUFFIX,ads-sg.tiktok.com,节点选择
+- DOMAIN-SUFFIX,ads.tiktok.com,节点选择
+- DOMAIN-SUFFIX,analytics-sg.tiktok.com,节点选择
 - DOMAIN-SUFFIX,analytics.tiktok.com,节点选择
 - DOMAIN-SUFFIX,bytedapm.com,节点选择
 - DOMAIN-SUFFIX,muscdn.com,节点选择
@@ -2560,6 +2564,7 @@ rules:
 - DOMAIN-SUFFIX,google-syndication.com,节点选择
 - DOMAIN-SUFFIX,google.ad,节点选择
 - DOMAIN-SUFFIX,google.ae,节点选择
+- DOMAIN-SUFFIX,google.ai,节点选择
 - DOMAIN-SUFFIX,google.al,节点选择
 - DOMAIN-SUFFIX,google.am,节点选择
 - DOMAIN-SUFFIX,google.as,节点选择

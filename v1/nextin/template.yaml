@@ -2325,6 +2325,7 @@ rules:
 - DOMAIN-SUFFIX,admob-cn.com,节点选择
 - DOMAIN-SUFFIX,admob.com,节点选择
 - DOMAIN-SUFFIX,ads.youtube.com,节点选择
+- DOMAIN-SUFFIX,adsbygoogle.com,节点选择
 - DOMAIN-SUFFIX,adsense.com,节点选择
 - DOMAIN-SUFFIX,adsensecustomsearchads.com,节点选择
 - DOMAIN-SUFFIX,adsenseformobileapps.com,节点选择
@@ -2788,6 +2789,7 @@ rules:
 - DOMAIN-SUFFIX,googlefiber.com,节点选择
 - DOMAIN-SUFFIX,googlefiber.net,节点选择
 - DOMAIN-SUFFIX,googlefinland.com,节点选择
+- DOMAIN-SUFFIX,googlegroups.com,节点选择
 - DOMAIN-SUFFIX,googlemail.com,节点选择
 - DOMAIN-SUFFIX,googlemaps.com,节点选择
 - DOMAIN-SUFFIX,googleoptimize-cn.com,节点选择

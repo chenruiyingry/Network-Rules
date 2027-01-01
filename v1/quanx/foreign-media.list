@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/category-media.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/59a27ca9d64050847ac56c25456c8594c549e882/geo/geosite/category-media.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 1917live.red, 国外媒体
 host-suffix, 1degree.com.au, 国外媒体

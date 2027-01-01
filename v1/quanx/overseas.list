@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/27b4681be210b4c2fcda963c48c5e8e1dfdead32/geo/geosite/geolocation-!cn.yaml
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/59a27ca9d64050847ac56c25456c8594c549e882/geo/geosite/geolocation-!cn.yaml
 # License: ../LICENSE-MetaCubeX.txt
 host-suffix, 000webhost.com, 自动选择
 host-suffix, 01.org, 自动选择
@@ -934,6 +934,7 @@ host-suffix, ads.yandex.ru, 自动选择
 host-suffix, ads.yandex, 自动选择
 host-suffix, ads.youtube.com, 自动选择
 host-suffix, adsadvisor.io, 自动选择
+host-suffix, adsbygoogle.com, 自动选择
 host-suffix, adsense.com, 自动选择
 host-suffix, adsensecustomsearchads.com, 自动选择
 host-suffix, adsenseformobileapps.com, 自动选择
@@ -3990,6 +3991,7 @@ host-suffix, blurams.app, 自动选择
 host-suffix, blurams.com, 自动选择
 host-suffix, blylq.buzz, 自动选择
 host-suffix, blz-contentstack.com, 自动选择
+host-suffix, blzstatic.com, 自动选择
 host-suffix, bm-bank.ru, 自动选择
 host-suffix, bmdru.com, 自动选择
 host-suffix, bmi.ir, 自动选择
@@ -17231,6 +17233,7 @@ host-suffix, nudekenya.com, 自动选择
 host-suffix, nudelive.com, 自动选择
 host-suffix, nudematurewomenpics.com, 自动选择
 host-suffix, nudemilfporn.com, 自动选择
+host-suffix, nudeov.com, 自动选择
 host-suffix, nudes7.com, 自动选择
 host-suffix, nudespree.com, 自动选择
 host-suffix, nudeteen.org, 自动选择
@@ -19161,6 +19164,7 @@ host-suffix, prostoporno.net, 自动选择
 host-suffix, prostores.com, 自动选择
 host-suffix, prostudiobeatscybersale.com, 自动选择
 host-suffix, prothots.com, 自动选择
+host-suffix, protobuf.dev, 自动选择
 host-suffix, proton.me, 自动选择
 host-suffix, protondb.com, 自动选择
 host-suffix, protonmail.ch, 自动选择
@@ -20355,6 +20359,7 @@ host-suffix, screenwisetrends.com, 自动选择
 host-suffix, screenwisetrendspanel.com, 自动选择
 host-suffix, screw-my-wife.com, 自动选择
 host-suffix, scribd.com, 自动选择
+host-suffix, scriptcat.org, 自动选择
 host-suffix, scripts-for-ucoz.ru, 自动选择
 host-suffix, scriptspot.com, 自动选择
 host-suffix, scrolller.com, 自动选择
@@ -23022,6 +23027,7 @@ host-suffix, tsumino.com, 自动选择
 host-suffix, tsundora.com, 自动选择
 host-suffix, tsuradou.noonvob.com, 自动选择
 host-suffix, tsyum.com, 自动选择
+host-suffix, tt.ru, 自动选择
 host-suffix, tt1069.com, 自动选择
 host-suffix, ttcdn-us.com, 自动选择
 host-suffix, ttl.com.tw, 自动选择
@@ -25120,6 +25126,7 @@ host-suffix, wordpress.org, 自动选择
 host-suffix, wordpress.tv, 自动选择
 host-suffix, work2icu.org, 自动选择
 host-suffix, workatruna.com, 自动选择
+host-suffix, workbuddy.ai, 自动选择
 host-suffix, workerempowerment.org, 自动选择
 host-suffix, workers.dev, 自动选择
 host-suffix, workplace.com, 自动选择
